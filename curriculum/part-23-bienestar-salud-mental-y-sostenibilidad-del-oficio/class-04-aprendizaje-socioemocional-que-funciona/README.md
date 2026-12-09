@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-El aprendizaje socioemocional tiene evidencia real: los metaanálisis muestran efectos consistentes sobre habilidades sociales, conducta y clima, y efectos menores pero presentes sobre rendimiento académico. También tiene una industria alrededor que promete bastante más de lo que la evidencia sostiene. La posición profesional es sostener ambas cosas: implementarlo por lo que sí produce, y no venderlo como solución de problemas académicos o de convivencia que tienen otras causas.
+El aprendizaje socioemocional tiene evidencia real: los metaanálisis muestran efectos consistentes sobre habilidades sociales, conducta y clima, y efectos menores pero presentes sobre rendimiento académico. También tiene una industria alrededor que promete bastante más de lo que la evidencia sostiene. La posición profesional es sostener ambas cosas: implementarlo por lo que sí produce, y no venderlo como solución de problemas académicos o de convivencia que tienen otras causas. El marco de CASEL ordena cinco áreas, desde la autoconciencia hasta la toma de decisiones responsable, y las sitúa en aula, escuela, familia y comunidad; es un marco, no un programa ni un instrumento de medición.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

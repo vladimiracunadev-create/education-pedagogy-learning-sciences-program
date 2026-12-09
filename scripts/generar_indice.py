@@ -6,6 +6,7 @@ para que ninguna cifra del repositorio se escriba a mano y quede desactualizada:
 
   STATUS.md      métricas verificables con el comando que las reproduce
   FILE_INDEX.md  índice completo de archivos con su propósito
+  CURRICULUM.md  tabla de partes y etapas
   catalog.json   catálogo legible por máquina de las 300 clases
 
 Uso:
@@ -139,7 +140,7 @@ coincidiendo con lo publicado.
 | Partes | {len(packs)} |
 | Clases | {len(curriculo)} |
 | Clases por parte | 12 |
-| Palabras en las 300 clases | {numero(sum(palabras))} |
+| Palabras en las {len(curriculo)} clases | {numero(sum(palabras))} |
 | Palabras por clase | {min(palabras)}–{max(palabras)} (mediana {sorted(palabras)[len(palabras) // 2]}) |
 | Diagramas mermaid | {len(paginas) + len(packs)} (uno por clase y uno por parte) |
 | Conceptos con definición operacional | {numero(conceptos)} |
@@ -247,7 +248,7 @@ def construir_indice(curriculo, packs) -> str:
         "FILE_INDEX.md": "este índice",
         "MANIFEST.md": "inventario cuantitativo verificable del repositorio",
         "VERSION": "versión vigente del programa",
-        "catalog.json": "catálogo de las 300 clases legible por máquina",
+        "catalog.json": "catálogo de las clases legible por máquina",
         "requirements.txt": "dependencias opcionales de los generadores",
         "Makefile": "atajos de generación y validación",
     }
@@ -331,7 +332,9 @@ def construir_manifiesto(curriculo, packs, clases) -> str:
         ("Casos profesionales", len(list((RAIZ / "cases").glob("*.md"))) - 1),
         ("Laboratorios", len([d for d in (RAIZ / "labs").iterdir() if d.is_dir()])),
         ("Plantillas de trabajo", len(list((RAIZ / "templates").glob("*.md"))) - 1),
-        ("Pruebas estructurales", 33),
+        ("Pruebas estructurales", sum(
+            a.read_text(encoding="utf-8").count("    def test_")
+            for a in (RAIZ / "tests").glob("test_*.py"))),
     ]
     tabla = "\n".join(f"| {nombre} | {numero(valor)} |" for nombre, valor in filas)
 
@@ -381,48 +384,185 @@ def clave_alfabetica(termino: str) -> str:
     return termino.translate(tabla).lower()
 
 
-def construir_glosario(curriculo, clases) -> str:
-    por_numero = {c["global_class"]: c for c in curriculo}
-    entradas: dict[str, list[tuple[str, dict]]] = {}
-    for numero, registro in clases.items():
-        for termino, definicion in registro["conceptos"]:
-            entradas.setdefault(termino, []).append((definicion, por_numero[numero]))
+def normalizar_termino(termino: str, alias: dict[str, str]) -> str:
+    return alias.get(termino, termino)
 
-    total = sum(len(v) for v in entradas.values())
+
+def enlace_clase(clase: dict) -> str:
+    return (f"[Clase {clase['global_class']:03d}]"
+            f"(../curriculum/{clase['part_slug']}/{clase['slug']}/README.md)")
+
+
+def agrupar_conceptos(curriculo, clases, alias) -> dict[str, list[tuple[str, list[dict]]]]:
+    """Un término, una entrada. Las definiciones idénticas se funden y citan todas sus clases."""
+    por_numero = {c["global_class"]: c for c in curriculo}
+    entradas: dict[str, dict[str, list[dict]]] = {}
+    for numero, registro in sorted(clases.items()):
+        for termino, definicion in registro["conceptos"]:
+            acepciones = entradas.setdefault(normalizar_termino(termino, alias), {})
+            acepciones.setdefault(definicion.rstrip("."), []).append(por_numero[numero])
+    return {t: list(a.items()) for t, a in entradas.items()}
+
+
+def construir_glosario(curriculo, clases) -> str:
+    terminologia = leer("pedagogia", "terminologia.json")
+    alias = terminologia["alias"]
+    por_numero = {c["global_class"]: c for c in curriculo}
+    entradas = agrupar_conceptos(curriculo, clases, alias)
+    transversales = sum(len(f["terminos"]) for f in terminologia["familias"])
+    varias = sum(1 for a in entradas.values() if len(a) > 1)
+    iniciales = sorted({clave_alfabetica(t)[0].upper() for t in entradas})
+
     lineas = [
         "# Glosario del programa",
         "",
-        f"Los **{len(entradas)} términos** definidos en las 300 clases, con su definición "
-        "operacional y el enlace a la clase donde se trabaja. Se genera con "
-        "`python scripts/generar_indice.py`: cada definición proviene de la clase que la usa, "
-        "no de un diccionario aparte.",
+        f"**{transversales} términos transversales** sobre habilidades y competencias, y los "
+        f"**{len(entradas)} términos** definidos en las {len(curriculo)} clases. Se genera con "
+        "`python scripts/generar_indice.py` desde los manifiestos: no se edita a mano.",
         "",
-        f"Un término puede aparecer definido en más de una clase cuando cambia lo que importa de "
-        f"él según el contexto; por eso hay {total} definiciones para {len(entradas)} términos.",
+        f"Cada término tiene una sola entrada. En {varias} de ellos las clases lo definen con "
+        "matices distintos: se listan todas las acepciones, cada una con su clase.",
+        "",
+        "## Cómo leer la naturaleza de un término",
+        "",
+        "| Naturaleza | Qué significa |",
+        "|---|---|",
+    ]
+    etiquetas = {"constructo": "Constructo", "marco": "Marco",
+                 "clasificacion": "Clasificación", "tendencia": "Tendencia"}
+    lineas += [f"| **{etiquetas[k]}** | {v} |" for k, v in terminologia["naturalezas"].items()]
+    lineas += [
+        "",
+        "La comparación de marcos y el desarrollo por etapa vital están en "
+        "[Habilidades y competencias](HABILIDADES_Y_COMPETENCIAS.md).",
+        "",
+        "## Terminología transversal",
         "",
     ]
-
-    inicial_actual = ""
-    for termino in sorted(entradas, key=clave_alfabetica):
-        inicial = clave_alfabetica(termino)[0].upper()
-        if inicial != inicial_actual:
-            inicial_actual = inicial
-            lineas += [f"## {inicial}", ""]
-        for definicion, clase in entradas[termino]:
-            ruta = f"../curriculum/{clase['part_slug']}/{clase['slug']}/README.md"
+    for familia in terminologia["familias"]:
+        lineas += [f"### {familia['nombre']}", "", familia["intro"], "",
+                   "| Término | Naturaleza | Definición operacional | No confundir | Clases |",
+                   "|---|---|---|---|---|"]
+        for t in familia["terminos"]:
+            nombre = f"**{t['termino']}**" + (f" (*{t['en']}*)" if t.get("en") else "")
+            enlaces = " · ".join(
+                f"[{n:03d}](../curriculum/{por_numero[n]['part_slug']}/{por_numero[n]['slug']}/README.md)"
+                for n in t["clases"])
             lineas.append(
-                f"- **{termino}** — {definicion}. "
-                f"[Clase {clase['global_class']:03d}]({ruta})"
-            )
+                f"| {nombre} | {etiquetas[t['naturaleza']]} | {t['definicion']} "
+                f"| {t['distinguir']} | {enlaces} |")
         lineas.append("")
 
     lineas += [
+        "## Términos de las clases",
+        "",
+        " · ".join(f"[{i}](#{i.lower()})" for i in iniciales),
+        "",
+    ]
+    sinonimos: dict[str, str] = dict(alias)
+    inicial_actual = ""
+    for termino in sorted(set(entradas) | set(sinonimos), key=clave_alfabetica):
+        inicial = clave_alfabetica(termino)[0].upper()
+        if inicial != inicial_actual:
+            if inicial_actual:
+                lineas.append("")
+            inicial_actual = inicial
+            lineas += [f"### {inicial}", ""]
+        if termino in sinonimos:
+            lineas.append(f"- **{termino}** — véase **{sinonimos[termino]}**.")
+            continue
+        acepciones = entradas[termino]
+        if len(acepciones) == 1:
+            definicion, usos = acepciones[0]
+            lineas.append(
+                f"- **{termino}** — {definicion}. " + " · ".join(enlace_clase(c) for c in usos))
+        else:
+            lineas.append(f"- **{termino}**")
+            for definicion, usos in acepciones:
+                lineas.append(
+                    f"  - {definicion[0].upper()}{definicion[1:]}. "
+                    + " · ".join(enlace_clase(c) for c in usos))
+
+    lineas += [
+        "",
         "---",
         "",
         "| Anterior | Índice | Siguiente |",
         "|---|---|---|",
         "| [Fuentes oficiales](FUENTES.md) | [Programa](../README.md) · "
         "[Documentos](../FILE_INDEX.md) | [Metodología](METODOLOGIA.md) |",
+        "",
+    ]
+    return "\n".join(lineas)
+
+
+# --------------------------------------------------------------------------- #
+# CURRICULUM.md
+# --------------------------------------------------------------------------- #
+
+HORAS_POR_CLASE = 2.5
+
+
+def construir_curriculum(curriculo, packs, etapas) -> str:
+    etapas_por_id = {e["id"]: e for e in etapas}
+    horas = int(len(curriculo) * HORAS_POR_CLASE)
+    lineas = [
+        "# Currículo general",
+        "",
+        f"Las {len(packs)} partes del programa, sus {len(curriculo)} clases y la carga estimada. El "
+        "detalle clase por clase, con la decisión que habilita y la evidencia que exige, está en "
+        "[SYLLABUS.md](SYLLABUS.md). Se genera con `python scripts/generar_indice.py`.",
+        "",
+        "**Supuesto de carga declarado:** 1 hora de trabajo con el material y 1,5 horas de práctica "
+        "y producción de evidencia por clase. Es una estimación, no una medición.",
+        "",
+        "| # | Parte | Etapa | Clases | Horas est. | Proyecto integrador |",
+        "|---:|---|:--:|---:|---:|---|",
+    ]
+    for pack in packs:
+        propias = [c for c in curriculo if c["part"] == pack["part"]]
+        etapa = etapas_por_id[pack["etapa"]]
+        proyecto = propias[-1]["title"].partition(":")[2].strip() or propias[-1]["title"]
+        lineas.append(
+            f"| {pack['part']:02d} | [{pack['titulo']}](curriculum/{propias[0]['part_slug']}/README.md) "
+            f"| {etapa['emoji']} {etapa['id']} | {len(propias)} "
+            f"| {int(len(propias) * HORAS_POR_CLASE)} | {proyecto[0].upper()}{proyecto[1:]} |")
+    lineas += [
+        f"| | **Total** | | **{len(curriculo)}** | **{horas}** | **{len(packs)} proyectos** |",
+        "",
+        "## Las etapas",
+        "",
+        "| Etapa | Partes | Clases | Qué se logra al cerrarla |",
+        "|---|---|---:|---|",
+    ]
+    for e in etapas:
+        nombre = e["nombre"].replace(f"Etapa {e['id']} — ", "")
+        lineas.append(
+            f"| {e['emoji']} **{e['id']} — {nombre}** | {min(e['partes']):02d}–{max(e['partes']):02d} "
+            f"| {sum(1 for c in curriculo if c['part'] in e['partes'])} | {e['salida']} |")
+    lineas += [
+        "",
+        "## Cómo está organizada cada parte",
+        "",
+        "- **11 clases de contenido** con su decisión profesional, su evidencia de aprendizaje y sus",
+        "  criterios de logro.",
+        "- **1 proyecto integrador** (clase 12) que exige articular todo lo anterior en un producto",
+        "  profesional completo.",
+        "- **Una evidencia mínima declarada** en el README de la parte: lo que debe existir para darla por",
+        "  cerrada.",
+        "",
+        "## Condición de avance",
+        "",
+        "No se avanza por lectura. Cada parte exige evidencia práctica, autoevaluación con la rúbrica,",
+        "revisión con un par cuando sea posible, reflexión escrita y proyecto integrador. El detalle está",
+        "en [ROADMAP.md](ROADMAP.md) y los instrumentos en",
+        "[docs/SISTEMA_DE_EVALUACION.md](docs/SISTEMA_DE_EVALUACION.md).",
+        "",
+        "## Recorridos alternativos",
+        "",
+        f"Casi nadie necesita las {len(packs)} partes de inmediato. Las rutas por objetivo profesional,",
+        "con su salida esperada y su número de clases, están en",
+        "[docs/RUTAS_DE_APRENDIZAJE.md](docs/RUTAS_DE_APRENDIZAJE.md).",
         "",
     ]
     return "\n".join(lineas)
@@ -576,6 +716,7 @@ def main() -> int:
     salidas = {
         RAIZ / "STATUS.md": construir_status(curriculo, packs, clases, etapas),
         RAIZ / "FILE_INDEX.md": construir_indice(curriculo, packs),
+        RAIZ / "CURRICULUM.md": construir_curriculum(curriculo, packs, etapas),
         RAIZ / "SYLLABUS.md": construir_syllabus(curriculo, packs, clases, etapas),
         RAIZ / "MANIFEST.md": construir_manifiesto(curriculo, packs, clases),
         RAIZ / "docs" / "GLOSARIO.md": construir_glosario(curriculo, clases),
@@ -591,12 +732,12 @@ def main() -> int:
         if desviados:
             print(f"FALLÓ: desactualizados {desviados}. Ejecuta python scripts/generar_indice.py")
             return 1
-        print("OK: STATUS, SYLLABUS, MANIFEST, FILE_INDEX, GLOSARIO, OBRAS_CITADAS y catalog.json están al día.")
+        print("OK: STATUS, SYLLABUS, MANIFEST, FILE_INDEX, GLOSARIO, CURRICULUM, OBRAS_CITADAS y catalog.json están al día.")
         return 0
 
     for ruta, contenido in salidas.items():
         ruta.write_text(contenido, encoding="utf-8", newline="\n")
-    print("OK: STATUS, SYLLABUS, MANIFEST, FILE_INDEX, GLOSARIO, OBRAS_CITADAS y catalog.json regenerados.")
+    print("OK: STATUS, SYLLABUS, MANIFEST, FILE_INDEX, GLOSARIO, CURRICULUM, OBRAS_CITADAS y catalog.json regenerados.")
     return 0
 
 

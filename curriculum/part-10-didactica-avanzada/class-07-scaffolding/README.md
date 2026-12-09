@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-Escribir el criterio de retiro junto con el apoyo es lo que convierte la intuición en decisión profesional: «se retira la plantilla cuando complete dos tareas sin errores en la estructura». Sin ese criterio, el apoyo permanece por inercia y nadie nota el problema hasta la evaluación final, cuando el estudiante ya no tiene el andamio.
+Escribir el criterio de retiro junto con el apoyo es lo que convierte la intuición en decisión profesional: «se retira la plantilla cuando complete dos tareas sin errores en la estructura». Sin ese criterio, el apoyo permanece por inercia y nadie nota el problema hasta la evaluación final, cuando el estudiante ya no tiene el andamio. La autonomía progresiva se puede planificar como una secuencia: el docente modela, el grupo resuelve con apoyo, la pareja resuelve con ayuda parcial y cada persona resuelve sola, con retorno al paso anterior cuando la evidencia lo pide.
 
 ### 5. Qué sostiene la evidencia y qué no
 

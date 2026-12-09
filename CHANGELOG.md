@@ -7,6 +7,42 @@ Versionado semántico: `MAYOR.MENOR.PARCHE`.
 - **MENOR:** se agrega contenido o material de apoyo sin romper la estructura.
 - **PARCHE:** correcciones de contenido, fuentes, enlaces o generadores.
 
+## [2.2.0] — 2026-12-09
+
+Desarrollo de habilidades y competencias a lo largo de la vida, sin cambiar la estructura de
+25 partes y 300 clases.
+
+### Añadido
+
+- **`docs/HABILIDADES_Y_COMPETENCIAS.md`**: marcos comparados con su naturaleza y límites,
+  prioridades por etapa vital, evidencia de las estrategias, métodos de evaluación y su
+  diferencia con la evaluación clínica y la selección laboral.
+- **Terminología transversal** (`manifests/pedagogia/terminologia.json`): 38 términos con
+  naturaleza (constructo, marco, clasificación o tendencia), qué no confundir y clases.
+- **12 actividades** de desarrollo de habilidades (ACT-061 a ACT-072).
+
+### Cambiado
+
+- El **glosario** tiene una sola entrada por término, funde definiciones idénticas, unifica
+  sinónimos, incorpora índice por letra y abre con la terminología transversal.
+- Las **72 actividades** declaran habilidad objetivo, resultados, requisitos, materiales,
+  evidencia, criterios de logro, retroalimentación, limitaciones y transferencia.
+- Veinte clases incorporan precisiones sobre marcos, pensamiento computacional y divergente,
+  simulación, autonomía progresiva, coevaluación y transferencia al puesto.
+- Acciones de GitHub: `checkout` 7.0.1 en CodeQL, `setup-node` 7.1.0 y `deploy-pages` 5.0.1.
+
+### Corregido
+
+- `CURRICULUM.md` declaraba 18 partes y 216 clases: se escribía a mano. Ahora lo genera
+  `scripts/generar_indice.py`.
+- Cifras antiguas en el README, y número de pruebas fijo en `MANIFEST.md`. Dos pruebas nuevas
+  impiden que reaparezcan.
+
+### Decisión curricular
+
+No se crearon clases nuevas: los vacíos detectados eran de terminología, comparación de marcos y
+precisiones dentro de temas que ya tienen clase. Ninguno justificaba una parte de doce clases.
+
 ## [2.1.0] — 2026-08-19
 
 Cierra el hueco de trazabilidad de las fuentes. El programa citaba obras reales y declaraba qué

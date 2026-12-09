@@ -8,13 +8,13 @@ coincidiendo con lo publicado.
 
 | Métrica | Valor |
 |---|---:|
-| Versión | 2.1.0 |
+| Versión | 2.2.0 |
 | Etapas | 6 |
 | Partes | 25 |
 | Clases | 300 |
 | Clases por parte | 12 |
-| Palabras en las 300 clases | 1.194.368 |
-| Palabras por clase | 3842–4194 (mediana 3976) |
+| Palabras en las 300 clases | 1.195.079 |
+| Palabras por clase | 3842–4194 (mediana 3981) |
 | Diagramas mermaid | 325 (uno por clase y uno por parte) |
 | Conceptos con definición operacional | 1.200 |
 | Decisiones profesionales habilitadas | 300 (una por clase) |
@@ -24,7 +24,7 @@ coincidiendo con lo publicado.
 | Obras en el registro de fuentes | 489 |
 | Obras con localizador verificado (ISBN-13, DOI o URL oficial) | 376 (76%) |
 | Obras pendientes de localizador, declaradas y no borradas | 113 |
-| Documentos transversales (`docs/`) | 19 |
+| Documentos transversales (`docs/`) | 20 |
 | Casos profesionales (`cases/`) | 9 |
 | Proyectos integradores mayores (`projects/`) | 6 |
 | Laboratorios (`labs/`) | 10 |

@@ -111,7 +111,7 @@ class PruebaCurriculoPublicado(unittest.TestCase):
     def test_hay_300_paginas_de_clase(self) -> None:
         self.assertEqual(len(self.paginas), CLASES)
 
-    def test_hay_18_readme_de_parte(self) -> None:
+    def test_cada_parte_tiene_readme(self) -> None:
         self.assertEqual(len(self.partes), PARTES)
         for parte in self.partes:
             self.assertTrue((parte / "README.md").exists(), f"falta README en {parte.name}")
@@ -232,6 +232,8 @@ class PruebaBancoDeActividades(unittest.TestCase):
             "id", "nombre", "familia", "proposito", "ciclos", "asignaturas", "modalidades",
             "contextos", "duracion", "agrupamiento", "pasos", "variante_menor",
             "variante_mayor", "adecuacion", "senal", "clase",
+            "habilidad", "resultados", "requisitos", "materiales", "evidencia",
+            "criterios", "retroalimentacion", "limitaciones", "transferencia",
         }
         for actividad in self.actividades:
             with self.subTest(actividad=actividad["id"]):
@@ -330,6 +332,41 @@ class PruebaDocumentacion(unittest.TestCase):
         for registro in catalogo["catalogo"]:
             with self.subTest(clase=registro["n"]):
                 self.assertTrue((RAIZ / registro["ruta"]).exists())
+
+    def test_las_cifras_escritas_a_mano_en_el_readme_son_las_reales(self) -> None:
+        readme = (RAIZ / "README.md").read_text(encoding="utf-8")
+        curriculo = (RAIZ / "CURRICULUM.md").read_text(encoding="utf-8")
+        catalogo = json.loads((RAIZ / "catalog.json").read_text(encoding="utf-8"))
+        actividades = sum(
+            len(json.loads(a.read_text(encoding="utf-8")))
+            for a in (RAIZ / "manifests" / "pedagogia").glob("actividades-*.json"))
+        for texto in (f"{catalogo['partes']} partes · {catalogo['clases']} clases",
+                      f"{actividades} actividades"):
+            self.assertIn(texto, readme)
+        self.assertIn(f"sus {catalogo['clases']} clases", curriculo)
+
+    def test_el_glosario_tiene_una_entrada_por_termino(self) -> None:
+        glosario = (RAIZ / "docs" / "GLOSARIO.md").read_text(encoding="utf-8")
+        cuerpo = glosario.split("## Términos de las clases", 1)[1]
+        terminos = re.findall(r"^- \*\*(.+?)\*\*", cuerpo, re.M)
+        self.assertEqual(len(terminos), len(set(terminos)))
+
+    def test_la_terminologia_transversal_es_coherente(self) -> None:
+        datos = json.loads((RAIZ / "manifests" / "pedagogia" / "terminologia.json")
+                           .read_text(encoding="utf-8"))
+        nombres = []
+        for familia in datos["familias"]:
+            for termino in familia["terminos"]:
+                nombres.append(termino["termino"])
+                self.assertIn(termino["naturaleza"], datos["naturalezas"])
+                self.assertTrue(termino["definicion"] and termino["distinguir"])
+                self.assertTrue(termino["clases"])
+                for numero in termino["clases"]:
+                    self.assertIn(numero, cargar_clases())
+        self.assertEqual(len(nombres), len(set(nombres)))
+        conceptos = {c[0] for r in cargar_clases().values() for c in r["conceptos"]}
+        for destino in datos["alias"].values():
+            self.assertIn(destino, conceptos)
 
     def test_status_declara_las_cifras_reales(self) -> None:
         status = (RAIZ / "STATUS.md").read_text(encoding="utf-8")

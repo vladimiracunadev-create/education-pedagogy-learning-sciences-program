@@ -12,6 +12,17 @@
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Baja conectividad | 10 min | Grupo completo |
 
+**Habilidad objetivo.** Reconocer las decisiones que guían la resolución experta de un caso.
+
+**Resultados observables.**
+
+- Anota las decisiones y dudas que el docente verbaliza, en orden.
+- Aplica una de esas decisiones en un caso similar.
+
+**Requisitos previos.** El docente debe haber ensayado el caso e identificado de antemano sus puntos de decisión.
+
+**Materiales.** Pizarra o proyector y una hoja para anotar; el caso puede dictarse.
+
 **Cómo se hace.**
 
 1. El docente resuelve un caso verbalizando cada decisión y cada duda.
@@ -26,6 +37,19 @@
 
 **Qué observar.** El paso que nadie anotó es el que hay que explicitar en la práctica guiada.
 
+**Evidencia esperada.** Lista de decisiones anotada por cada estudiante, completada tras la comparación.
+
+**Criterios de logro.**
+
+- Registra decisiones con su motivo y no solo operaciones o resultados.
+- En el caso similar justifica qué decisión toma y por qué.
+
+**Retroalimentación.** Justo después del modelamiento se comparan las listas y el docente repite en cámara lenta el paso omitido.
+
+**Limitaciones.** Observar no equivale a saber hacer, y un solo caso muestra una forma de razonar entre varias posibles.
+
+**Transferencia.** Al enseñar a alguien una tarea doméstica o laboral, decir en voz alta qué se mira antes de cada decisión.
+
 **Fundamento.** Clase 126 del programa.
 
 ## ACT-012 · Ejemplo y contraejemplo
@@ -35,6 +59,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Parvularia · Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Multigrado · Alta diversidad lingüística | 12 min | Parejas |
+
+**Habilidad objetivo.** Delimitar un concepto distinguiendo casos que lo cumplen de otros cercanos.
+
+**Resultados observables.**
+
+- Clasifica casos como ejemplo o contraejemplo del concepto.
+- Formula la regla que separa ambos grupos.
+
+**Requisitos previos.** Haber escuchado o visto una primera presentación del concepto.
+
+**Materiales.** Cuatro casos en tarjetas, objetos de la sala o dibujos en la pizarra.
 
 **Cómo se hace.**
 
@@ -50,6 +85,19 @@
 
 **Qué observar.** El contraejemplo que más confunde marca dónde está el límite real del concepto.
 
+**Evidencia esperada.** Registro por pareja con la clasificación de los casos y la regla formulada.
+
+**Criterios de logro.**
+
+- La regla permite clasificar correctamente un quinto caso no visto.
+- Explica qué rasgo le falta al contraejemplo más cercano.
+
+**Retroalimentación.** Al contrastar con la definición, el docente prueba cada regla con un caso nuevo para mostrar dónde funciona y dónde no.
+
+**Limitaciones.** No sirve bien para nociones de límites graduales o debatidos, y acertar la clasificación no garantiza que se sepa aplicar el concepto.
+
+**Transferencia.** Definir qué cuenta como una norma de convivencia respetada usando dos situaciones que la cumplen y dos que casi la cumplen.
+
 **Fundamento.** Clase 123 del programa.
 
 ## ACT-013 · Lectura con propósito declarado
@@ -59,6 +107,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Baja conectividad · Alta diversidad lingüística | 20 min | Individual |
+
+**Habilidad objetivo.** Seleccionar en un texto la información pertinente a un propósito.
+
+**Resultados observables.**
+
+- Marca o anota solo los fragmentos que responden al propósito declarado.
+- Justifica por qué incluyó un fragmento y descartó otro.
+
+**Requisitos previos.** Decodificar el texto con suficiente autonomía o contar con alguien que lo lea en voz alta.
+
+**Materiales.** Un texto impreso, copiado o proyectado y lápiz; si no se puede rayar, se anotan los números de línea.
 
 **Cómo se hace.**
 
@@ -74,6 +133,19 @@
 
 **Qué observar.** Quien marca todo el texto no está discriminando: necesita el propósito más acotado.
 
+**Evidencia esperada.** Texto marcado o lista de fragmentos seleccionados con la respuesta al propósito.
+
+**Criterios de logro.**
+
+- Los fragmentos elegidos responden efectivamente a lo que se pidió buscar.
+- Puede señalar al menos una información interesante que dejó fuera por no ser pertinente.
+
+**Retroalimentación.** Al contrastar las marcas, en la misma sesión, el docente muestra su propia selección y explica los casos dudosos.
+
+**Limitaciones.** Leer buscando un dato puede hacer perder el sentido global, y no informa sobre la comprensión del resto del texto.
+
+**Transferencia.** Revisar un contrato, un instructivo o una circular buscando solo plazos, costos u obligaciones.
+
 **Fundamento.** Clase 227 del programa.
 
 ## ACT-014 · Del texto al esquema
@@ -83,6 +155,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Ciencias · Historia · Lenguaje · Técnico-profesional | Presencial · Híbrida · En línea | Aula numerosa · Alta diversidad de niveles | 25 min | Parejas |
+
+**Habilidad objetivo.** Representar en un esquema las relaciones entre las ideas de un texto.
+
+**Resultados observables.**
+
+- Construye un esquema con elementos unidos por relaciones nombradas.
+- Explica una diferencia entre su esquema y el de otra pareja.
+
+**Requisitos previos.** Comprender las palabras principales del fragmento y haber visto al menos un tipo de esquema.
+
+**Materiales.** Hojas y lápiz, o tarjetas y trozos de lana sobre la mesa.
 
 **Cómo se hace.**
 
@@ -98,6 +181,19 @@
 
 **Qué observar.** Un esquema que es una lista indica que no se identificaron relaciones.
 
+**Evidencia esperada.** Esquema de la pareja, en papel o fotografiado, con sus conectores escritos.
+
+**Criterios de logro.**
+
+- Cada línea o flecha tiene una palabra que dice qué relación representa.
+- El esquema puede leerse como oraciones que son fieles al texto.
+
+**Retroalimentación.** Mientras las parejas comparan, el docente pide leer en voz alta dos conexiones y señala las que el texto no respalda.
+
+**Limitaciones.** No conviene para textos sin relaciones claras entre ideas, y un esquema prolijo puede ocultar una comprensión superficial.
+
+**Transferencia.** Dibujar cómo se relacionan las personas, pasos o responsables de un proceso de la escuela o del trabajo.
+
 **Fundamento.** Clase 122 del programa.
 
 ## ACT-015 · Preguntas que no se responden con sí
@@ -107,6 +203,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Multigrado | 15 min | Grupo completo |
+
+**Habilidad objetivo.** Responder preguntas abiertas con razones y reaccionar a las ideas de otros.
+
+**Resultados observables.**
+
+- Responde a la pregunta dando al menos una razón.
+- Agrega, matiza o discrepa respecto de la respuesta de un compañero.
+
+**Requisitos previos.** El docente debe preparar de antemano preguntas que admitan más de una respuesta defendible y asegurar un clima sin burlas.
+
+**Materiales.** Las preguntas anotadas y palitos o papeles con números para sortear turnos.
 
 **Cómo se hace.**
 
@@ -122,6 +229,19 @@
 
 **Qué observar.** Si siempre responden los mismos, el mecanismo de selección al azar no está funcionando.
 
+**Evidencia esperada.** Síntesis en la pizarra con las posiciones surgidas y el criterio que las distingue.
+
+**Criterios de logro.**
+
+- La respuesta incluye una justificación relacionada con el contenido.
+- La segunda intervención se refiere explícitamente a lo dicho por la primera.
+
+**Retroalimentación.** Al cierre de cada pregunta el docente sintetiza, destaca qué hizo sólida una razón y qué faltó respaldar.
+
+**Limitaciones.** En grupos grandes solo intervienen unos pocos por sesión, por lo que no permite valorar a cada estudiante.
+
+**Transferencia.** En una asamblea o reunión de equipo, pedir razones antes de votar y responder al argumento anterior.
+
 **Fundamento.** Clase 124 del programa.
 
 ## ACT-016 · Explicar a alguien que no sabe
@@ -131,6 +251,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Alta diversidad lingüística | 12 min | Parejas |
+
+**Habilidad objetivo.** Explicar un concepto con lenguaje claro para quien no lo conoce.
+
+**Resultados observables.**
+
+- Explica el concepto sin usar las palabras prohibidas.
+- Reformula la parte en que su compañero se perdió.
+
+**Requisitos previos.** Haber trabajado el concepto al menos una vez antes.
+
+**Materiales.** Una tarjeta con el concepto y las palabras prohibidas, o su anotación en la pizarra.
 
 **Cómo se hace.**
 
@@ -146,6 +277,19 @@
 
 **Qué observar.** El punto donde se pierde el compañero es el vacío real de comprensión.
 
+**Evidencia esperada.** Nota del compañero con el punto de quiebre y la nueva explicación dicha o escrita.
+
+**Criterios de logro.**
+
+- La explicación evita la jerga sin cambiar el significado del concepto.
+- Incluye un ejemplo que el compañero puede repetir con sus palabras.
+
+**Retroalimentación.** El compañero informa apenas termina la explicación; el docente circula y corrige las imprecisiones antes del cambio de roles o al final.
+
+**Limitaciones.** Un compañero puede dar por entendida una explicación errónea, y la dificultad de expresión oral puede confundirse con falta de comprensión.
+
+**Transferencia.** Explicar a un familiar una indicación técnica, como las condiciones de una garantía, sin usar tecnicismos.
+
 **Fundamento.** Clase 122 del programa.
 
 ## ACT-017 · Ficha de fuente
@@ -155,6 +299,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Media · Adultos · Superior | Historia · Ciencias sociales · Lenguaje | Presencial · Híbrida · En línea | Aula numerosa · Baja conectividad | 25 min | Grupos pequeños |
+
+**Habilidad objetivo.** Analizar el origen de un documento para valorar su contenido.
+
+**Resultados observables.**
+
+- Identifica autor, fecha, destinatario e intención de la fuente, o declara qué no se puede saber.
+- Explica cómo uno de esos datos afecta la lectura del contenido.
+
+**Requisitos previos.** El docente debe conocer la procedencia verificada de la fuente y el contexto mínimo para situarla.
+
+**Materiales.** Copia de la fuente por grupo y una ficha de cuatro preguntas dibujada a mano.
 
 **Cómo se hace.**
 
@@ -170,6 +325,19 @@
 
 **Qué observar.** Si la lectura no cambia al conocer el origen, no se interrogó realmente la fuente.
 
+**Evidencia esperada.** Ficha completada por grupo con la nota sobre cómo cambió la lectura.
+
+**Criterios de logro.**
+
+- Distingue los datos que la fuente informa de los que el grupo infiere.
+- Relaciona la intención atribuida con al menos un indicio del documento.
+
+**Retroalimentación.** En la puesta en común el docente confirma o corrige las atribuciones y muestra en qué indicio apoyarse.
+
+**Limitaciones.** Conocer el origen no basta para saber si lo afirmado es cierto; para eso hay que contrastar con otras fuentes.
+
+**Transferencia.** Ante una cadena de mensajes o una publicación viral, preguntar quién la hizo, cuándo y para qué antes de reenviarla.
+
 **Fundamento.** Clase 227 del programa.
 
 ## ACT-018 · Resumen de una oración
@@ -179,6 +347,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Baja conectividad · Multigrado | 8 min | Individual |
+
+**Habilidad objetivo.** Jerarquizar información y sintetizar la idea principal.
+
+**Resultados observables.**
+
+- Redacta o dice una sola oración con lo esencial de la explicación.
+- Compara oraciones y argumenta cuál recoge mejor la idea central.
+
+**Requisitos previos.** Haber seguido la explicación completa que se va a resumir.
+
+**Materiales.** Un trozo de papel y lápiz.
 
 **Cómo se hace.**
 
@@ -194,6 +373,19 @@
 
 **Qué observar.** Resúmenes que copian el primer párrafo indican que no hubo jerarquización.
 
+**Evidencia esperada.** Papel con la oración de cada estudiante y la oración elegida por el curso en la pizarra.
+
+**Criterios de logro.**
+
+- La oración expresa la idea principal sin enumerar detalles.
+- Se entiende por sí sola y no contradice lo explicado.
+
+**Retroalimentación.** En los minutos siguientes se comentan las cinco oraciones leídas, indicando qué conserva y qué omite cada una.
+
+**Limitaciones.** No sirve para contenidos con varias ideas de igual peso, y una buena oración no demuestra dominio de los detalles.
+
+**Transferencia.** Cerrar un correo, un acta o una conversación larga con una oración que diga qué se decidió.
+
 **Fundamento.** Clase 222 del programa.
 
 ## ACT-019 · Traducción entre representaciones
@@ -203,6 +395,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Básica · Media · Superior | Matemática · Ciencias · Tecnología | Presencial · Híbrida · En línea | Aula numerosa · Alta diversidad de niveles | 20 min | Parejas |
+
+**Habilidad objetivo.** Convertir información entre tabla, gráfico, lenguaje y expresión simbólica.
+
+**Resultados observables.**
+
+- Produce dos representaciones nuevas que conservan los datos o relaciones originales.
+- Señala qué información se ve o se pierde en cada una.
+
+**Requisitos previos.** Haber usado antes cada una de las representaciones que se van a pedir.
+
+**Materiales.** Papel cuadriculado o cuadrícula hecha a mano; semillas o tapas como material concreto.
 
 **Cómo se hace.**
 
@@ -218,6 +421,19 @@
 
 **Qué observar.** La representación que el grupo evita es la que no domina.
 
+**Evidencia esperada.** Hoja de la pareja con las tres representaciones y una nota de contraste.
+
+**Criterios de logro.**
+
+- Un mismo dato puede ubicarse sin contradicción en las tres representaciones.
+- Rótulos, unidades o ejes permiten leer cada representación sin explicación adicional.
+
+**Retroalimentación.** Al contrastar, el docente verifica un punto concreto en cada representación y hace corregir la que no coincida.
+
+**Limitaciones.** Un error de formato, como dibujar mal un eje, puede ocultar que el concepto sí se entiende.
+
+**Transferencia.** Pasar la cuenta de un servicio básico a un gráfico mensual y describir la tendencia en palabras.
+
 **Fundamento.** Clase 292 del programa.
 
 ## ACT-020 · Anticipar la dificultad
@@ -227,6 +443,17 @@
 | Ciclo o edad | Asignaturas | Modalidad | Contexto | Duración | Agrupamiento |
 |---|---|---|---|---:|---|
 | Media · Adultos · Superior | Todas | Presencial · Híbrida · En línea | Aula numerosa · Técnico-profesional | 10 min | Grupos pequeños |
+
+**Habilidad objetivo.** Predecir dificultades de una tarea y ajustar el modo de enfrentarla.
+
+**Resultados observables.**
+
+- Nombra el paso que cree más difícil y da una razón antes de resolver.
+- Contrasta su predicción con lo ocurrido y propone un ajuste.
+
+**Requisitos previos.** Conocer el tipo de tarea lo suficiente para imaginar sus pasos.
+
+**Materiales.** La consigna de la tarea y una hoja con dos columnas: lo previsto y lo ocurrido.
 
 **Cómo se hace.**
 
@@ -241,6 +468,19 @@
 **Adecuación para la diversidad.** Ofrecer una lista de dificultades posibles para quien no logra anticipar en abstracto.
 
 **Qué observar.** La brecha entre predicción y realidad mide la calidad de la metacognición del grupo.
+
+**Evidencia esperada.** Hoja del grupo con la predicción, el contraste y el ajuste propuesto.
+
+**Criterios de logro.**
+
+- La predicción identifica un paso específico y no la tarea en general.
+- El contraste se apoya en algo que pasó al resolver, como un error o una demora.
+
+**Retroalimentación.** Tras resolver, el docente comenta las coincidencias y desajustes entre grupos y muestra cómo verificar el paso que más costó.
+
+**Limitaciones.** Una sola tarea no permite juzgar la capacidad metacognitiva de nadie, y la predicción puede condicionar dónde se pone atención.
+
+**Transferencia.** Antes de preparar un evento o armar un mueble, anticipar el paso crítico y decidir cómo comprobarlo.
 
 **Fundamento.** Clase 021 del programa.
 

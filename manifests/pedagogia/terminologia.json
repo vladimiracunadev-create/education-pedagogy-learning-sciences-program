@@ -1,0 +1,79 @@
+{
+  "descripcion": "Terminología transversal del desarrollo de habilidades. El glosario se genera desde este archivo y desde los conceptos de las clases.",
+  "naturalezas": {
+    "constructo": "Constructo científico: se define en la investigación, tiene (o intenta tener) medidas y se puede someter a evidencia.",
+    "marco": "Marco de competencias: acuerdo de un organismo sobre qué conviene enseñar; orienta, no demuestra que sus categorías existan por separado.",
+    "clasificacion": "Clasificación institucional o normativa: ordena niveles, certificaciones o currículos con efectos administrativos.",
+    "tendencia": "Término de mercado o de uso corriente: etiqueta útil para reconocer un discurso, sin definición estable ni medida propia."
+  },
+  "familias": [
+    {
+      "nombre": "Términos base",
+      "intro": "Las diez palabras que suelen usarse como sinónimos y no lo son. La columna «no confundir» es la decisión práctica.",
+      "terminos": [
+        {"termino": "Conocimiento", "en": "knowledge", "naturaleza": "constructo", "definicion": "lo que una persona sabe sobre hechos, conceptos, principios y procedimientos, disponible en la memoria de largo plazo", "distinguir": "saber algo no garantiza saber usarlo: para eso hay que observar una habilidad o un desempeño", "clases": [17, 121]},
+        {"termino": "Habilidad", "en": "skill", "naturaleza": "constructo", "definicion": "capacidad aprendida de ejecutar una clase de tareas con calidad creciente, que mejora con práctica y retroalimentación en un dominio", "distinguir": "no es genérica por defecto: resolver problemas en historia no demuestra resolverlos en electricidad", "clases": [23, 128]},
+        {"termino": "Capacidad", "en": "capability / capacity", "naturaleza": "constructo", "definicion": "potencial actual de una persona para aprender o realizar algo, dadas sus condiciones y los apoyos disponibles", "distinguir": "no es un techo fijo: cambia con enseñanza, apoyos y contexto; no sirve para etiquetar estudiantes", "clases": [35, 97]},
+        {"termino": "Destreza", "en": "dexterity / proficiency", "naturaleza": "constructo", "definicion": "ejecución fluida y precisa de un procedimiento, por lo general motor o técnico, conseguida mediante práctica repetida y corregida", "distinguir": "es la parte automatizada de una habilidad; no incluye decidir cuándo conviene usarla", "clases": [75, 128]},
+        {"termino": "Aptitud", "en": "aptitude", "naturaleza": "constructo", "definicion": "predisposición relativamente estable que influye en la rapidez con que se aprende en un tipo de tarea y bajo cierta enseñanza", "distinguir": "se infiere con instrumentos estandarizados cuya aplicación e interpretación tienen restricciones profesionales; no es logro", "clases": [35, 140]},
+        {"termino": "Actitud", "en": "attitude", "naturaleza": "constructo", "definicion": "disposición evaluativa aprendida hacia un objeto, una persona o una actividad, que inclina a actuar de cierta manera", "distinguir": "se infiere de conductas en varias situaciones; una declaración en una encuesta no basta", "clases": [22, 76]},
+        {"termino": "Competencia", "en": "competence / competency", "naturaleza": "marco", "definicion": "actuación en una situación que moviliza de forma integrada conocimientos, habilidades, actitudes y valores para responder a una demanda", "distinguir": "no se observa directamente: se infiere de varios desempeños en situaciones distintas", "clases": [73, 111, 239]},
+        {"termino": "Experiencia", "en": "experience", "naturaleza": "constructo", "definicion": "historia de participación en actividades que puede producir aprendizaje cuando hay reflexión, retroalimentación y variación", "distinguir": "años en un puesto no equivalen a pericia: sin retroalimentación la práctica estabiliza errores", "clases": [86, 94]},
+        {"termino": "Talento", "en": "talent", "naturaleza": "tendencia", "definicion": "etiqueta para un rendimiento alto o rápido en un campo, que mezcla aptitud, oportunidad, práctica e interés", "distinguir": "en educación conviene hablar de altas capacidades con criterios explícitos; «talento» en recursos humanos significa otra cosa", "clases": [107, 250]},
+        {"termino": "Desempeño", "en": "performance", "naturaleza": "constructo", "definicion": "lo que una persona efectivamente hace en una tarea concreta, en un momento y bajo ciertas condiciones", "distinguir": "es la evidencia, no el aprendizaje: un buen desempeño inmediato puede no durar ni transferirse", "clases": [136, 20]}
+      ]
+    },
+    {
+      "nombre": "Tipos de competencias y habilidades",
+      "intro": "Categorías que se solapan: sirven para planificar qué enseñar y observar, no para dividir a la persona en compartimentos.",
+      "terminos": [
+        {"termino": "Competencia educativa", "naturaleza": "marco", "definicion": "competencia que un currículo declara como meta de formación y que se enseña y evalúa dentro de un trayecto", "distinguir": "describe lo que se busca formar, no lo que exige un puesto determinado", "clases": [111, 112]},
+        {"termino": "Competencia profesional", "naturaleza": "clasificacion", "definicion": "desempeño esperado en el ejercicio de una ocupación, definido con criterios del sector y a veces certificable", "distinguir": "una carrera puede formar competencias profesionales, pero certificarlas laboralmente es un proceso distinto", "clases": [73, 80]},
+        {"termino": "Competencia disciplinar", "naturaleza": "marco", "definicion": "actuación que depende del conocimiento y los modos de razonar propios de una disciplina", "distinguir": "sin contenido disciplinar no hay competencia disciplinar que observar", "clases": [227, 121]},
+        {"termino": "Competencia transversal", "naturaleza": "marco", "definicion": "actuación que se requiere en varias asignaturas u ocupaciones y que igual debe aprenderse dentro de contextos concretos", "distinguir": "transversal no significa que transfiera sola ni que pueda enseñarse en abstracto", "clases": [82, 23]},
+        {"termino": "Habilidad cognitiva", "en": "cognitive skill", "naturaleza": "constructo", "definicion": "habilidad que descansa en el procesamiento de información: atender, comprender, razonar, recordar y resolver problemas", "distinguir": "entrenar tareas cognitivas aisladas rara vez mejora otras distintas", "clases": [18, 28]},
+        {"termino": "Habilidad metacognitiva", "en": "metacognitive skill", "naturaleza": "constructo", "definicion": "habilidad para planificar, monitorear y evaluar el propio aprendizaje y ajustar la estrategia", "distinguir": "se observa en lo que el estudiante hace al trabarse, no en lo que declara sobre sí mismo", "clases": [21, 87]},
+        {"termino": "Habilidad socioemocional", "en": "social and emotional skill", "naturaleza": "marco", "definicion": "habilidad para reconocer y regular emociones, relacionarse, colaborar y decidir con responsabilidad en situaciones concretas", "distinguir": "no es un rasgo de personalidad que se califique ni un diagnóstico de salud mental", "clases": [29, 280]},
+        {"termino": "Habilidad técnica", "en": "technical skill", "naturaleza": "constructo", "definicion": "habilidad para ejecutar procedimientos propios de un oficio o disciplina con estándares de calidad y seguridad", "distinguir": "incluye decidir y verificar, no solo repetir el procedimiento", "clases": [75, 76]},
+        {"termino": "Habilidad práctica", "en": "practical skill", "naturaleza": "constructo", "definicion": "habilidad que se manifiesta al actuar sobre materiales, equipos, personas o situaciones reales o simuladas", "distinguir": "explicarla correctamente no demuestra poder ejecutarla", "clases": [74, 174]},
+        {"termino": "Habilidad digital", "en": "digital skill", "naturaleza": "marco", "definicion": "habilidad para buscar, evaluar, producir, comunicar y protegerse en entornos digitales", "distinguir": "usar un dispositivo con soltura no implica evaluar información ni cuidar datos", "clases": [56, 157]},
+        {"termino": "Habilidad relacionada con IA", "en": "AI literacy skill", "naturaleza": "marco", "definicion": "habilidad para comprender qué hace un sistema de IA, usarlo con un propósito, verificar sus salidas y decidir cuándo no usarlo", "distinguir": "redactar instrucciones es solo una parte; sin verificación disciplinar no hay competencia", "clases": [163, 164]},
+        {"termino": "Habilidad adaptativa", "en": "adaptive skill", "naturaleza": "constructo", "definicion": "en educación especial, destrezas conceptuales, sociales y prácticas de la vida diaria; en el discurso laboral, ajustarse a cambios", "distinguir": "son dos usos distintos: declarar cuál se usa antes de planificar o evaluar", "clases": [106, 245]},
+        {"termino": "Habilidad transferible", "en": "transferable skill", "naturaleza": "tendencia", "definicion": "habilidad que se espera usar en contextos distintos de aquel donde se aprendió", "distinguir": "la transferibilidad se demuestra con evidencia en el contexto nuevo; no es una propiedad que se declare", "clases": [23, 90]}
+      ]
+    },
+    {
+      "nombre": "Términos del mercado laboral",
+      "intro": "Aparecen en perfiles de egreso, ofertas y discursos de capacitación. Se reconocen, pero no se usan como resultado de aprendizaje sin traducirlos a un desempeño observable.",
+      "terminos": [
+        {"termino": "Hard skills", "naturaleza": "tendencia", "definicion": "nombre laboral para habilidades técnicas o disciplinares que suelen certificarse o probarse con tareas", "distinguir": "traducir a la habilidad técnica concreta y su estándar de desempeño", "clases": [73]},
+        {"termino": "Soft skills", "naturaleza": "tendencia", "definicion": "nombre laboral para un conjunto heterogéneo de habilidades socioemocionales, actitudes y rasgos", "distinguir": "traducir cada una a conductas en situaciones; no calificar personalidad", "clases": [82, 29]},
+        {"termino": "Power skills", "naturaleza": "tendencia", "definicion": "reformulación comercial de «soft skills» que busca subrayar su valor, sin constructo nuevo", "distinguir": "no agrega nada evaluable: usar la habilidad específica", "clases": [82]},
+        {"termino": "Durable skills", "naturaleza": "tendencia", "definicion": "habilidades que se suponen vigentes pese al cambio tecnológico, frente a las técnicas de ciclo corto", "distinguir": "la durabilidad es una hipótesis sobre el mercado, no una propiedad medida del aprendizaje", "clases": [90]},
+        {"termino": "Future skills", "naturaleza": "tendencia", "definicion": "listas prospectivas de habilidades que informes de organismos y empresas anticipan como demandadas", "distinguir": "son pronósticos con fecha: citar quién los hace, con qué método y cuándo", "clases": [90, 83]},
+        {"termino": "Meta-skills", "naturaleza": "tendencia", "definicion": "etiqueta para habilidades que ayudan a adquirir otras, como aprender a aprender o autorregularse", "distinguir": "preferir los constructos con investigación propia: metacognición y autorregulación", "clases": [21]},
+        {"termino": "Life skills", "naturaleza": "marco", "definicion": "habilidades para la vida: conjunto psicosocial y práctico promovido por organismos internacionales en salud y educación", "distinguir": "cada organismo lista las suyas; declarar cuál se adopta", "clases": [280, 29]},
+        {"termino": "Habilidades del siglo XXI", "en": "21st century skills", "naturaleza": "tendencia", "definicion": "denominación paraguas para pensamiento crítico, colaboración, alfabetización digital y otras metas, según cada marco", "distinguir": "casi ninguna es nueva; la discusión útil es cómo se enseñan dentro de contenidos", "clases": [239]},
+        {"termino": "Las cuatro C", "naturaleza": "tendencia", "definicion": "comunicación, colaboración, creatividad y pensamiento crítico, popularizadas por coaliciones educativas y empresariales", "distinguir": "no son una taxonomía ni una teoría; dependen del conocimiento del dominio", "clases": [239, 129]}
+      ]
+    },
+    {
+      "nombre": "Formación a lo largo de la vida",
+      "intro": "Vocabulario de la formación técnico-profesional, de adultos y de las transiciones laborales.",
+      "terminos": [
+        {"termino": "Aprendizaje a lo largo de la vida", "en": "lifelong learning", "naturaleza": "marco", "definicion": "aprendizaje formal, no formal e informal en todas las edades, con propósitos personales, cívicos y laborales", "distinguir": "no se reduce a capacitación para el empleo", "clases": [6, 34]},
+        {"termino": "Upskilling", "naturaleza": "tendencia", "definicion": "formación que profundiza o actualiza competencias para seguir en la misma ocupación o avanzar en ella", "distinguir": "requiere diagnóstico de brecha y oportunidad real de aplicar lo aprendido", "clases": [90]},
+        {"termino": "Reskilling", "naturaleza": "tendencia", "definicion": "formación para desempeñar una ocupación distinta de la actual", "distinguir": "exige reconocer lo que la persona ya sabe y declarar la probabilidad real de reconversión", "clases": [90]},
+        {"termino": "Cross-skilling", "naturaleza": "tendencia", "definicion": "formación en funciones de áreas vecinas para ampliar lo que una persona puede hacer sin cambiar de ocupación", "distinguir": "no es sumar tareas sin tiempo, práctica ni reconocimiento", "clases": [90]},
+        {"termino": "Certificación de competencias laborales", "naturaleza": "clasificacion", "definicion": "reconocimiento formal, mediante evaluación contra un estándar del sector, de competencias adquiridas por cualquier vía", "distinguir": "en Chile la regula la Ley 20.267 y su sistema se identifica como ChileValora; no es un título ni un curso", "clases": [73, 89]},
+        {"termino": "Marco de cualificaciones", "naturaleza": "clasificacion", "definicion": "instrumento que ordena cualificaciones por niveles de resultados de aprendizaje para conectar trayectorias", "distinguir": "describe niveles; no evalúa personas ni equivale a un currículo", "clases": [73, 82]}
+      ]
+    }
+  ],
+  "alias": {
+    "Funciones ejecutivas": "Función ejecutiva",
+    "Efecto de la experticia": "Efecto de reversión por experticia",
+    "Scaffolding": "Andamiaje",
+    "Comunicación aumentativa": "Comunicación aumentativa y alternativa"
+  }
+}

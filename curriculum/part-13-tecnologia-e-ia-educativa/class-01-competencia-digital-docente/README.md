@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-La competencia digital docente no se mide por la cantidad de herramientas que se dominan sino por la calidad de las decisiones que se toman con ellas. Los marcos de referencia internacionales coinciden en un núcleo: uso profesional, selección y creación de recursos, enseñanza y evaluación mediadas, empoderamiento de los estudiantes y desarrollo de su competencia digital. A eso se suma un componente que se volvió urgente: protección de datos y criterio ético.
+La competencia digital docente no se mide por la cantidad de herramientas que se dominan sino por la calidad de las decisiones que se toman con ellas. Los marcos de referencia internacionales coinciden en un núcleo: uso profesional, selección y creación de recursos, enseñanza y evaluación mediadas, empoderamiento de los estudiantes y desarrollo de su competencia digital. A eso se suma un componente que se volvió urgente: protección de datos y criterio ético. Conviene distinguir DigCompEdu, que describe competencias de quienes educan, de DigComp 3.0, que describe las de la ciudadanía y sirve para pensar lo que aprenden los estudiantes.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

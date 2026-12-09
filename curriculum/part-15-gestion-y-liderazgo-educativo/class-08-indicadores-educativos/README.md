@@ -125,7 +125,7 @@ Cada indicador debe tener una decisión asociada: si baja la asistencia de un gr
 
 ### 5. Qué sostiene la evidencia y qué no
 
-Todo indicador induce conducta: lo que se mide se prioriza y lo que no se mide se abandona. Los sistemas de rendición de cuentas de alta consecuencia producen efectos documentados de estrechamiento curricular y de selección de estudiantes. Diseñar indicadores incluye anticipar esos efectos y, cuando se pueda, medir también aquello que el sistema podría estar sacrificando para mejorar la cifra observada.
+Todo indicador induce conducta: lo que se mide se prioriza y lo que no se mide se abandona. Los sistemas de rendición de cuentas de alta consecuencia producen efectos documentados de estrechamiento curricular y de selección de estudiantes. Diseñar indicadores incluye anticipar esos efectos y, cuando se pueda, medir también aquello que el sistema podría estar sacrificando para mejorar la cifra observada. En Chile los Indicadores de Desarrollo Personal y Social se obtienen en buena parte de cuestionarios y describen establecimientos: no sirven para calificar habilidades socioemocionales de un estudiante.
 
 > **Cómo leer el estado de evidencia `CONSISTENTE`.** La evidencia es amplia y coherente, pero proviene sobre todo de estudios correlacionales, de síntesis con heterogeneidad alta o de contextos distintos al tuyo. Sirve para orientar la decisión y exige que compruebes el efecto en tu propio grupo.
 

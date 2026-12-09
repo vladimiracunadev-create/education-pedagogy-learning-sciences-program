@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-Todo sistema educativo tiene varios currículos operando a la vez, y la distancia entre ellos explica buena parte de sus resultados. Un objetivo declarado que nadie enseña no existe; uno enseñado que nadie evalúa se olvida; y lo evaluado se convierte en el currículo real porque es lo que tiene consecuencias. A eso se suma el currículo oculto: la puntualidad, la obediencia, la competencia o la colaboración se aprenden por cómo funciona la institución, no por lo que declara.
+Todo sistema educativo tiene varios currículos operando a la vez, y la distancia entre ellos explica buena parte de sus resultados. Un objetivo declarado que nadie enseña no existe; uno enseñado que nadie evalúa se olvida; y lo evaluado se convierte en el currículo real porque es lo que tiene consecuencias. A eso se suma el currículo oculto: la puntualidad, la obediencia, la competencia o la colaboración se aprenden por cómo funciona la institución, no por lo que declara. En Chile las Bases Curriculares combinan objetivos por asignatura con Objetivos de Aprendizaje Transversales: planificar solo los primeros deja las habilidades transversales sin responsable ni evidencia.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

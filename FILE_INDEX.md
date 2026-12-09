@@ -22,7 +22,7 @@
 | [`SUPPORT.md`](SUPPORT.md) | cómo pedir ayuda y dónde |
 | [`SYLLABUS.md`](SYLLABUS.md) | programa detallado con decisiones y evidencias por clase |
 | [`VERSION`](VERSION) | versión vigente del programa |
-| [`catalog.json`](catalog.json) | catálogo de las 300 clases legible por máquina |
+| [`catalog.json`](catalog.json) | catálogo de las clases legible por máquina |
 | [`requirements.txt`](requirements.txt) | dependencias opcionales de los generadores |
 
 ## Directorios
@@ -35,10 +35,10 @@
 | `chile-education-system/` | 9 | marco institucional y normativo chileno |
 | `curriculum/` | 325 | las 25 partes y sus 300 clases, generadas desde `manifests/` |
 | `datasets/` | 2 | datos sintéticos para practicar análisis |
-| `docs/` | 19 | documentos transversales: metodología, guías, bibliografía, marcos y protocolos |
+| `docs/` | 20 | documentos transversales: metodología, guías, bibliografía, marcos y protocolos |
 | `international-education/` | 1 | comparación internacional de sistemas educativos |
 | `labs/` | 13 | laboratorios y simuladores de práctica |
-| `manifests/` | 35 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
+| `manifests/` | 37 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
 | `notebooks/` | 1 | actividades analíticas reproducibles |
 | `papers/` | 1 | plantilla de revisión crítica de artículos |
 | `projects/` | 6 | proyectos integradores mayores del programa |
@@ -489,6 +489,7 @@
 | [`docs/GLOSARIO.md`](docs/GLOSARIO.md) | Glosario del programa |
 | [`docs/GUIA_DEL_ESTUDIANTE.md`](docs/GUIA_DEL_ESTUDIANTE.md) | Guía del estudiante |
 | [`docs/GUIA_DEL_FORMADOR.md`](docs/GUIA_DEL_FORMADOR.md) | Guía del formador |
+| [`docs/HABILIDADES_Y_COMPETENCIAS.md`](docs/HABILIDADES_Y_COMPETENCIAS.md) | Habilidades y competencias |
 | [`docs/IA_EN_EDUCACION.md`](docs/IA_EN_EDUCACION.md) | Inteligencia artificial en educación |
 | [`docs/INCLUSION_Y_DUA.md`](docs/INCLUSION_Y_DUA.md) | Inclusión y Diseño Universal para el Aprendizaje |
 | [`docs/MARCO_CHILE.md`](docs/MARCO_CHILE.md) | Marco institucional y normativo chileno |

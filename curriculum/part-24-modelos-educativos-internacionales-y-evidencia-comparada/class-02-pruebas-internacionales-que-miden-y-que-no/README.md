@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-Las pruebas internacionales son instrumentos técnicamente serios y la discusión pública los usa mal. Miden desempeño en dominios acotados, con muestras y escalas definidas, y permiten comparar tendencias en el tiempo mejor que posiciones puntuales. Lo que no permiten es atribuir causas: un país que sube puede haberlo hecho por cambios demográficos, por variaciones de cobertura o por factores ajenos a su política educativa. Y buena parte de las diferencias de ranking cae dentro del margen de error.
+Las pruebas internacionales son instrumentos técnicamente serios y la discusión pública los usa mal. Miden desempeño en dominios acotados, con muestras y escalas definidas, y permiten comparar tendencias en el tiempo mejor que posiciones puntuales. Lo que no permiten es atribuir causas: un país que sube puede haberlo hecho por cambios demográficos, por variaciones de cobertura o por factores ajenos a su política educativa. Y buena parte de las diferencias de ranking cae dentro del margen de error. PISA evalúa a estudiantes de 15 años y PIAAC competencias de adultos en lectura, numeración y resolución adaptativa de problemas: responden preguntas distintas y sus resultados no se intercambian.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

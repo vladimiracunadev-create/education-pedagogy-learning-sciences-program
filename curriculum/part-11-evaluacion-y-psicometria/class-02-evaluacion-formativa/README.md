@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-Un sistema formativo define pocos instrumentos —verificación en clase, tareas breves con retroalimentación, tarjetas de salida—, su periodicidad y qué decisión activa cada resultado. La ausencia de calificación es lo que permite que el estudiante muestre lo que realmente no entiende, y es también lo primero que las instituciones piden eliminar. El criterio que distingue lo formativo no es el instrumento sino su uso: si el resultado no cambia la clase siguiente, la evaluación fue sumativa aunque se llame de otra manera.
+Un sistema formativo define pocos instrumentos —verificación en clase, tareas breves con retroalimentación, tarjetas de salida—, su periodicidad y qué decisión activa cada resultado. La ausencia de calificación es lo que permite que el estudiante muestre lo que realmente no entiende, y es también lo primero que las instituciones piden eliminar. El criterio que distingue lo formativo no es el instrumento sino su uso: si el resultado no cambia la clase siguiente, la evaluación fue sumativa aunque se llame de otra manera. La autoevaluación y la coevaluación sirven cuando los criterios son conocidos y se practica el juicio con ejemplos. Su producto útil es la revisión del trabajo, no una nota: usadas para calificar sin entrenamiento, suelen reflejar confianza o afinidad.
 
 ### 5. Qué sostiene la evidencia y qué no
 

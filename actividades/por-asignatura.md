@@ -77,7 +77,7 @@ Las actividades marcadas como transversales sirven en cualquier asignatura; el r
 
 ## Matemática
 
-*7 actividades.*
+*8 actividades.*
 
 | Código | Actividad | Duración | Agrupamiento |
 |---|---|---:|---|
@@ -88,10 +88,11 @@ Las actividades marcadas como transversales sirven en cualquier asignatura; el r
 | `ACT-025` | [ACT-025 · Del ejemplo resuelto al problema](practica-y-consolidacion.md#act-025-del-ejemplo-resuelto-al-problema) | 30 min | Individual |
 | `ACT-040` | [ACT-040 · Problema con datos repartidos](colaboracion-y-discusion.md#act-040-problema-con-datos-repartidos) | 40 min | Grupos pequeños |
 | `ACT-050` | [ACT-050 · Medición breve repetible](evaluacion-formativa-y-retroalimentacion.md#act-050-medicion-breve-repetible) | 5 min | Individual |
+| `ACT-064` | [ACT-064 · Instrucciones para un robot literal](desarrollo-de-habilidades-y-competencias.md#act-064-instrucciones-para-un-robot-literal) | 25 min | Parejas |
 
 ## Orientación
 
-*4 actividades.*
+*5 actividades.*
 
 | Código | Actividad | Duración | Agrupamiento |
 |---|---|---:|---|
@@ -99,19 +100,21 @@ Las actividades marcadas como transversales sirven en cualquier asignatura; el r
 | `ACT-053` | [ACT-053 · Acuerdo de curso construido](convivencia-motivacion-y-clima.md#act-053-acuerdo-de-curso-construido) | 45 min | Grupo completo |
 | `ACT-057` | [ACT-057 · Reparación en vez de disculpa](convivencia-motivacion-y-clima.md#act-057-reparacion-en-vez-de-disculpa) | 20 min | Grupos pequeños |
 | `ACT-059` | [ACT-059 · Bitácora de la semana difícil](convivencia-motivacion-y-clima.md#act-059-bitacora-de-la-semana-dificil) | 10 min | Individual |
+| `ACT-068` | [ACT-068 · Pausa, nombro y elijo](desarrollo-de-habilidades-y-competencias.md#act-068-pausa-nombro-y-elijo) | 20 min | Grupos de 4 |
 
 ## Tecnología
 
-*2 actividades.*
+*3 actividades.*
 
 | Código | Actividad | Duración | Agrupamiento |
 |---|---|---:|---|
 | `ACT-009` | [ACT-009 · Historia del problema](activacion-y-conocimiento-previo.md#act-009-historia-del-problema) | 12 min | Grupo completo |
 | `ACT-019` | [ACT-019 · Traducción entre representaciones](comprension-y-procesamiento.md#act-019-traduccion-entre-representaciones) | 20 min | Parejas |
+| `ACT-064` | [ACT-064 · Instrucciones para un robot literal](desarrollo-de-habilidades-y-competencias.md#act-064-instrucciones-para-un-robot-literal) | 25 min | Parejas |
 
 ## Todas
 
-*48 actividades.*
+*59 actividades.*
 
 | Código | Actividad | Duración | Agrupamiento |
 |---|---|---:|---|
@@ -163,6 +166,17 @@ Las actividades marcadas como transversales sirven en cualquier asignatura; el r
 | `ACT-058` | [ACT-058 · Panel de progreso del curso](convivencia-motivacion-y-clima.md#act-058-panel-de-progreso-del-curso) | 5 min | Grupo completo |
 | `ACT-059` | [ACT-059 · Bitácora de la semana difícil](convivencia-motivacion-y-clima.md#act-059-bitacora-de-la-semana-dificil) | 10 min | Individual |
 | `ACT-060` | [ACT-060 · Cierre con sentido declarado](convivencia-motivacion-y-clima.md#act-060-cierre-con-sentido-declarado) | 5 min | Grupo completo |
+| `ACT-061` | [ACT-061 · Lista de cotejo antes de entregar](desarrollo-de-habilidades-y-competencias.md#act-061-lista-de-cotejo-antes-de-entregar) | 15 min | Individual |
+| `ACT-062` | [ACT-062 · Coevaluación con un solo criterio](desarrollo-de-habilidades-y-competencias.md#act-062-coevaluacion-con-un-solo-criterio) | 20 min | Parejas |
+| `ACT-063` | [ACT-063 · Veinte usos y un criterio](desarrollo-de-habilidades-y-competencias.md#act-063-veinte-usos-y-un-criterio) | 25 min | Grupos de 3 |
+| `ACT-065` | [ACT-065 · Verificar antes de creer a la IA](desarrollo-de-habilidades-y-competencias.md#act-065-verificar-antes-de-creer-a-la-ia) | 35 min | Parejas |
+| `ACT-066` | [ACT-066 · Simulación con consecuencias y repetición](desarrollo-de-habilidades-y-competencias.md#act-066-simulacion-con-consecuencias-y-repeticion) | 45 min | Grupos de 3 |
+| `ACT-067` | [ACT-067 · Dos casos, una misma estructura](desarrollo-de-habilidades-y-competencias.md#act-067-dos-casos-una-misma-estructura) | 30 min | Parejas |
+| `ACT-068` | [ACT-068 · Pausa, nombro y elijo](desarrollo-de-habilidades-y-competencias.md#act-068-pausa-nombro-y-elijo) | 20 min | Grupos de 4 |
+| `ACT-069` | [ACT-069 · Mapa de lo que ya sé hacer](desarrollo-de-habilidades-y-competencias.md#act-069-mapa-de-lo-que-ya-se-hacer) | 40 min | Individual |
+| `ACT-070` | [ACT-070 · Meta, estrategia y balance](desarrollo-de-habilidades-y-competencias.md#act-070-meta-estrategia-y-balance) | 15 min | Individual |
+| `ACT-071` | [ACT-071 · Acuerdo de equipo con evidencia](desarrollo-de-habilidades-y-competencias.md#act-071-acuerdo-de-equipo-con-evidencia) | 40 min | Grupos de 4 |
+| `ACT-072` | [ACT-072 · La misma habilidad, otro escenario](desarrollo-de-habilidades-y-competencias.md#act-072-la-misma-habilidad-otro-escenario) | 30 min | Individual |
 
 ## Técnico-profesional
 

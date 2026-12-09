@@ -15,7 +15,7 @@ específicas, desafíos del aula, diversidad, bienestar docente y evidencia comp
 [![Seguridad](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml)
 [![CodeQL](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml)
 
-[![Versión](https://img.shields.io/badge/versión-2.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-2.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Clases](https://img.shields.io/badge/clases-300%20·%2025%20partes-7c5cff?style=for-the-badge)](CURRICULUM.md)
 [![Contenido](https://img.shields.io/badge/contenido-1.189.170%20palabras-2e8b57?style=for-the-badge)](MANIFEST.md)
 [![Rutas](https://img.shields.io/badge/rutas%20por%20rol-14-007c83?style=for-the-badge)](rutas/README.md)
@@ -110,7 +110,7 @@ obligatorias que el CI verifica:
 | 🏆 Evaluación | 300 evidencias de aprendizaje, 900 preguntas de comprobación, rúbrica maestra |
 | 🧭 Rutas por rol | 14 guías de carrera con día a día, ruta, credenciales y mitos del oficio |
 | 📖 Documentación | 17 documentos transversales, protocolo ético y guías de estudiante y formador |
-| 🧰 Actividades | banco de 60 actividades de aula, filtrables por edad, asignatura, modalidad y contexto |
+| 🧰 Actividades | banco de 72 actividades de aula, filtrables por edad, asignatura, modalidad y contexto |
 | 🖥️ Portal | sitio estático con buscador de las 300 clases, tema claro/oscuro y enlaces verificados |
 | 🏫 Capacitación | paquete exportable a LMS: HTML por lección, `manifiesto.json` y `programa.csv` |
 | 🔁 Reproducibilidad | todo lo publicado se regenera desde `manifests/`; el CI falla si difiere |
@@ -246,9 +246,18 @@ Este es el rasgo que ordena el programa: **ninguna clase afirma más de lo que p
 [Laboratorios](labs/README.md) · [Plantillas](templates/README.md) ·
 [Evaluación](assessments/README.md)
 
+## 🧗 Habilidades y competencias
+
+Cómo se adquieren, desarrollan, transfieren y evalúan las habilidades a lo largo de la vida, sin
+convertir etiquetas de mercado en categorías científicas:
+[**Habilidades y competencias**](docs/HABILIDADES_Y_COMPETENCIAS.md) compara marcos (Bloom, SOLO,
+OCDE, CASEL, DUA, DigComp, EntreComp, GreenComp y marcos chilenos), relaciona cada familia de
+habilidades con las etapas vitales y declara la evidencia y los límites de cada estrategia. La
+[terminología transversal](docs/GLOSARIO.md#terminología-transversal) abre el glosario.
+
 ## 🧰 Banco de actividades prácticas
 
-**60 actividades de aula listas para usar**, en seis familias según el problema que resuelven.
+**72 actividades de aula listas para usar**, en siete familias según el problema que resuelven.
 Ninguna es una idea suelta: cada una declara la clase del programa que la fundamenta.
 
 | Familia | Qué resuelve | Actividades |
@@ -259,9 +268,11 @@ Ninguna es una idea suelta: cada una declara la clase del programa que la fundam
 | 🤝 **[Colaboración y discusión](actividades/colaboracion-y-discusion.md)** | trabajo entre pares con responsabilidad real | 10 |
 | 📥 **[Evaluación formativa](actividades/evaluacion-formativa-y-retroalimentacion.md)** | obtener evidencia y devolverla a tiempo | 10 |
 | 🕊️ **[Convivencia, motivación y clima](actividades/convivencia-motivacion-y-clima.md)** | sostener las condiciones que hacen posible enseñar | 10 |
+| 🧗 **[Desarrollo de habilidades](actividades/desarrollo-de-habilidades-y-competencias.md)** | enseñar y observar habilidades concretas y su transferencia | 12 |
 
-Cada ficha declara **duración, agrupamiento, variante para estudiantes menores y mayores,
-adecuación para la diversidad del curso y qué observar** para saber si funcionó. El banco se
+Cada ficha declara **habilidad objetivo, resultados observables, requisitos, materiales,
+secuencia, adaptaciones, evidencia, criterios de logro, retroalimentación, limitaciones y
+transferencia**. El banco se
 recorre además por [ciclo y edad](actividades/por-ciclo.md), por
 [asignatura](actividades/por-asignatura.md) y por
 [modalidad y contexto](actividades/por-contexto.md) —aula numerosa, multigrado, rural, baja
@@ -306,7 +317,7 @@ progresa y qué mitos lo rodean.
 | 📊 **[Especialista en evaluación](rutas/especialista-evaluacion.md)** | 00–02 · 09 · 11 · 16 · 17 | 108 | Argumento de validez con análisis de ítems |
 | 🤖 **[Especialista en IA educativa](rutas/especialista-ia-educativa.md)** | 00–02 · 09–11 · 13 · 16 | 120 | Tutor documentado con resguardo de datos |
 | 🔬 **[Investigador educativo](rutas/investigador-educativo.md)** | 00–02 · 11 · 16 · 17 | 84 | Investigación con ética y límites declarados |
-| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 216 | Formación docente con cambio de práctica medido |
+| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 300 | Formación docente con cambio de práctica medido |
 
 ➡️ **[Ver todas las rutas con su guía completa](rutas/README.md)** ·
 [Rutas por objetivo de aprendizaje](docs/RUTAS_DE_APRENDIZAJE.md)
@@ -365,7 +376,7 @@ python -m http.server 8000 --directory site
 ```bash
 python scripts/generar_clases.py         # 300 clases + 25 páginas de parte
 python scripts/generar_indice.py         # STATUS, SYLLABUS, MANIFEST, FILE_INDEX, glosario y catálogo
-python scripts/generar_actividades.py     # banco de 60 actividades prácticas
+python scripts/generar_actividades.py     # banco de 72 actividades prácticas
 python scripts/generar_sitio.py          # portal estático en site/
 python scripts/exportar_capacitacion.py  # paquete para LMS en capacitacion/
 ```
@@ -544,9 +555,9 @@ original: **ninguna obra se reproduce**, se cita para orientar la lectura direct
 
 ```text
 manifests/     fuente única de verdad: nada de curriculum/ se edita a mano
-curriculum/    18 partes · 216 clases generadas
+curriculum/    25 partes · 300 clases generadas
 rutas/         14 guías de carrera por rol
-actividades/   banco de 60 actividades de aula, generado desde manifests/
+actividades/   banco de 72 actividades de aula, generado desde manifests/
 docs/          metodología, guías, bibliografía, glosario, marcos y protocolos
 scripts/       generadores y validadores (solo biblioteca estándar de Python)
 tests/         pruebas estructurales del repositorio

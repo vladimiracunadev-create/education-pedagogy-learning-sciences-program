@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-Diseñar la sesión implica calcular el tiempo de práctica efectiva por estudiante y organizar estaciones o tareas paralelas para que nadie espere sin hacer nada. La verificación individual al cierre es indispensable: sin ella, el estudiante que nunca ejecutó correctamente pasa inadvertido hasta la evaluación final. El cálculo suele ser revelador: con veinticinco estudiantes, cuatro puestos de trabajo y noventa minutos, cada uno dispone de unos catorce minutos de máquina, y toda la planificación debe construirse sobre esa cifra y no sobre la duración nominal del taller.
+Diseñar la sesión implica calcular el tiempo de práctica efectiva por estudiante y organizar estaciones o tareas paralelas para que nadie espere sin hacer nada. La verificación individual al cierre es indispensable: sin ella, el estudiante que nunca ejecutó correctamente pasa inadvertido hasta la evaluación final. El cálculo suele ser revelador: con veinticinco estudiantes, cuatro puestos de trabajo y noventa minutos, cada uno dispone de unos catorce minutos de máquina, y toda la planificación debe construirse sobre esa cifra y no sobre la duración nominal del taller. La simulación permite ensayar actuaciones de riesgo o poco frecuentes antes de ejecutarlas en contexto real. Rinde cuando declara el desempeño esperado, ofrece devolución sobre conductas registradas y permite repetir el intento; una simulación vistosa sin esa devolución es solo una experiencia.
 
 ### 5. Qué sostiene la evidencia y qué no
 

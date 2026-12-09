@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-La decisión práctica no es adherir a un bando sino explicitar la estructura: qué parte del programa se organiza por competencias, qué parte conserva progresión disciplinar y cómo se articulan. Los programas técnicos y profesionales suelen requerir lo primero; las disciplinas con estructura jerárquica fuerte —matemática, ciencias— pierden si se desarma su progresión. Y conviene decidirlo antes de escribir el plan, porque mezclar ambas lógicas sin declararlo produce programas donde nadie sabe si lo que se evalúa es el desempeño integrado o el contenido de la unidad.
+La decisión práctica no es adherir a un bando sino explicitar la estructura: qué parte del programa se organiza por competencias, qué parte conserva progresión disciplinar y cómo se articulan. Los programas técnicos y profesionales suelen requerir lo primero; las disciplinas con estructura jerárquica fuerte —matemática, ciencias— pierden si se desarma su progresión. Y conviene decidirlo antes de escribir el plan, porque mezclar ambas lógicas sin declararlo produce programas donde nadie sabe si lo que se evalúa es el desempeño integrado o el contenido de la unidad. Antes de adoptar un marco externo hay que declarar qué es: un currículo prescrito, una taxonomía de objetivos, un marco de referencia o una evaluación comparada. No son intercambiables, y copiar sus categorías como asignaturas suele multiplicar objetivos sin mejorar ninguno.
 
 ### 5. Qué sostiene la evidencia y qué no
 

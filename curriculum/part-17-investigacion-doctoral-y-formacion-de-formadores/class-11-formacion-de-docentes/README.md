@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-La evidencia sobre desarrollo profesional docente es clara en lo que no funciona: talleres aislados, sin seguimiento y sobre técnicas generales desconectadas del contenido. Y razonablemente clara en lo que sí: foco en el contenido específico y su didáctica, duración sostenida, oportunidades de práctica con retroalimentación, colaboración entre docentes y acompañamiento en el aula. Ese conjunto es más caro y más lento que un taller, y es la diferencia entre cambiar la práctica y llenar un registro de capacitación.
+La evidencia sobre desarrollo profesional docente es clara en lo que no funciona: talleres aislados, sin seguimiento y sobre técnicas generales desconectadas del contenido. Y razonablemente clara en lo que sí: foco en el contenido específico y su didáctica, duración sostenida, oportunidades de práctica con retroalimentación, colaboración entre docentes y acompañamiento en el aula. Ese conjunto es más caro y más lento que un taller, y es la diferencia entre cambiar la práctica y llenar un registro de capacitación. En Chile el Marco para la Buena Enseñanza (2021) fija doce estándares en cuatro dominios; sirve como referente de la formación, no como sustituto de la observación de la práctica.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

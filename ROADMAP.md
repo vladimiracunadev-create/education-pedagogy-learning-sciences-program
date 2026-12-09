@@ -75,7 +75,12 @@ doctoral que resistió las tres objeciones más fuertes de un especialista.
 - Banco de 60 actividades prácticas, filtrable por ciclo, asignatura, modalidad y contexto.
 - Especialización de etapa F declarada en las 14 guías de carrera.
 
-### v2.1 — próximo
+### v2.2.0 — publicado
+
+- Habilidades y competencias a lo largo de la vida: marcos comparados, terminología transversal,
+  glosario de una entrada por término y banco de 72 actividades con ficha completa.
+
+### Próximo
 
 
 - [ ] Ampliar `cases/` a 18 casos, uno por parte, con pauta de resolución y solución comentada.

@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-El rediseño típico consiste en devolver decisiones: ofrecer materiales en vez de moldes, plantear un desafío en vez de un modelo, permitir versiones distintas del mismo trabajo y documentar el proceso además del producto. En música, sustituir la reproducción de canciones por exploración de sonido, ritmo y silencio produce un tipo de aprendizaje distinto y más rico.
+El rediseño típico consiste en devolver decisiones: ofrecer materiales en vez de moldes, plantear un desafío en vez de un modelo, permitir versiones distintas del mismo trabajo y documentar el proceso además del producto. En música, sustituir la reproducción de canciones por exploración de sonido, ritmo y silencio produce un tipo de aprendizaje distinto y más rico. Para trabajar pensamiento divergente conviene separar dos momentos: generar alternativas sin evaluarlas y, después, elegir con un criterio declarado. El número de ideas dice poco; importa la variedad de categorías y que el estudiante pueda explicar su elección.
 
 ### 5. Qué sostiene la evidencia y qué no
 

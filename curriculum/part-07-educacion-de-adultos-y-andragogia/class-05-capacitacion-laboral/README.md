@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-Cuando la formación sí corresponde, el diseño se organiza desde el desempeño esperado en el puesto y no desde el contenido. El plan de transferencia se acuerda antes con la jefatura: qué podrá aplicar el participante, cuándo, con qué apoyo y cómo se verificará. Sin ese acuerdo, la capacitación termina el viernes y el lunes todo vuelve a ser igual.
+Cuando la formación sí corresponde, el diseño se organiza desde el desempeño esperado en el puesto y no desde el contenido. El plan de transferencia se acuerda antes con la jefatura: qué podrá aplicar el participante, cuándo, con qué apoyo y cómo se verificará. Sin ese acuerdo, la capacitación termina el viernes y el lunes todo vuelve a ser igual. La transferencia al puesto se observa después y en el trabajo mismo: una conducta acordada, un plazo, alguien que la mire y una ayuda disponible. La encuesta de satisfacción al cierre informa sobre la experiencia, no sobre la aplicación.
 
 ### 5. Qué sostiene la evidencia y qué no
 

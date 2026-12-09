@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-El procedimiento incluye construir la rúbrica antes, entregarla al estudiante, calibrar con trabajos reales y reescribir los descriptores conflictivos. La elección entre analítica y holística depende del uso: para retroalimentar, analítica; para calificar rápido un volumen alto con criterios bien internalizados, holística. La calibración se hace con al menos tres trabajos de niveles distintos y con dos evaluadores en paralelo, y su producto no es un acuerdo verbal sino una rúbrica corregida.
+El procedimiento incluye construir la rúbrica antes, entregarla al estudiante, calibrar con trabajos reales y reescribir los descriptores conflictivos. La elección entre analítica y holística depende del uso: para retroalimentar, analítica; para calificar rápido un volumen alto con criterios bien internalizados, holística. La calibración se hace con al menos tres trabajos de niveles distintos y con dos evaluadores en paralelo, y su producto no es un acuerdo verbal sino una rúbrica corregida. La lista de cotejo responde a otra pregunta: si un elemento está o no presente, útil en procedimientos de seguridad o entregas con requisitos. Cuando importa el grado de calidad, se necesita una escala o una rúbrica.
 
 ### 5. Qué sostiene la evidencia y qué no
 

@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-Enseñar esto exige tareas reales: dar tres fuentes sobre un mismo tema y pedir un juicio fundado sobre cuál es más confiable y por qué. Los criterios se enseñan explícitamente y se practican, no se suponen. En paralelo conviene trabajar privacidad y huella digital con casos concretos del entorno de los estudiantes, que es donde el contenido se vuelve relevante.
+Enseñar esto exige tareas reales: dar tres fuentes sobre un mismo tema y pedir un juicio fundado sobre cuál es más confiable y por qué. Los criterios se enseñan explícitamente y se practican, no se suponen. En paralelo conviene trabajar privacidad y huella digital con casos concretos del entorno de los estudiantes, que es donde el contenido se vuelve relevante. El pensamiento computacional se puede iniciar sin computador: descomponer una tarea, reconocer repeticiones, escribir instrucciones y depurar el paso que falla. La programación agrega ejecución y retroalimentación inmediata, pero ninguna de las dos demuestra por sí sola que mejore el razonamiento fuera de ese ámbito.
 
 ### 5. Qué sostiene la evidencia y qué no
 

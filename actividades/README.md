@@ -1,6 +1,6 @@
 # 🧰 Banco de actividades prácticas
 
-**60 actividades de aula**, listas para usar y adaptables a distintas edades, asignaturas, modalidades y contextos educativos. Cada una declara su fundamento en una clase del programa: ninguna es una idea suelta.
+**72 actividades de aula**, listas para usar y adaptables a distintas edades, asignaturas, modalidades y contextos educativos. Cada una declara su fundamento en una clase del programa: ninguna es una idea suelta.
 
 > Generado por `scripts/generar_actividades.py` desde `manifests/pedagogia/`. No editar a mano.
 
@@ -22,6 +22,7 @@
 | **[Colaboración y discusión](colaboracion-y-discusion.md)** | 10 | trabajar entre pares con responsabilidad real |
 | **[Evaluación formativa y retroalimentación](evaluacion-formativa-y-retroalimentacion.md)** | 10 | obtener evidencia y devolverla a tiempo |
 | **[Convivencia, motivación y clima](convivencia-motivacion-y-clima.md)** | 10 | sostener las condiciones que hacen posible enseñar |
+| **[Desarrollo de habilidades y competencias](desarrollo-de-habilidades-y-competencias.md)** | 12 | enseñar y observar habilidades concretas y su transferencia |
 
 ## Otras entradas al banco
 
@@ -93,6 +94,18 @@
 | `ACT-058` | [ACT-058 · Panel de progreso del curso](convivencia-motivacion-y-clima.md#act-058-panel-de-progreso-del-curso) | Convivencia, motivación y clima | Básica · Media · Adultos | 5 min |
 | `ACT-059` | [ACT-059 · Bitácora de la semana difícil](convivencia-motivacion-y-clima.md#act-059-bitacora-de-la-semana-dificil) | Convivencia, motivación y clima | Básica · Media · Adultos | 10 min |
 | `ACT-060` | [ACT-060 · Cierre con sentido declarado](convivencia-motivacion-y-clima.md#act-060-cierre-con-sentido-declarado) | Convivencia, motivación y clima | Parvularia · Básica · Media · Adultos · Superior | 5 min |
+| `ACT-061` | [ACT-061 · Lista de cotejo antes de entregar](desarrollo-de-habilidades-y-competencias.md#act-061-lista-de-cotejo-antes-de-entregar) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos | 15 min |
+| `ACT-062` | [ACT-062 · Coevaluación con un solo criterio](desarrollo-de-habilidades-y-competencias.md#act-062-coevaluacion-con-un-solo-criterio) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos · Superior | 20 min |
+| `ACT-063` | [ACT-063 · Veinte usos y un criterio](desarrollo-de-habilidades-y-competencias.md#act-063-veinte-usos-y-un-criterio) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos | 25 min |
+| `ACT-064` | [ACT-064 · Instrucciones para un robot literal](desarrollo-de-habilidades-y-competencias.md#act-064-instrucciones-para-un-robot-literal) | Desarrollo de habilidades y competencias | Parvularia · Básica · Media | 25 min |
+| `ACT-065` | [ACT-065 · Verificar antes de creer a la IA](desarrollo-de-habilidades-y-competencias.md#act-065-verificar-antes-de-creer-a-la-ia) | Desarrollo de habilidades y competencias | Media · Técnico-profesional · Adultos · Superior | 35 min |
+| `ACT-066` | [ACT-066 · Simulación con consecuencias y repetición](desarrollo-de-habilidades-y-competencias.md#act-066-simulacion-con-consecuencias-y-repeticion) | Desarrollo de habilidades y competencias | Técnico-profesional · Adultos · Superior | 45 min |
+| `ACT-067` | [ACT-067 · Dos casos, una misma estructura](desarrollo-de-habilidades-y-competencias.md#act-067-dos-casos-una-misma-estructura) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos · Superior | 30 min |
+| `ACT-068` | [ACT-068 · Pausa, nombro y elijo](desarrollo-de-habilidades-y-competencias.md#act-068-pausa-nombro-y-elijo) | Desarrollo de habilidades y competencias | Parvularia · Básica · Media | 20 min |
+| `ACT-069` | [ACT-069 · Mapa de lo que ya sé hacer](desarrollo-de-habilidades-y-competencias.md#act-069-mapa-de-lo-que-ya-se-hacer) | Desarrollo de habilidades y competencias | Técnico-profesional · Adultos | 40 min |
+| `ACT-070` | [ACT-070 · Meta, estrategia y balance](desarrollo-de-habilidades-y-competencias.md#act-070-meta-estrategia-y-balance) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos · Superior | 15 min |
+| `ACT-071` | [ACT-071 · Acuerdo de equipo con evidencia](desarrollo-de-habilidades-y-competencias.md#act-071-acuerdo-de-equipo-con-evidencia) | Desarrollo de habilidades y competencias | Básica · Media · Técnico-profesional · Adultos · Superior | 40 min |
+| `ACT-072` | [ACT-072 · La misma habilidad, otro escenario](desarrollo-de-habilidades-y-competencias.md#act-072-la-misma-habilidad-otro-escenario) | Desarrollo de habilidades y competencias | Media · Técnico-profesional · Adultos · Superior | 30 min |
 
 ---
 

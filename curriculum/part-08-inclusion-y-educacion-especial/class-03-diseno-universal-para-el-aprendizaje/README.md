@@ -88,7 +88,7 @@ flowchart TB
 
 ### 1. El fondo del asunto
 
-El Diseño Universal para el Aprendizaje propone anticipar la variabilidad: si el contenido existe en más de un formato, si hay más de una vía para demostrar lo aprendido y si la tarea explicita su sentido, muchas adecuaciones individuales dejan de ser necesarias. La lógica es sólida y ampliamente adoptada; conviene, eso sí, ser honesto sobre el estado de su evidencia experimental como marco completo.
+El Diseño Universal para el Aprendizaje propone anticipar la variabilidad: si el contenido existe en más de un formato, si hay más de una vía para demostrar lo aprendido y si la tarea explicita su sentido, muchas adecuaciones individuales dejan de ser necesarias. La lógica es sólida y ampliamente adoptada; conviene, eso sí, ser honesto sobre el estado de su evidencia experimental como marco completo. La versión 3.0 de las pautas de CAST (2024) organiza el diseño en múltiples formas de compromiso, de representación, y de acción y expresión; son orientaciones para decidir, no una lista que toda actividad deba completar.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

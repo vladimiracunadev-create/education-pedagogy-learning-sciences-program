@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-El procedimiento de escritura es simple y su dificultad está en sostenerlo: elegir el verbo por el desempeño real esperado, precisar el objeto, declarar la condición y fijar el criterio. La revisión por pares es indispensable, porque el autor siempre entiende lo que quiso decir. La prueba definitiva es pedir a un colega que diseñe la evaluación a partir del resultado escrito.
+El procedimiento de escritura es simple y su dificultad está en sostenerlo: elegir el verbo por el desempeño real esperado, precisar el objeto, declarar la condición y fijar el criterio. La revisión por pares es indispensable, porque el autor siempre entiende lo que quiso decir. La prueba definitiva es pedir a un colega que diseñe la evaluación a partir del resultado escrito. Las taxonomías ayudan a revisar la demanda cognitiva. Bloom revisada cruza procesos, de recordar a crear, con tipos de conocimiento; SOLO describe la estructura de la respuesta observada, desde un solo aspecto hasta una generalización abstracta. Ninguna es una escalera obligatoria ni garantiza que un verbo exija lo que nombra.
 
 ### 5. Qué sostiene la evidencia y qué no
 

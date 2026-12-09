@@ -121,7 +121,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-La ruta se prioriza por dos criterios: qué competencias son condición para todo lo demás y cuáles permiten un primer resultado laboral temprano. Ese resultado temprano importa: sostiene la motivación y a veces también el ingreso durante el proceso. La estimación de tiempo debe ser honesta, porque una promesa incumplida de empleabilidad tiene costos personales altos.
+La ruta se prioriza por dos criterios: qué competencias son condición para todo lo demás y cuáles permiten un primer resultado laboral temprano. Ese resultado temprano importa: sostiene la motivación y a veces también el ingreso durante el proceso. La estimación de tiempo debe ser honesta, porque una promesa incumplida de empleabilidad tiene costos personales altos. Conviene además nombrar con precisión la meta: actualizar para la misma ocupación, ampliar funciones hacia áreas vecinas (lo que el mercado llama cross-skilling) o reconvertirse a otra. Cada una exige distinto diagnóstico, distinta práctica y distinta promesa.
 
 ### 5. Qué sostiene la evidencia y qué no
 
