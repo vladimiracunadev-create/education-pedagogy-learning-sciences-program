@@ -42,6 +42,13 @@ Producir conocimiento defendible y formar a quienes enseñan.
 **Se cierra cuando:** completaste una investigación con límites declarados y una propuesta
 doctoral que resistió las tres objeciones más fuertes de un especialista.
 
+### Etapa F — Especialización y desafíos contemporáneos (partes 18–27, 120 clases)
+
+Resolver problemas que un tronco general no alcanza a cubrir, desde la lectura inicial hasta la
+política educativa y la formación ciudadana. No exige hacerse completa: cada ruta elige sus partes.
+
+**Se cierra cuando:** aplicaste el proyecto integrador de las partes elegidas y declaraste sus límites.
+
 ### Condición de avance, en cualquier etapa
 
 1. evidencia práctica producida;
@@ -80,9 +87,16 @@ doctoral que resistió las tres objeciones más fuertes de un especialista.
 - Habilidades y competencias a lo largo de la vida: marcos comparados, terminología transversal,
   glosario de una entrada por término y banco de 72 actividades con ficha completa.
 
+### v3.0.0 — publicado
+
+- Partes 25 a 27: jóvenes y adultos y contextos especiales; política, sociología y economía; y
+  ciudadanía, sostenibilidad y medios. 336 clases en 28 partes.
+- Diagramas SVG propios, sin dependencias externas.
+
 ### Próximo
 
 
+- [ ] Revisión experta de las partes 25 a 27 y localizadores pendientes del registro de fuentes.
 - [ ] Ampliar `cases/` a 18 casos, uno por parte, con pauta de resolución y solución comentada.
 - [ ] Plantillas de trabajo en `templates/`: planificación, rúbrica, plan de apoyo, protocolo de
       observación, plan de mejora y syllabus.
@@ -96,7 +110,7 @@ doctoral que resistió las tres objeciones más fuertes de un especialista.
 ### v1.4 — planificado
 
 - [ ] Versión en lectura fácil de las clases del tronco común.
-- [ ] Descripciones largas de los diagramas para lectores de pantalla.
+- [ ] Descripciones de diagramas redactadas en prosa (hoy el SVG enumera sus relaciones).
 - [ ] Manual completo en PDF, generado desde la misma fuente.
 - [ ] Banco de ítems calibrados para autoevaluación por parte.
 

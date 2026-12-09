@@ -1,0 +1,710 @@
+[
+  {
+    "n": 325,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "qué exige la norma chilena sobre formación ciudadana y qué deja en manos de cada establecimiento",
+    "proposito": "Leer el marco vigente de formación ciudadana y convertir sus objetivos en aprendizajes observables con responsables y evidencia.",
+    "decision": "determinar qué aprendizajes ciudadanos asumirá cada nivel y asignatura, y cómo se comprobará que ocurrieron",
+    "entregable": "una matriz anual de formación ciudadana con objetivos, asignaturas responsables, acciones y evidencia de logro",
+    "conceptos": [
+      [
+        "Plan de Formación Ciudadana",
+        "instrumento público que la ley exige a los establecimientos reconocidos para integrar y complementar el currículum ciudadano"
+      ],
+      [
+        "Concepción de ciudadano",
+        "idea implícita de buen ciudadano que orienta qué actividades se eligen y cuáles se omiten"
+      ],
+      [
+        "Cultura democrática escolar",
+        "conjunto de prácticas cotidianas que muestran cómo se decide, se discrepa y se rinden cuentas"
+      ],
+      [
+        "Efeméride sustitutiva",
+        "actividad conmemorativa que ocupa el lugar de un aprendizaje sin enseñar conocimientos ni habilidades comprobables"
+      ]
+    ],
+    "desarrollo": "La Ley 20.911, de 2016, obliga a los establecimientos reconocidos por el Estado a contar con un Plan de Formación Ciudadana desde parvularia hasta media. Entre sus objetivos están comprender la ciudadanía, sus derechos y deberes, conocer el Estado de derecho, comprometerse con los derechos humanos, valorar la diversidad, participar en asuntos públicos y desarrollar una cultura democrática y de probidad. La norma deja el contenido concreto en manos del sostenedor. Además impulsó una asignatura obligatoria en 3.º y 4.º medio, regulada en las Bases Curriculares aprobadas por el Decreto 193 de 2019. Cumplir el documento y formar son cosas distintas.",
+    "practica": "Toma los objetivos legales y escribe para cada uno una conducta observable por ciclo: qué podrá explicar, analizar o hacer un estudiante. Asigna cada conducta a una asignatura con horas reales, no solo a Historia. Luego clasifica las actividades actuales según la concepción de ciudadano que promueven: cumplir, participar o examinar las causas de un problema. Esa clasificación muestra qué falta y qué sobra. Fija una evidencia por objetivo priorizado, consulta al Consejo Escolar como pide la ley y publica la matriz. Si un objetivo no tiene responsable ni evidencia, decláralo pendiente en lugar de adornarlo con una actividad.",
+    "limites": "La matriz ordena intenciones, pero no garantiza aprendizaje ni cambia por sí sola la cultura de la escuela. Si las decisiones cotidianas son arbitrarias, los estudiantes aprenden de ellas más que de cualquier unidad. Cubrir nueve objetivos cada año suele producir un trato superficial de todos. La norma tampoco resuelve qué idea de ciudadanía debe pesar más, cuestión de valor que la comunidad ha de deliberar. Verifica además la versión vigente de la ley y de las bases, porque los instrumentos curriculares se actualizan y esta clase no lo hace sola.",
+    "errores": [
+      "Redactar el plan como lista de ceremonias para tener un documento que mostrar en una fiscalización.",
+      "Entregar toda la formación ciudadana a un solo docente y suponer que el resto del currículum no interviene."
+    ],
+    "criterios": [
+      "cada objetivo priorizado tiene conducta observable, asignatura responsable y evidencia;",
+      "la matriz declara qué concepción de ciudadanía predomina y cuál queda débil;"
+    ],
+    "preguntas": [
+      "¿Qué sabe hacer un egresado de tu liceo que se deba a su plan de formación ciudadana?",
+      "¿Qué decisión cotidiana de la escuela contradice lo que el plan declara?",
+      "¿Cuándo consultó tu equipo por última vez el plan con el Consejo Escolar?"
+    ],
+    "lecturas": [
+      [
+        "Ley 20.911 (2016). *Crea el Plan de Formación Ciudadana, Chile*.",
+        "texto de los objetivos y de las acciones que el plan puede considerar."
+      ],
+      [
+        "Cox, C. & Castillo, J. C. (eds.) (2015). *Aprendizaje de la ciudadanía: contextos, experiencias y resultados*. Ediciones UC.",
+        "investigación chilena sobre currículum, prácticas de aula y resultados de aprendizaje ciudadano."
+      ],
+      [
+        "Westheimer, J. & Kahne, J. (2004). *What Kind of Citizen? The Politics of Educating for Democracy*. American Educational Research Journal.",
+        "distingue tres concepciones de ciudadano que producen programas distintos."
+      ]
+    ],
+    "inclusion": "Estudiantes migrantes sin nacionalidad chilena, estudiantes con discapacidad intelectual y quienes viven en familias distantes de la política también son sujetos de derechos. La matriz debe ofrecerles formas accesibles de comprender, opinar y participar, sin condicionarlas al voto futuro.",
+    "reto": "Clasifica las acciones ciudadanas del último año según el objetivo legal que atienden y la conducta que exigieron. Elimina una que no enseñe nada y reemplázala por otra con evidencia.",
+    "conexion": "Abre la parte 27 y ordena sus once clases siguientes. Se complementa con la clase 70 sobre ciudadanía digital."
+  },
+  {
+    "n": 326,
+    "evidencia": "EN-DEBATE",
+    "foco": "qué convierte un tema en controversial y qué debe hacer el docente con su propia opinión",
+    "proposito": "Diseñar discusiones donde los estudiantes examinen razones opuestas sin confundir los desacuerdos de valor con las cuestiones de hecho.",
+    "decision": "determinar si la cuestión se enseñará como abierta o como zanjada y qué harás con tu postura personal",
+    "entregable": "una secuencia de discusión con clasificación fundamentada de la cuestión, materiales equilibrados, normas y registro de participación",
+    "conceptos": [
+      [
+        "Criterio epistémico",
+        "regla que considera controversial solo aquello donde posiciones contrarias pueden sostenerse sin ir contra la razón"
+      ],
+      [
+        "Criterio conductual",
+        "regla que trata como controversial cualquier asunto sobre el que de hecho existe desacuerdo social"
+      ],
+      [
+        "Reserva docente",
+        "decisión deliberada de no revelar la propia postura para no inclinar el juicio del grupo"
+      ],
+      [
+        "Cuestión zanjada",
+        "asunto que se enseña con una respuesta porque la evidencia o los principios compartidos la sostienen"
+      ]
+    ],
+    "desarrollo": "Antes de abrir un debate hay que decidir qué clase de pregunta es. Algunas se resuelven con evidencia aunque haya quien la niegue; otras enfrentan valores que personas informadas ordenan de modo distinto; muchas mezclan ambas cosas. Los especialistas discrepan sobre el criterio: contar el desacuerdo social existente o exigir que las posiciones sean razonablemente defendibles. También discrepan sobre revelar la postura docente. Unos sostienen que declararla es honestidad y modela el razonamiento; otros, que la autoridad del profesor pesa demasiado. Hess y McAvoy lo tratan como juicio profesional que depende del grupo y del propósito.",
+    "practica": "Formula la pregunta por escrito y sepárala en componentes: qué se sabe, qué se estima y qué se valora. Entrega fuentes que presenten la mejor versión de cada postura, no una caricatura. Acuerda normas antes de conocer las opiniones: criticar argumentos y no personas, poder cambiar de parecer y poder no revelar la propia experiencia. Pide a cada estudiante reconstruir la posición contraria hasta que sus defensores la reconozcan. Cierra distinguiendo lo que quedó resuelto de lo que sigue abierto. Avisa antes a jefatura y apoderados cuando el tema pueda generar reclamos, explicando objetivo y método.",
+    "limites": "La clasificación nunca es neutral: decidir que algo está abierto o cerrado ya toma partido, y debe poder explicarse. El método falla cuando el grupo carece de confianza, cuando alguien presente es el objeto del debate o cuando los materiales no sostienen dos posiciones serias. Discutir sin conocimientos previos solo ordena prejuicios por volumen de voz. La investigación describe prácticas prometedoras, pero no permite asegurar que una discusión cambie actitudes de forma duradera. Si el clima se rompe, detener el debate y escribir individualmente es una salida legítima.",
+    "errores": [
+      "Presentar dos bandos equivalentes sobre un hecho establecido para parecer equilibrado ante el curso.",
+      "Pedir a un estudiante afectado que represente a su grupo o que exponga su historia ante los demás."
+    ],
+    "criterios": [
+      "la secuencia fundamenta por qué cada componente se trata como abierto o zanjado;",
+      "los materiales ofrecen la versión más sólida de cada postura y fuentes identificables;"
+    ],
+    "preguntas": [
+      "¿Qué parte de tu último debate era una pregunta de hecho disfrazada de opinión?",
+      "¿Podrían los defensores de la postura que no compartes reconocerse en tu material?",
+      "¿Qué estudiante pagaría un costo personal si el tema se discute sin preparación?"
+    ],
+    "lecturas": [
+      [
+        "Hess, D. & McAvoy, P. (2015). *The Political Classroom*.",
+        "casos de aula sobre deliberación, clasificación de preguntas y revelación de la postura docente."
+      ],
+      [
+        "Hand, M. (2008). *What Should We Teach as Controversial? A Defense of the Epistemic Criterion*. Educational Theory.",
+        "defiende el criterio epistémico y permite someterlo a objeciones."
+      ],
+      [
+        "Toledo, M., Magendzo, A., Gutiérrez, V. & Iglesias, R. (2015). *Enseñanza de «temas controversiales» en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores*. Estudios Pedagógicos.",
+        "muestra cómo abordan estos temas profesores chilenos de enseñanza media."
+      ]
+    ],
+    "inclusion": "Estudiantes de minorías, migrantes o con creencias poco representadas pueden quedar expuestos o callar. Ofrece participación escrita, turnos protegidos y la opción de analizar una postura sin declararla propia, con apoyos de lenguaje para quien lo necesite.",
+    "reto": "Elige un tema que hayas evitado, separa sus componentes de hecho y de valor, y pide a un colega que piense distinto que revise el equilibrio de tus fuentes.",
+    "conexion": "Continúa la clase 325 y sostiene las clases 329 y 334. Se articula con la 283 cuando el tema toca educación sexual."
+  },
+  {
+    "n": 327,
+    "evidencia": "EMERGENTE",
+    "foco": "cuándo una instancia de participación estudiantil tiene consecuencias y cuándo solo las aparenta",
+    "proposito": "Diseñar participación estudiantil con materia, plazo y respuesta declaradas, evitando que la consulta sin efecto enseñe desconfianza.",
+    "decision": "definir sobre qué materias decidirán, serán consultados o solo serán informados los estudiantes",
+    "entregable": "un mapa de participación con materias, grado de influencia, representación, plazos de respuesta y registro de acuerdos",
+    "conceptos": [
+      [
+        "Participación simbólica",
+        "presencia de estudiantes que decora una decisión ya tomada sin posibilidad real de modificarla"
+      ],
+      [
+        "Influencia declarada",
+        "alcance explícito que tendrá la opinión recogida sobre la decisión, informado antes de preguntar"
+      ],
+      [
+        "Audiencia responsable",
+        "persona o instancia con atribuciones que escucha la propuesta y debe contestarla en plazo"
+      ],
+      [
+        "Representación estrecha",
+        "situación en que unos pocos estudiantes de siempre hablan por quienes nunca fueron preguntados"
+      ]
+    ],
+    "desarrollo": "La participación escolar tiene soporte normativo: el Decreto 524 de 1990 regula los centros de alumnos y el Decreto 24 de 2005 los consejos escolares. Tener esos órganos no asegura que algo se decida con ellos. Hart describió una escalera que va desde la manipulación y el adorno hasta formas con decisión compartida. Lundy sostiene que dar voz no basta: se requieren espacio, apoyo para expresarse, una audiencia y alguna influencia. La revisión de Mager y Nowak encontró efectos favorables en algunas habilidades y en la relación con adultos, con evidencia limitada para el rendimiento y algunos indicios negativos.",
+    "practica": "Haz una lista de decisiones que afectan a los estudiantes: recreos, uso de patios, calendario de evaluaciones, normas de convivencia, actividades. Marca en cada una si deciden, recomiendan o se informan, y publica el cuadro antes de convocar. Recoge opiniones por varias vías, no solo por delegados electos, e incluye cursos pequeños. Entrega la información necesaria en lenguaje comprensible. Cada propuesta recibe respuesta escrita en un plazo fijado: aceptada, modificada o rechazada, con razones. Revisa cada semestre quiénes participaron y quiénes no, y qué acuerdos se cumplieron. Un rechazo fundado enseña más que un silencio amable.",
+    "limites": "Hay materias que los estudiantes no pueden decidir por razones legales, de seguridad o de derechos de terceros, y ofrecerlas produce frustración previsible. La participación consume tiempo y requiere adultos dispuestos a ceder algo; sin eso el procedimiento es teatro. Los órganos electos suelen concentrar a quienes ya se expresan bien. La evidencia sobre efectos académicos es escasa, de modo que no conviene prometer mejoras de notas. Su justificación principal descansa en el derecho de niños y adolescentes a ser oídos, y no solo en sus resultados.",
+    "errores": [
+      "Aplicar una encuesta masiva, no informar resultados y volver a preguntar el año siguiente.",
+      "Confundir la elección anual de la directiva con la existencia de una escuela participativa."
+    ],
+    "criterios": [
+      "cada materia declara su grado de influencia antes de recoger opiniones;",
+      "toda propuesta registra respuesta, razones, responsable y plazo cumplido;"
+    ],
+    "preguntas": [
+      "¿Qué decisión de este año cambió porque la pidieron los estudiantes?",
+      "¿Quiénes no han hablado nunca en una instancia de representación de tu escuela?",
+      "¿Qué propuesta estudiantil sigue sin respuesta y quién la debe?"
+    ],
+    "lecturas": [
+      [
+        "Lundy, L. (2007). *'Voice' is not enough: Conceptualising Article 12 of the United Nations Convention on the Rights of the Child*. British Educational Research Journal.",
+        "modelo de espacio, voz, audiencia e influencia aplicable a la escuela."
+      ],
+      [
+        "Mager, U. & Nowak, P. (2012). *Effects of Student Participation in Decision Making at School*. Educational Research Review.",
+        "revisión sistemática que separa efectos con apoyo moderado de los que siguen sin demostrarse."
+      ],
+      [
+        "Hart, R. (1992). *Children's Participation: From Tokenism to Citizenship*. UNICEF.",
+        "ofrece la escalera para reconocer formas de manipulación y adorno."
+      ]
+    ],
+    "inclusion": "Quien usa comunicación aumentativa, habla otra lengua o teme equivocarse en público queda fuera de la asamblea tradicional. Prepara pictogramas, consultas en grupos pequeños y tiempo previo, y verifica que su aporte llegue íntegro a quien decide.",
+    "reto": "Publica el cuadro de materias y grados de influencia de tu establecimiento. Responde por escrito tres propuestas pendientes y registra quiénes participaron en formularlas.",
+    "conexion": "Se apoya en la clase 325 y entrega los canales que usan las clases 328 y 335."
+  },
+  {
+    "n": 328,
+    "evidencia": "EN-DEBATE",
+    "foco": "qué distingue educar para la sostenibilidad de sumar campañas de reciclaje al calendario",
+    "proposito": "Diseñar aprendizajes sobre problemas de sostenibilidad que integren sistemas, futuros y valores en conflicto sin recetar conductas.",
+    "decision": "escoger un problema de sostenibilidad local y las competencias que el estudiante deberá demostrar al analizarlo",
+    "entregable": "una unidad interdisciplinaria sobre un problema local con mapa de actores, tensiones, alternativas y criterios de evaluación",
+    "conceptos": [
+      [
+        "Pensamiento sistémico",
+        "capacidad de analizar relaciones, retroalimentaciones y efectos diferidos entre componentes de un problema"
+      ],
+      [
+        "Pensamiento anticipatorio",
+        "habilidad para construir y comparar escenarios futuros declarando los supuestos de cada uno"
+      ],
+      [
+        "Tensión de sostenibilidad",
+        "conflicto entre fines legítimos, como empleo, ambiente o equidad, que ninguna solución satisface por completo"
+      ],
+      [
+        "Ambientalismo de gesto",
+        "práctica visible de bajo efecto que reemplaza el análisis de las causas de un problema"
+      ]
+    ],
+    "desarrollo": "La UNESCO propone la educación para el desarrollo sostenible como eje transversal ligado a los Objetivos de Desarrollo Sostenible. Wiek y colaboradores sintetizan competencias clave: pensamiento sistémico, anticipatorio, normativo, estratégico e interpersonal. El campo no es pacífico. Jickling y Wals advierten que educar para un fin previamente definido puede reducir la deliberación y convertir la escuela en instrumento de una agenda, mientras otros responden que la urgencia exige orientar la acción. La salida didáctica defendible es enseñar bien los datos disponibles y dejar abiertas las prioridades, porque qué sacrificar y quién asume el costo son preguntas políticas.",
+    "practica": "Parte de un problema cercano, como el agua, los residuos o las áreas verdes del barrio. Pide un diagrama de causas y efectos con al menos un ciclo de retroalimentación. Identifica actores, qué gana y pierde cada uno, y qué dato falta. Compara dos o tres alternativas con criterios de efecto, costo, equidad y reversibilidad, incluida la de no hacer nada. Distribuye el trabajo entre Ciencias, Matemática, Historia y la especialidad técnica. La evidencia final es una recomendación argumentada que nombra lo que sacrifica. Dos grupos pueden concluir distinto y obtener el máximo si razonan con rigor.",
+    "limites": "Una unidad escolar no resuelve problemas que dependen de políticas, empresas e infraestructura, y sugerirlo carga a los niños con responsabilidades que no les corresponden. El análisis sistémico puede volverse un diagrama enorme que nadie usa para decidir. La integración entre asignaturas fracasa sin tiempo común de planificación. La evidencia sobre competencias de sostenibilidad es sobre todo conceptual y proviene en buena parte de la educación superior, así que su traslado a la escolar es una hipótesis. Evalúa razonamiento, nunca la adhesión a una postura ni los hábitos del hogar.",
+    "errores": [
+      "Premiar al curso que junta más botellas y no preguntar de dónde vienen ni a dónde van.",
+      "Entregar la solución correcta desde el inicio y pedir solo carteles que la difundan."
+    ],
+    "criterios": [
+      "la unidad hace visibles al menos dos fines en conflicto y quién asume cada costo;",
+      "la evaluación califica el razonamiento y los datos, no la postura adoptada;"
+    ],
+    "preguntas": [
+      "¿Qué actividad ambiental de tu escuela no enseña ninguna relación causal?",
+      "¿Qué actor queda ausente en la forma en que presentas el problema?",
+      "¿Qué conclusión distinta a la tuya aceptarías como bien fundamentada?"
+    ],
+    "lecturas": [
+      [
+        "UNESCO (2020). *Education for Sustainable Development: A Roadmap*.",
+        "marco internacional de prioridades para integrar la sostenibilidad en todo el sistema."
+      ],
+      [
+        "Wiek, A., Withycombe, L. & Redman, C. (2011). *Key Competencies in Sustainability: A Reference Framework for Academic Program Development*. Sustainability Science.",
+        "ordena competencias que pueden convertirse en criterios observables."
+      ],
+      [
+        "Jickling, B. & Wals, A. (2008). *Globalization and Environmental Education: Looking Beyond Sustainable Development*. Journal of Curriculum Studies.",
+        "la objeción más seria a educar hacia un fin definido de antemano."
+      ]
+    ],
+    "inclusion": "Las familias con menos recursos suelen sufrir más el daño ambiental y tener menos margen para consumir distinto. No evalúes compras ni hábitos domésticos, y ofrece mapas táctiles, apoyos visuales y roles diversos en el trabajo de terreno.",
+    "reto": "Toma una campaña ambiental vigente en tu escuela y rediséñala como investigación de un problema, con actores, datos faltantes, dos alternativas y sus costos.",
+    "conexion": "Prepara la clase 329 sobre cambio climático y se articula con la 335. Usa los canales de participación de la 327."
+  },
+  {
+    "n": 329,
+    "evidencia": "EMERGENTE",
+    "foco": "cómo enseñar la ciencia del cambio climático sin minimizar el problema ni abrumar a quienes lo estudian",
+    "proposito": "Enseñar causas, riesgos y respuestas climáticas con rigor, atendiendo las emociones del grupo sin convertirlas en diagnóstico.",
+    "decision": "determinar qué contenidos, acciones y resguardos emocionales tendrá tu secuencia sobre cambio climático",
+    "entregable": "una secuencia climática con evidencia graduada por certeza, espacio para emociones, acciones posibles y criterios de derivación",
+    "conceptos": [
+      [
+        "Mitigación y adaptación",
+        "respuestas que reducen las causas del calentamiento o preparan para enfrentar sus efectos"
+      ],
+      [
+        "Ecoansiedad",
+        "inquietud o angustia ligada a la crisis ecológica, que no constituye por sí sola un trastorno"
+      ],
+      [
+        "Esperanza constructiva",
+        "expectativa de que actuar tiene sentido, sin negar la gravedad del problema que se enfrenta"
+      ],
+      [
+        "Alarmismo paralizante",
+        "presentación de la catástrofe como inevitable que invita a desentenderse en lugar de actuar"
+      ]
+    ],
+    "desarrollo": "Que el calentamiento reciente se debe principalmente a la actividad humana es una conclusión científica establecida, recogida por el IPCC, y no una opinión a debatir. Cómo repartir costos y qué políticas priorizar sí admite desacuerdo de valor. Chile cuenta además con la Ley 21.455, marco de cambio climático. En lo emocional, una encuesta de Hickman y colaboradores en diez países mostró preocupación extendida entre jóvenes, sin que eso describa a tu curso. Ojala distinguió la esperanza asociada a la acción de la que niega el problema. Pihkala advierte que la ecoansiedad abarca experiencias muy distintas.",
+    "practica": "Organiza cada afirmación según su grado de certeza y muestra cómo se sabe. Usa datos del territorio, como agua, calor o marejadas, con su fuente y fecha. Abre un espacio breve y voluntario para nombrar inquietudes, sin pedir testimonios ni ofrecer consuelo falso. Vincula cada riesgo estudiado con respuestas reales de distinta escala, desde el establecimiento hasta la política pública, diciendo cuánto pueden lograr. Observa señales de interferencia sostenida en sueño, asistencia o vida diaria; si aparecen, aplica el protocolo de derivación de la clase 277. El docente acompaña y registra, no diagnostica ni trata.",
+    "limites": "La investigación sobre ecoansiedad en escolares es reciente, usa medidas heterogéneas y en gran parte es transversal, por lo que no permite saber qué intervención reduce el malestar. La revisión de Monroe identifica rasgos de programas climáticos prometedores, no una receta. Proponer acciones puede aliviar o puede aumentar la carga si se sugiere que el planeta depende del alumno. En zonas ya afectadas por incendios o sequía, el tema toca pérdidas reales y requiere coordinación previa. Ninguna secuencia escolar sustituye la atención especializada cuando el malestar persiste.",
+    "errores": [
+      "Mostrar imágenes de catástrofe para motivar y cerrar la clase sin ninguna respuesta posible.",
+      "Tratar toda preocupación climática como patología y derivar a quien solo expresa inquietud razonable."
+    ],
+    "criterios": [
+      "la secuencia distingue conclusiones establecidas, estimaciones y decisiones de valor;",
+      "existen criterios de derivación basados en interferencia funcional y no en la emoción expresada;"
+    ],
+    "preguntas": [
+      "¿Qué respuesta ofreces después de mostrar un riesgo climático a tu curso?",
+      "¿Cómo distinguirías una preocupación esperable de un malestar que requiere derivación?",
+      "¿Qué afirmación de tu material no podrías atribuir a una fuente identificable?"
+    ],
+    "lecturas": [
+      [
+        "Monroe, M., Plate, R., Oxarart, A., Bowers, A. & Chaves, W. (2019). *Identifying Effective Climate Change Education Strategies: A Systematic Review of the Research*. Environmental Education Research.",
+        "rasgos de programas evaluados y vacíos que la revisión reconoce."
+      ],
+      [
+        "Ojala, M. (2012). *Hope and Climate Change: The Importance of Hope for Environmental Engagement among Young People*. Environmental Education Research.",
+        "distingue formas de esperanza asociadas de modo opuesto con el compromiso."
+      ],
+      [
+        "Pihkala, P. (2020). *Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety*. Sustainability.",
+        "análisis conceptual que evita reducir experiencias diversas a una etiqueta clínica."
+      ]
+    ],
+    "inclusion": "Quienes han perdido casa, cultivos o trabajo familiar por eventos climáticos pueden revivirlo en clase. Anticipa el contenido, permite salir o participar por escrito y coordina con equipos de apoyo, especialmente con estudiantes con antecedentes de ansiedad.",
+    "reto": "Revisa una clase climática propia, etiqueta la certeza de cada afirmación, añade respuestas de dos escalas y define quién actúa si aparece malestar persistente.",
+    "conexion": "Continúa la clase 328 y se apoya en las clases 277 y 278 para el límite del rol docente."
+  },
+  {
+    "n": 330,
+    "evidencia": "CONSISTENTE",
+    "foco": "qué permite analizar un mensaje mediático más allá de decidir si es verdadero o falso",
+    "proposito": "Enseñar a interrogar quién produce un mensaje, con qué lenguaje, para qué público y con qué intereses, y a producir con responsabilidad.",
+    "decision": "escoger qué preguntas de análisis y qué producción mediática practicará tu curso y con qué evidencia",
+    "entregable": "una secuencia de análisis y producción de mensajes con preguntas clave, rúbrica y comparación entre desempeño inicial y final",
+    "conceptos": [
+      [
+        "Representación mediática",
+        "selección y construcción de una realidad que destaca unos rasgos y deja otros fuera"
+      ],
+      [
+        "Intención del emisor",
+        "propósito informativo, comercial o persuasivo que orienta cómo se construye un mensaje determinado"
+      ],
+      [
+        "Economía de la atención",
+        "modelo en que las plataformas obtienen ingresos al retener usuarios y priorizan lo que lo logra"
+      ],
+      [
+        "Cinismo mediático",
+        "desconfianza indiscriminada que considera igual de falsa toda fuente y renuncia a distinguir calidad"
+      ]
+    ],
+    "desarrollo": "La alfabetización mediática no es solo detectar engaños. Buckingham organiza el campo en torno a producción, lenguaje, representación y audiencia, y defiende que analizar y crear se refuerzan. La UNESCO la integra con la alfabetización informacional en un currículo para docentes y estudiantes. El metaanálisis de Jeong y colaboradores encontró efectos positivos de las intervenciones sobre conocimientos, crítica y actitudes, aunque muchas trataban temas de salud y publicidad, con medidas cercanas al término del programa. La clase 56 aborda la lectura lateral; aquí el foco está en cómo se construye cualquier mensaje y quién se beneficia.",
+    "practica": "Elige dos coberturas de un mismo hecho y pide identificar emisor, público, encuadre, imágenes, omisiones y modelo de ingresos. Separa lo que el mensaje afirma de lo que sugiere. Luego cada grupo produce la misma noticia para dos audiencias y justifica sus decisiones. Usa medios que los estudiantes consumen y también prensa, radio local y publicidad. Evalúa con una tarea inicial y otra final sobre material no visto. Distribuye la práctica entre Lenguaje, Historia y Artes. Cuida los derechos de imagen: no publiques rostros ni voces sin autorización y no uses perfiles reales de estudiantes.",
+    "limites": "Saber analizar un mensaje no garantiza hacerlo fuera de clase, sobre todo cuando confirma lo que uno ya cree. Los efectos medidos suelen recogerse pronto y con instrumentos parecidos a lo enseñado, de modo que la transferencia y la permanencia son inciertas. Un énfasis solo en la sospecha puede producir cinismo. Los medios cambian más rápido que los materiales, por lo que conviene enseñar preguntas estables y renovar ejemplos. La elección de casos políticos debe alternar orientaciones para que el análisis no parezca un ataque a una sola.",
+    "errores": [
+      "Analizar únicamente medios que el docente desaprueba y presentar como neutrales los que prefiere.",
+      "Reducir la alfabetización mediática a una charla sobre riesgos de las pantallas."
+    ],
+    "criterios": [
+      "la tarea final usa material no visto y exige justificar cada juicio;",
+      "los ejemplos incluyen emisores de distintas orientaciones y formatos;"
+    ],
+    "preguntas": [
+      "¿Qué quedó fuera de la última noticia que usaste en clase y quién lo notaría?",
+      "¿Saben tus estudiantes cómo gana dinero la plataforma donde se informan?",
+      "¿Qué aprendió tu curso a producir y no solo a criticar?"
+    ],
+    "lecturas": [
+      [
+        "Buckingham, D. (2003). *Media Education: Literacy, Learning and Contemporary Culture*. Polity.",
+        "estructura conceptual para enlazar análisis y producción de medios."
+      ],
+      [
+        "Jeong, S.-H., Cho, H. & Hwang, Y. (2012). *Media Literacy Interventions: A Meta-Analytic Review*. Journal of Communication.",
+        "efectos promedio de las intervenciones y alcance de lo que miden."
+      ],
+      [
+        "UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely*.",
+        "currículo modelo con competencias y sugerencias para docentes."
+      ]
+    ],
+    "inclusion": "No todos tienen los mismos dispositivos ni la misma lectura. Trabaja con material impreso y audio además de pantallas, usa subtítulos y descripciones de imagen, e incorpora medios en las lenguas y comunidades presentes en el curso.",
+    "reto": "Aplica una tarea de análisis antes y después de tu secuencia con noticias no vistas. Compara las justificaciones y señala qué pregunta clave sigue sin usarse.",
+    "conexion": "Amplía la clase 56 y la parte digital de la clase 70. Prepara la verificación de la clase 331."
+  },
+  {
+    "n": 331,
+    "evidencia": "EMERGENTE",
+    "foco": "cómo comprobar una afirmación en circulación y reconocer las técnicas que buscan manipular",
+    "proposito": "Practicar rutinas de verificación y de anticipación de engaños, declarando qué se pudo comprobar y qué quedó sin resolver.",
+    "decision": "establecer qué rutina de verificación aplicarán los estudiantes y cómo responderá la escuela ante un rumor propio",
+    "entregable": "un protocolo de verificación con bitácora de búsqueda, escala de conclusiones y respuesta institucional ante rumores",
+    "conceptos": [
+      [
+        "Información errónea",
+        "contenido falso que se comparte sin intención de dañar por quien lo cree cierto"
+      ],
+      [
+        "Desinformación deliberada",
+        "contenido falso creado o difundido a sabiendas para engañar, dañar u obtener ventaja"
+      ],
+      [
+        "Inoculación psicológica",
+        "exposición anticipada y explicada a una técnica de engaño para reconocerla cuando aparezca"
+      ],
+      [
+        "Corrección sin amplificación",
+        "respuesta que expone primero lo verificado y evita repetir de forma destacada el rumor"
+      ]
+    ],
+    "desarrollo": "Wardle y Derakhshan distinguen información errónea, desinformación y uso dañino de información cierta, y analizan quién produce, qué dice el mensaje y cómo lo interpreta quien lo recibe. En un estudio de campo en un distrito escolar, enseñar lectura lateral mejoró la evaluación de fuentes. Roozenbeek y colaboradores hallaron que videos breves sobre técnicas de manipulación mejoraban su reconocimiento. Son resultados alentadores de pocos equipos y contextos, con duración todavía por establecer. Verificar no es zanjar opiniones: se verifica que un hecho ocurrió o que una cifra tiene origen, no cuál política es preferible.",
+    "practica": "Usa afirmaciones reales ya resueltas y de distinto signo político. El estudiante escribe la afirmación exacta, busca quién la publicó primero, sale de la página para ver qué dicen otras fuentes, localiza el original de imágenes o cifras y registra cada paso. Concluye con una escala: confirmada, falsa, engañosa por contexto o no verificable. Añade ejercicios cortos para nombrar técnicas como falsa disyuntiva o apelación al miedo. Ante un rumor sobre la escuela, un responsable publica pronto lo que se sabe, lo que no y cuándo habrá novedades, sin exponer a quien lo difundió.",
+    "limites": "La verificación consume tiempo y compite con la velocidad con que circula el contenido, y algunas afirmaciones no pueden resolverse con acceso público. Reconocer una técnica no demuestra que el contenido sea falso, porque también los mensajes veraces apelan a emociones. Los estudios disponibles no permiten prometer cambios duraderos de conducta. Elegir casos de un solo sector convierte la actividad en propaganda. Si el rumor involucra a un menor, una denuncia o un delito, la verificación escolar se detiene y se activan los protocolos de la clase 70.",
+    "errores": [
+      "Pedir que juzguen una página por su aspecto o dominio sin salir a contrastarla.",
+      "Obligar a concluir verdadero o falso cuando la evidencia disponible no alcanza."
+    ],
+    "criterios": [
+      "la bitácora permite que otra persona repita la búsqueda y llegue a las mismas fuentes;",
+      "la conclusión admite el estado no verificable y explica qué faltaría;"
+    ],
+    "preguntas": [
+      "¿Qué afirmación compartiste hace poco sin buscar su origen?",
+      "¿Quién responde en tu escuela cuando circula un audio falso y en cuánto tiempo?",
+      "¿Tus casos de aula perjudican siempre al mismo sector político?"
+    ],
+    "lecturas": [
+      [
+        "Wineburg, S., Breakstone, J., McGrew, S., Smith, M. & Ortega, T. (2022). *Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes*. Journal of Educational Psychology.",
+        "evaluación de campo de una enseñanza breve de lectura lateral."
+      ],
+      [
+        "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S. & Lewandowsky, S. (2022). *Psychological Inoculation Improves Resilience against Misinformation on Social Media*. Science Advances.",
+        "experimentos sobre reconocimiento de técnicas de manipulación mediante videos."
+      ],
+      [
+        "Wardle, C. & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe.",
+        "marco para distinguir tipos de contenido dañino y sus fases."
+      ]
+    ],
+    "inclusion": "Estudiantes con dificultades lectoras o recién llegados al idioma son más vulnerables a audios y titulares simples. Ofrece bitácoras con pictogramas, búsqueda en parejas y fuentes en su lengua, sin ridiculizar a quien haya creído algo falso.",
+    "reto": "Verifica con el curso tres afirmaciones de distinto origen, una de ellas imposible de resolver. Compara bitácoras y acuerda qué evidencia bastaba en cada caso.",
+    "conexion": "Se apoya en las clases 56 y 330. Su respuesta institucional se conecta con la clase 70."
+  },
+  {
+    "n": 332,
+    "evidencia": "EN-DEBATE",
+    "foco": "qué puede lograr la enseñanza financiera escolar y qué problemas del dinero no se resuelven con instrucción",
+    "proposito": "Diseñar aprendizajes sobre decisiones de dinero vinculados a situaciones cercanas, sin prometer cambios de conducta que la evidencia no asegura.",
+    "decision": "priorizar qué decisiones financieras enseñar, en qué momento de la trayectoria y con qué medida de logro",
+    "entregable": "una secuencia sobre una decisión financiera cercana con cálculo, comparación de alternativas, derechos del consumidor y evaluación",
+    "conceptos": [
+      [
+        "Alfabetización financiera",
+        "conocimientos y habilidades para comprender costos, riesgos y plazos al decidir sobre dinero"
+      ],
+      [
+        "Enseñanza oportuna",
+        "instrucción ofrecida cerca del momento en que la persona enfrentará la decisión correspondiente"
+      ],
+      [
+        "Interés compuesto",
+        "crecimiento de una deuda o ahorro cuando los intereses generan a su vez nuevos intereses"
+      ],
+      [
+        "Responsabilización individual",
+        "explicación que atribuye a la persona problemas que también dependen de ingresos y regulación"
+      ]
+    ],
+    "desarrollo": "La utilidad de la educación financiera se discute. Fernandes, Lynch y Netemeyer concluyeron que las intervenciones explicaban muy poco de la conducta posterior y que su efecto decaía. Kaiser y colaboradores, reuniendo experimentos aleatorizados, estimaron efectos positivos en conocimiento y conducta, comparables a otras intervenciones educativas. Willis sostiene que enseñar no compensa productos complejos ni sesgos de decisión y que conviene mirar la regulación. Las posiciones difieren en qué se mide, durante cuánto tiempo y con qué estudios. A ello se suma un desacuerdo de valor sobre cuánto debe cargar el individuo y cuánto proteger el Estado.",
+    "practica": "Elige una decisión próxima: un plan de telefonía, una compra en cuotas, el financiamiento de estudios o una primera remuneración. Los estudiantes calculan costo total, no solo cuota, comparan dos alternativas, identifican riesgos y buscan qué derechos tienen como consumidores y dónde reclamar. Usa montos ficticios y documentos simulados, nunca datos de la familia. Incluye casos donde el ingreso no alcanza, para no sugerir que toda dificultad es mala administración. No recomiendes productos ni inversiones y no admitas material promocional de entidades. Evalúa el razonamiento con un caso nuevo semanas después.",
+    "limites": "Una secuencia escolar puede mejorar el cálculo y la comprensión sin cambiar cómo alguien decidirá años después, con presión, publicidad y poco margen. La evidencia de experimentos proviene de poblaciones, programas y plazos muy distintos, y su promedio no predice tu curso. Los ejemplos envejecen con productos y normas, de modo que hay que comprobar su vigencia. El docente enseña a comparar alternativas y no asesora inversiones ni elige por nadie. Cuando una familia atraviesa sobreendeudamiento, la respuesta escolar es acompañar y orientar hacia ayuda competente.",
+    "errores": [
+      "Enseñar a presupuestar suponiendo que todos los hogares tienen excedente que ordenar.",
+      "Aceptar talleres patrocinados que presentan un producto propio como si fuera conocimiento financiero."
+    ],
+    "criterios": [
+      "la tarea exige calcular costo total y comparar alternativas con un caso no visto;",
+      "la secuencia distingue lo que depende del individuo de lo que depende del contexto;"
+    ],
+    "preguntas": [
+      "¿Qué decisión de dinero enfrentarán tus estudiantes en los próximos meses?",
+      "¿Tu material trata la falta de ingresos como falta de conocimiento?",
+      "¿Quién financia los recursos de educación financiera que usa tu escuela?"
+    ],
+    "lecturas": [
+      [
+        "Kaiser, T., Lusardi, A., Menkhoff, L. & Urban, C. (2022). *Financial Education Affects Financial Knowledge and Downstream Behaviors*. Journal of Financial Economics.",
+        "síntesis de experimentos que sostiene efectos positivos en conocimiento y conducta."
+      ],
+      [
+        "Fernandes, D., Lynch, J. & Netemeyer, R. (2014). *Financial Literacy, Financial Education, and Downstream Financial Behaviors*. Management Science.",
+        "la posición escéptica sobre magnitud y permanencia de los efectos."
+      ],
+      [
+        "Willis, L. (2011). *The Financial Education Fallacy*. American Economic Review.",
+        "crítica que desplaza la mirada hacia regulación y diseño de productos."
+      ]
+    ],
+    "inclusion": "Hablar de dinero expone diferencias de ingresos que pueden avergonzar. Usa casos ficticios, nunca pidas cifras familiares, ofrece calculadora y apoyos visuales, y considera a estudiantes adultos que ya sostienen hogares y deudas.",
+    "reto": "Diseña la tarea de la compra en cuotas y aplícala de nuevo semanas después con otro producto. Registra qué parte del razonamiento se conservó.",
+    "conexion": "Se articula con la clase 336 y con la especialidad técnico-profesional del caso de la parte."
+  },
+  {
+    "n": 333,
+    "evidencia": "CONSISTENTE",
+    "foco": "cómo las expectativas y las interacciones cotidianas reparten oportunidades de aprender según el género",
+    "proposito": "Observar y corregir patrones de interacción, expectativas y materiales que limitan a estudiantes por su género, con datos del propio aula.",
+    "decision": "determinar qué práctica de interacción, asignación de roles o material modificarás a partir de lo observado",
+    "entregable": "un registro de observación de interacciones con análisis por grupo, cambio acordado y segunda medición comparable",
+    "conceptos": [
+      [
+        "Expectativa diferenciada",
+        "anticipación distinta sobre lo que alguien puede lograr, atribuida a su género y no a evidencia"
+      ],
+      [
+        "Distribución de la palabra",
+        "reparto observable de preguntas, tiempo de respuesta, retroalimentación y correcciones entre estudiantes"
+      ],
+      [
+        "Estereotipo de brillantez",
+        "creencia que asocia el talento intelectual sobresaliente con un género más que con otro"
+      ],
+      [
+        "Segregación de roles",
+        "asignación repetida de tareas de mando, registro o cuidado según el género del estudiante"
+      ]
+    ],
+    "desarrollo": "Sadker y Sadker documentaron en aulas estadounidenses diferencias de atención y retroalimentación entre niñas y niños. Con datos longitudinales de ese país, Robinson-Cimpian y colaboradores hallaron que docentes valoraban menos la competencia matemática de niñas con desempeño y conducta similares a los de niños. Bian, Leslie y Cimpian observaron que hacia los seis años las niñas asociaban menos la brillantez con su género. Son hallazgos de contextos específicos y no describen a cada docente. La equidad es además un mandato: la Ley 20.609 prohíbe discriminaciones arbitrarias, incluidas las fundadas en sexo, orientación sexual e identidad de género.",
+    "practica": "Pide a un colega registrar en tres clases a quién se pregunta, cuánto se espera la respuesta, qué tipo de comentario recibe y quién interrumpe. Revisa además quién usa instrumentos, quién anota y quién expone en grupos. Compara juicios docentes sobre trabajos con y sin nombre cuando sea posible. Acuerda un solo cambio, como turnos preparados, roles rotativos o retroalimentación centrada en estrategias, y vuelve a medir. Examina ejemplos y textos para ver quién aparece haciendo qué. Mira también a los niños: en lectura o conducta pueden operar expectativas que los perjudican. La educación sexual integral se trata en la clase 283.",
+    "limites": "Una observación breve capta patrones, no intenciones, y sus resultados pueden variar según la asignatura o el día. Las categorías binarias facilitan contar y dejan fuera experiencias que no deben exponerse sin consentimiento. La amenaza del estereotipo, a menudo invocada, tiene en niñas escolares indicios de sesgo de publicación, así que no la presentes como explicación segura. Existen desacuerdos de valor sobre políticas de género; la escuela puede discutirlos con respeto, pero la dignidad y la no discriminación de cada estudiante no se someten a votación.",
+    "errores": [
+      "Afirmar que se trata igual a todos sin haber observado nunca la distribución de la palabra.",
+      "Corregir el desequilibrio señalando en público a un grupo como privilegiado o débil."
+    ],
+    "criterios": [
+      "el registro permite contar interacciones por tipo y se repite tras el cambio;",
+      "el análisis considera patrones que afectan a cualquier género y declara sus límites;"
+    ],
+    "preguntas": [
+      "¿A quién concedes más segundos para pensar cuando no responde de inmediato?",
+      "¿Quién sostiene el cuaderno y quién el equipo en tus trabajos grupales?",
+      "¿Qué dato te haría reconocer que tu impresión sobre el curso era errónea?"
+    ],
+    "lecturas": [
+      [
+        "Robinson-Cimpian, J., Lubienski, S., Ganley, C. & Copur-Gencturk, Y. (2014). *Teachers' Perceptions of Students' Mathematics Proficiency May Exacerbate Early Gender Gaps in Achievement*. Developmental Psychology.",
+        "relación entre juicios docentes y brechas tempranas en matemática."
+      ],
+      [
+        "Bian, L., Leslie, S.-J. & Cimpian, A. (2017). *Gender Stereotypes about Intellectual Ability Emerge Early and Influence Children's Interests*. Science.",
+        "experimentos sobre la aparición temprana del estereotipo de brillantez."
+      ],
+      [
+        "Sadker, M. & Sadker, D. (1994). *Failing at Fairness: How America's Schools Cheat Girls*. Scribner.",
+        "observación de aula que inspira los instrumentos de registro de interacciones."
+      ]
+    ],
+    "inclusion": "El género se cruza con discapacidad, origen, pobreza y lengua, y los promedios ocultan a quien acumula varias barreras. Resguarda la identidad de estudiantes trans o no binarios, usa el nombre que corresponda según la norma vigente y no los conviertas en ejemplo.",
+    "reto": "Registra la distribución de la palabra en tres clases, aplica un cambio durante un mes y vuelve a registrar con el mismo observador e instrumento.",
+    "conexion": "Se apoya en la clase 62 sobre amenaza de estereotipo y se articula con la 283."
+  },
+  {
+    "n": 334,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "cómo enseñar violaciones a los derechos humanos distinguiendo hechos documentados de interpretaciones en disputa",
+    "proposito": "Enseñar derechos humanos y memoria reciente con fuentes verificables, respeto a las víctimas y deliberación sobre las interpretaciones legítimamente discutidas.",
+    "decision": "determinar qué se presentará como hecho documentado, qué como interpretación en debate y qué resguardos acompañarán la actividad",
+    "entregable": "una secuencia de memoria con corpus de fuentes identificadas, distinción de planos, resguardos y evaluación del razonamiento histórico",
+    "conceptos": [
+      [
+        "Universalidad de derechos",
+        "principio por el cual toda persona los posee sin importar ideas, origen o conducta"
+      ],
+      [
+        "Memoria en disputa",
+        "relatos distintos sobre un pasado que grupos sociales recuerdan e interpretan desde experiencias diferentes"
+      ],
+      [
+        "Hecho documentado",
+        "acontecimiento establecido por investigación con fuentes verificables, que la opinión no modifica por sí misma"
+      ],
+      [
+        "Garantía de no repetición",
+        "compromiso institucional y cultural orientado a que violaciones graves no vuelvan a ocurrir"
+      ]
+    ],
+    "desarrollo": "La Ley 20.911 incluye entre sus objetivos el compromiso con los derechos humanos reconocidos en la Constitución y los tratados ratificados. En Chile, comisiones oficiales documentaron violaciones graves durante la dictadura: el informe Rettig, de 1991, y los trabajos de la Comisión sobre Prisión Política y Tortura. Esos hechos no son materia de opinión. Sí se discuten la interpretación del proceso histórico, sus antecedentes, responsabilidades políticas y formas de conmemorar. Jelin muestra que las memorias son plurales y se disputan en el presente. Explicar un contexto no equivale a justificar una violación de derechos.",
+    "practica": "Reúne fuentes de distinto tipo: extractos de informes oficiales, documentos de época, testimonios publicados y prensa. Para cada una, el estudiante identifica autor, fecha, propósito y qué permite afirmar. Separa en un cuadro hechos establecidos, interpretaciones historiográficas y valoraciones. Discute las segundas y terceras con las normas de la clase 326, sin poner en votación la dignidad de las víctimas. Informa antes a las familias el propósito y el material. Evita simulaciones de detención o tortura. Conecta con derechos vigentes hoy, incluidos los de la niñez, mediante casos que el curso pueda analizar sin exponer a nadie.",
+    "limites": "El aula puede reunir familias con historias opuestas y dolores vivos, y ninguna secuencia elimina ese conflicto. Un testimonio conmueve pero no basta para explicar un proceso. Presentar solo el horror puede producir rechazo o saturación, y presentar solo debate puede sugerir que todo es relativo. El docente no es terapeuta: ante afectación intensa, detiene y deriva. La norma obliga a promover derechos humanos, no a adherir a una lectura partidaria del pasado. Comprueba siempre las versiones vigentes de leyes y orientaciones ministeriales antes de aplicarlas.",
+    "errores": [
+      "Presentar como opinión discutible la existencia de violaciones documentadas para evitar reclamos.",
+      "Exigir a los estudiantes que declaren la postura de su familia sobre el pasado reciente."
+    ],
+    "criterios": [
+      "el corpus identifica origen de cada fuente y separa hechos, interpretaciones y valoraciones;",
+      "la actividad incluye aviso previo, alternativa de participación y vía de apoyo;"
+    ],
+    "preguntas": [
+      "¿Qué afirmación de tu secuencia es hecho y cuál es interpretación tuya?",
+      "¿Cómo responderías a un estudiante que justifica una violación de derechos?",
+      "¿Qué historia familiar presente en el curso desconoces y podría activarse?"
+    ],
+    "lecturas": [
+      [
+        "Jelin, E. (2002). *Los trabajos de la memoria*. Siglo XXI de España Editores.",
+        "conceptos para entender memorias plurales y sus disputas en el presente."
+      ],
+      [
+        "Magendzo, A. (2006). *Educación en derechos humanos: un desafío para los docentes de hoy*. LOM Ediciones.",
+        "perspectiva chilena sobre la tarea docente en derechos humanos."
+      ],
+      [
+        "Comisión Nacional de Verdad y Reconciliación (1991). *Informe de la Comisión Nacional de Verdad y Reconciliación*.",
+        "fuente oficial primaria sobre hechos documentados, para usar en extractos seleccionados."
+      ]
+    ],
+    "inclusion": "Estudiantes refugiados o migrantes pueden haber vivido persecución o violencia estatal reciente. Anticipa contenidos, permite no relatar experiencias, ofrece lectura fácil y apoyo lingüístico, y coordina con el equipo de convivencia antes de empezar.",
+    "reto": "Toma una actividad conmemorativa de tu escuela y transfórmala en análisis de tres fuentes con cuadro de hechos, interpretaciones y valoraciones.",
+    "conexion": "Se apoya en las clases 325 y 326 y se articula con la participación de la clase 327."
+  },
+  {
+    "n": 335,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cómo investigar y actuar sobre un problema del barrio sin usar a la comunidad como escenario",
+    "proposito": "Guiar proyectos en que estudiantes investigan un asunto comunitario, deliberan alternativas y actúan dentro de sus atribuciones y con resguardos.",
+    "decision": "definir qué problema, aliados y formas de acción son pertinentes, seguros y no partidistas para tu curso",
+    "entregable": "un plan de acción comunitaria con diagnóstico de recursos, pregunta investigada, acción, resguardos y devolución a la comunidad",
+    "conceptos": [
+      [
+        "Investigación acción juvenil",
+        "proceso en que jóvenes formulan preguntas, recogen datos y proponen cambios sobre su entorno"
+      ],
+      [
+        "Mapa de activos",
+        "inventario de personas, organizaciones, espacios y saberes con que la comunidad ya cuenta"
+      ],
+      [
+        "Incidencia legítima",
+        "esfuerzo por influir en una decisión pública mediante argumentos, datos y canales abiertos"
+      ],
+      [
+        "Instrumentalización estudiantil",
+        "uso de la movilización de estudiantes para fines de adultos que ellos no deliberaron"
+      ]
+    ],
+    "desarrollo": "La acción comunitaria no es lo mismo que el aprendizaje-servicio de la clase 237, que une un servicio con objetivos curriculares y reciprocidad. Aquí el centro es investigar un asunto público y decidir qué hacer, incluso si la conclusión es informar, preguntar o no intervenir. La investigación acción participativa con jóvenes reconoce que ellos conocen aspectos de su entorno que los adultos ignoran. Kretzmann y McKnight proponen partir de las capacidades existentes y no solo de las carencias, para no describir un barrio como suma de problemas. Mirar causas distingue esta tarea de la ayuda puntual.",
+    "practica": "El curso mapea recursos del barrio y recoge preocupaciones; después escoge una pregunta acotada que pueda investigarse en el semestre. Diseña observaciones, entrevistas breves o registros con consentimiento y sin datos sensibles. Analiza resultados y compara acciones: informe a la junta de vecinos, carta al municipio, propuesta al Consejo Escolar, mejora de un espacio propio o campaña informativa. Define responsables adultos, permisos, salidas acompañadas y criterios para detenerse. Nada de apoyo a candidaturas ni partidos. Al cierre, devuelve los hallazgos a quienes participaron y escribe qué cambió, qué no y por qué.",
+    "limites": "Los plazos institucionales rara vez coinciden con el calendario escolar y es probable que no haya respuesta ni cambio visible; prepararlo evita aprender impotencia. Los datos recogidos por escolares son pequeños y no representan al barrio. Algunos problemas involucran violencia, delitos o conflictos de interés que no deben investigar menores. La línea entre incidencia y activismo se discute, y las familias del curso pueden trazarla de modo distinto. Este enfoque es práctica profesional útil, con estudios prometedores pero limitados, no una intervención de efecto probado.",
+    "errores": [
+      "Decidir el problema y la solución antes de que el curso investigue nada.",
+      "Fotografiar a vecinos en situación vulnerable para mostrar el proyecto en la web del liceo."
+    ],
+    "criterios": [
+      "el plan declara qué pueden decidir los estudiantes y quién autoriza cada salida;",
+      "la comunidad recibe los hallazgos y el registro anota lo que no cambió;"
+    ],
+    "preguntas": [
+      "¿Quién eligió el problema del último proyecto comunitario de tu escuela?",
+      "¿Qué recibió la comunidad además de la visita de tus estudiantes?",
+      "¿Qué harás si el municipio no responde antes de que termine el semestre?"
+    ],
+    "lecturas": [
+      [
+        "Mirra, N., Garcia, A. & Morrell, E. (2016). *Doing Youth Participatory Action Research: Transforming Inquiry with Researchers, Educators, and Students*. Routledge.",
+        "procedimientos y dilemas de investigar junto a estudiantes."
+      ],
+      [
+        "Ozer, E. (2017). *Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development*. Child Development Perspectives.",
+        "síntesis de su potencial para el desarrollo adolescente y la equidad."
+      ],
+      [
+        "Kretzmann, J. & McKnight, J. (1993). *Building Communities from the Inside Out: A Path Toward Finding and Mobilizing a Community's Assets*. ACTA Publications.",
+        "método de mapeo de capacidades para no mirar solo carencias."
+      ]
+    ],
+    "inclusion": "Salir a terreno excluye a quien tiene movilidad reducida, cuida hermanos o teme controles por su situación migratoria. Ofrece roles equivalentes dentro de la escuela, transporte accesible, horarios compatibles y la opción de no aparecer públicamente.",
+    "reto": "Construye con un curso el mapa de activos de dos manzanas, elige una pregunta y presenta a una audiencia con atribuciones lo que los datos permiten afirmar.",
+    "conexion": "Complementa la clase 237 y usa los canales de la 327 y el análisis de la 328."
+  },
+  {
+    "n": 336,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cómo reunir demandas dispersas en un plan que quepa en el año escolar y pueda evaluarse",
+    "proposito": "Integrar las once clases anteriores en un plan con pocas prioridades, responsables, evidencia y condiciones de revisión.",
+    "decision": "priorizar tres aprendizajes del año y decidir qué actividades se mantienen, se transforman o se abandonan",
+    "entregable": "un plan anual integrado con prioridades, calendario, responsables, protocolos, evidencia de logro y criterios de revisión",
+    "conceptos": [
+      [
+        "Priorización curricular ciudadana",
+        "elección explícita de pocos aprendizajes que recibirán tiempo suficiente, enseñanza y evaluación"
+      ],
+      [
+        "Cadena de resultados",
+        "relación esperada entre actividades, desempeños inmediatos y cambios posteriores, con sus supuestos"
+      ],
+      [
+        "Línea de base ciudadana",
+        "medición inicial de lo que los estudiantes saben y hacen antes de intervenir"
+      ],
+      [
+        "Abandono planificado",
+        "decisión de dejar de hacer actividades que consumen tiempo sin aportar a las prioridades"
+      ]
+    ],
+    "desarrollo": "El plan responde al caso con lo estudiado: marco legal, controversia, participación, sostenibilidad, clima, medios, verificación, finanzas, género, memoria y acción comunitaria. No caben once programas. La revisión de Geboers y colaboradores sugiere que un currículum con proyectos y cursos de ciudadanía resulta prometedor, con reservas por la calidad de los estudios. El informe internacional ICCS 2022 permite situar la discusión, aunque sus resultados no describen a tu establecimiento ni identifican por sí solos causas. La integración consiste en que una misma tarea movilice conocimiento, evaluación de información, deliberación y alguna acción con respuesta.",
+    "practica": "Aplica una línea de base breve: una afirmación para verificar, una cuestión para argumentar y preguntas sobre participación. Elige tres aprendizajes según esos datos y los objetivos legales. Escribe para cada uno la cadena de resultados y el supuesto más débil. Distribuye tareas entre asignaturas y calendario, nombra responsables y fija horas de planificación. Adjunta el protocolo de temas controversiales, el cuadro de participación y los resguardos. Lista lo que se abandona. Revisa a mitad de año con evidencia de estudiantes, modifica lo que no funcione y publica el plan ante el Consejo Escolar.",
+    "limites": "Un año escolar es corto para observar cambios estables en disposiciones ciudadanas, y las diferencias entre la medición inicial y final no prueban que el plan las causara. La coyuntura nacional o local puede alterar actitudes y obligar a reprogramar. Un plan integrado depende de coordinación que la alta rotación docente debilita; deja registro para que sobreviva a las personas. Medir solo conocimientos empobrece el plan, y calificar opiniones o valores lo vuelve adoctrinamiento. La revisión debe poder concluir que una prioridad estaba mal elegida.",
+    "errores": [
+      "Sumar una actividad por cada clase de la parte y llamar integración al calendario resultante.",
+      "Calificar la postura que el estudiante defiende en vez de la calidad de su razonamiento."
+    ],
+    "criterios": [
+      "el plan prioriza tres aprendizajes con línea de base, evidencia y responsable;",
+      "quedan escritos lo que se abandona, los resguardos y la condición de revisión;"
+    ],
+    "preguntas": [
+      "¿Qué actividad vas a abandonar para que las prioridades tengan tiempo real?",
+      "¿Qué evidencia de mitad de año te obligaría a cambiar el plan?",
+      "¿Podría alguien de postura política distinta considerar justo tu plan?"
+    ],
+    "lecturas": [
+      [
+        "Bryk, A. et al. (2015). *Learning to Improve*.",
+        "método para probar cambios pequeños, medir y ajustar antes de escalar."
+      ],
+      [
+        "Geboers, E., Geijsel, F., Admiraal, W. & ten Dam, G. (2013). *Review of the Effects of Citizenship Education*. Educational Research Review.",
+        "qué tipos de intervención ciudadana muestran resultados y con qué reservas."
+      ],
+      [
+        "Schulz, W. et al. (2025). *Education for Citizenship in Times of Global Challenge: IEA International Civic and Citizenship Education Study 2022 International Report*. Springer.",
+        "referencia comparada sobre conocimientos y actitudes ciudadanas de estudiantes."
+      ]
+    ],
+    "inclusion": "Revisa que cada prioridad tenga acceso y evidencia posibles para estudiantes con necesidades educativas, migrantes y de la escuela multigrado. Incluye a representantes de estos grupos en el diseño y comprueba quién queda fuera de las actividades fuera de horario.",
+    "reto": "Presenta el plan a un grupo mixto de estudiantes, docentes y apoderados, recoge la objeción más fuerte y modifica el plan o explica por escrito por qué no.",
+    "conexion": "Cierra la parte 27 e integra las clases 325 a 335, con apoyo de las clases 56, 70, 237 y 283."
+  }
+]

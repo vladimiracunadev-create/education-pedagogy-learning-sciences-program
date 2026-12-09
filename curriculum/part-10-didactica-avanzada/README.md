@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PCK["Conocimiento pedagogico<br/>del contenido"] --> EXP["Explicacion<br/>ejemplo · contraejemplo · error tipico"]
-    EXP --> MOD["Modelamiento<br/>pensar en voz alta"]
-    MOD --> PG["Practica guiada<br/>con correccion inmediata"]
-    PG --> AN["Andamiaje que se retira"]
-    AN --> PI["Practica independiente"]
-    PRE["Preguntas de verificacion<br/>a todo el curso"] --> PG
-    PI --> RET{{"Retroalimentacion<br/>sobre la tarea, no la persona"}}
-    RET --> MET["Metodologias activas<br/>con sus condiciones"]
-    MET --> PY["Secuencia didactica<br/>proyecto integrador"]
-```
+![Mapa de la parte 10: Didáctica avanzada](mapa.svg)
 
 ## 🧠 Marco de referencia
 

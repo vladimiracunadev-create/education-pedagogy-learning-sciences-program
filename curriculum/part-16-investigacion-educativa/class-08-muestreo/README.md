@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Muestreo<br/>probabilístico"]
-    C --> A2["Muestreo intencionado"]
-    C --> A3["Sesgo de selección"]
-    C --> A4["Potencia estadística"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué<br/>estrategia de muestreo<br/>corresponde a tu<br/>pregunta y qué sesgos<br/>introduce"}}
-    D --> E["Evidencia de aprendizaje<br/>el diseño de muestreo de<br/>tu investigación con su<br/>justificación, sus<br/>sesgos previstos y sus…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Muestreo probabilístico, Muestreo intencionado, Sesgo de selección, Potencia estadística](flujo.svg)
 
 ## 📖 Desarrollo
 

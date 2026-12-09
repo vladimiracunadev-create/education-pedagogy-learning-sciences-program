@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Enfoque profundo"]
-    C --> A2["Enfoque superficial"]
-    C --> A3["Carga percibida"]
-    C --> A4["Demanda de la<br/>evaluación"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué decisión<br/>tuya está empujando a<br/>tus estudiantes hacia el<br/>enfoque superficial"}}
-    D --> E["Evidencia de aprendizaje<br/>un análisis de tu<br/>asignatura que<br/>identifique qué<br/>condiciones inducen<br/>enfoque superficial y<br/>su…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Enfoque profundo, Enfoque superficial, Carga percibida, Demanda de la evaluación](flujo.svg)
 
 ## 📖 Desarrollo
 

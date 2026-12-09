@@ -18,7 +18,7 @@
       "Organizar intervención por niveles con criterios de entrada, salida y derivación",
       "Construir un plan lector de establecimiento que sobreviva al cambio de docentes"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OR[\"Lenguaje oral<br/>vocabulario y conocimiento\"] --> COMP[\"Comprension lectora\"]\n    CF[\"Conciencia fonologica\"] --> DEC[\"Decodificacion\"]\n    DEC --> FLU[\"Fluidez\"]\n    FLU --> COMP\n    COMP --> DISC[\"Alfabetizacion disciplinar\"]\n    EV[\"Evaluacion por componentes\"] --> INT[\"Intervencion por niveles\"]\n    INT --> DEC\n    INT --> FLU\n    INT --> COMP\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OR[\"Lenguaje oral<br/>vocabulario y conocimiento\"] --> COMP[\"Comprensión lectora\"]\n    CF[\"Conciencia fonológica\"] --> DEC[\"Decodificación\"]\n    DEC --> FLU[\"Fluidez\"]\n    FLU --> COMP\n    COMP --> DISC[\"Alfabetización disciplinar\"]\n    EV[\"Evaluación por componentes\"] --> INT[\"Intervención por niveles\"]\n    INT --> DEC\n    INT --> FLU\n    INT --> COMP\n```",
     "marco": [
       "modelo simple de la lectura y sus dos componentes necesarios",
       "enseñanza sistemática y explícita frente a enfoques basados en el contexto",
@@ -102,7 +102,7 @@
       "Distinguir el núcleo transferible de una tradición pedagógica de su envoltorio cultural",
       "Defender una decisión metodológica con un plan de verificación asociado"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OBJ[\"Objetivo de aprendizaje\"] --> CRIT[\"Criterios de eleccion\"]\n    PREV[\"Conocimiento previo\"] --> CRIT\n    CONT[\"Tipo de contenido\"] --> CRIT\n    CRIT --> EXPL[\"Instruccion explicita\"]\n    CRIT --> IND[\"Indagacion guiada\"]\n    CRIT --> TRAD[\"Tradiciones activas<br/>Montessori · Freinet · Reggio\"]\n    CRIT --> ABX[\"Aprendizaje basado en<br/>proyectos · problemas · servicio\"]\n    EXPL --> VER[\"Plan de verificacion\"]\n    IND --> VER\n    TRAD --> VER\n    ABX --> VER\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OBJ[\"Objetivo de aprendizaje\"] --> CRIT[\"Criterios de elección\"]\n    PREV[\"Conocimiento previo\"] --> CRIT\n    CONT[\"Tipo de contenido\"] --> CRIT\n    CRIT --> EXPL[\"Instrucción explícita\"]\n    CRIT --> IND[\"Indagación guiada\"]\n    CRIT --> TRAD[\"Tradiciones activas<br/>Montessori · Freinet · Reggio\"]\n    CRIT --> ABX[\"Aprendizaje basado en<br/>proyectos · problemas · servicio\"]\n    EXPL --> VER[\"Plan de verificación\"]\n    IND --> VER\n    TRAD --> VER\n    ABX --> VER\n```",
     "marco": [
       "efecto de reversión por conocimiento previo: lo que ayuda al novato estorba al experto",
       "carga cognitiva y guía durante la instrucción como variable central del debate",
@@ -186,7 +186,7 @@
       "Organizar codocencia y acompañamiento diferenciado con roles y tiempos reales",
       "Registrar el efecto de un apoyo y decidir si se mantiene, se ajusta o se retira"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    DX[\"Diagnostico o antecedente\"] --> BAR[\"Barrera concreta<br/>que impide participar\"]\n    BAR --> ACC[\"Acceso<br/>como llega la informacion\"]\n    BAR --> ORG[\"Organizacion<br/>tiempo y tarea\"]\n    BAR --> EVA[\"Evaluacion<br/>sin bajar exigencia\"]\n    ACC --> REG[\"Registro del efecto\"]\n    ORG --> REG\n    EVA --> REG\n    REG --> AJU[\"Mantener · ajustar · retirar\"]\n    COD[\"Codocencia y coordinacion\"] --> REG\n```",
+    "mapa": "```mermaid\nflowchart TB\n    DX[\"Diagnóstico o antecedente\"] --> BAR[\"Barrera concreta<br/>que impide participar\"]\n    BAR --> ACC[\"Acceso<br/>como llega la información\"]\n    BAR --> ORG[\"Organización<br/>tiempo y tarea\"]\n    BAR --> EVA[\"Evaluación<br/>sin bajar exigencia\"]\n    ACC --> REG[\"Registro del efecto\"]\n    ORG --> REG\n    EVA --> REG\n    REG --> AJU[\"Mantener · ajustar · retirar\"]\n    COD[\"Codocencia y coordinación\"] --> REG\n```",
     "marco": [
       "modelo social y biopsicosocial: la barrera está en la interacción, no solo en la persona",
       "apoyo mínimo suficiente y retirada planificada del andamio",
@@ -270,7 +270,7 @@
       "Conducir una mediación entre estudiantes y una práctica restaurativa con reparación real",
       "Construir un plan de convivencia con indicadores que alguien revise cada mes"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    SEN[\"Perdida de sentido<br/>y desenganche\"] --> AUS[\"Ausentismo cronico\"]\n    CONF[\"Conflicto entre pares\"] --> ACO[\"Acoso sostenido\"]\n    ACO --> CIB[\"Ciberacoso\"]\n    DES[\"Desregulacion emocional\"] --> AGR[\"Conducta agresiva\"]\n    AGR --> PROT[\"Protocolo institucional\"]\n    ACO --> PROT\n    AUS --> PROT\n    PROT --> MED[\"Mediacion y reparacion\"]\n    PROT --> DER[\"Derivacion a red externa\"]\n    MED --> IND[\"Indicadores de convivencia\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    SEN[\"Pérdida de sentido<br/>y desenganche\"] --> AUS[\"Ausentismo crónico\"]\n    CONF[\"Conflicto entre pares\"] --> ACO[\"Acoso sostenido\"]\n    ACO --> CIB[\"Ciberacoso\"]\n    DES[\"Desregulación emocional\"] --> AGR[\"Conducta agresiva\"]\n    AGR --> PROT[\"Protocolo institucional\"]\n    ACO --> PROT\n    AUS --> PROT\n    PROT --> MED[\"Mediación y reparación\"]\n    PROT --> DER[\"Derivación a red externa\"]\n    MED --> IND[\"Indicadores de convivencia\"]\n```",
     "marco": [
       "ausentismo crónico como predictor temprano de deserción, no como falta administrativa",
       "estructura de roles del acoso escolar y programas con efecto comprobado",
@@ -354,7 +354,7 @@
       "Planificar una clase multigrado con tarea común y exigencia diferenciada",
       "Fundamentar el uso de recursos SEP en una decisión pedagógica documentada"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    SUP[\"Supuestos de la escuela\"] --> CUL[\"Diversidad cultural<br/>pueblos originarios · EIB\"]\n    SUP --> LIN[\"Diversidad linguistica<br/>migracion · L2 · variedades\"]\n    SUP --> TER[\"Diversidad territorial<br/>rural · multigrado\"]\n    CUL --> PERT[\"Pertinencia curricular\"]\n    LIN --> PERT\n    TER --> PERT\n    SEG[\"Segregacion y efecto par\"] --> REC[\"Recursos y financiamiento\"]\n    REC --> PERT\n    PERT --> PLAN[\"Plan de pertinencia\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    SUP[\"Supuestos de la escuela\"] --> CUL[\"Diversidad cultural<br/>pueblos originarios · EIB\"]\n    SUP --> LIN[\"Diversidad lingüística<br/>migración · L2 · variedades\"]\n    SUP --> TER[\"Diversidad territorial<br/>rural · multigrado\"]\n    CUL --> PERT[\"Pertinencia curricular\"]\n    LIN --> PERT\n    TER --> PERT\n    SEG[\"Segregación y efecto par\"] --> REC[\"Recursos y financiamiento\"]\n    REC --> PERT\n    PERT --> PLAN[\"Plan de pertinencia\"]\n```",
     "marco": [
       "diferencia cultural como recurso y no como déficit a compensar",
       "adquisición de segunda lengua y distinción entre lengua conversacional y lengua académica",
@@ -438,7 +438,7 @@
       "Abordar afectividad y educación sexual con marco normativo y acuerdo con las familias",
       "Medir carga docente real y proponer decisiones institucionales que la hagan sostenible"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OBS[\"Observacion docente\"] --> SEN[\"Senal de alerta\"]\n    SEN --> LIM[\"Frontera del rol\"]\n    LIM --> ESC[\"Respuesta escolar\"]\n    LIM --> DER[\"Derivacion a salud\"]\n    ESC --> SEL[\"Aprendizaje socioemocional\"]\n    ESC --> PROT[\"Protocolos de crisis\"]\n    CAR[\"Carga docente real\"] --> DESG[\"Desgaste profesional\"]\n    DESG --> INST[\"Decision institucional\"]\n    INST --> BIEN[\"Plan de bienestar\"]\n    ESC --> BIEN\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OBS[\"Observación docente\"] --> SEN[\"Señal de alerta\"]\n    SEN --> LIM[\"Frontera del rol\"]\n    LIM --> ESC[\"Respuesta escolar\"]\n    LIM --> DER[\"Derivación a salud\"]\n    ESC --> SEL[\"Aprendizaje socioemocional\"]\n    ESC --> PROT[\"Protocolos de crisis\"]\n    CAR[\"Carga docente real\"] --> DESG[\"Desgaste profesional\"]\n    DESG --> INST[\"Decisión institucional\"]\n    INST --> BIEN[\"Plan de bienestar\"]\n    ESC --> BIEN\n```",
     "marco": [
       "alcance y límite del rol docente frente a la salud mental",
       "protocolos de riesgo suicida y postvención en comunidades educativas",
@@ -522,7 +522,7 @@
       "Evaluar la viabilidad local de una práctica extranjera con criterios explícitos",
       "Redactar una propuesta de adaptación que declare lo que se descarta y por qué"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    SIS[\"Sistema observado\"] --> MEC[\"Mecanismo declarado\"]\n    SIS --> CTX[\"Contexto que lo sostiene\"]\n    MEC --> TRANS[\"Condicion de transferencia\"]\n    CTX --> TRANS\n    PRU[\"Pruebas internacionales\"] --> LIM[\"Que permiten afirmar\"]\n    LIM --> TRANS\n    TRANS --> ADAP[\"Propuesta de adaptacion\"]\n    ADAP --> DESC[\"Lo que se descarta<br/>y por que\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    SIS[\"Sistema observado\"] --> MEC[\"Mecanismo declarado\"]\n    SIS --> CTX[\"Contexto que lo sostiene\"]\n    MEC --> TRANS[\"Condición de transferencia\"]\n    CTX --> TRANS\n    PRU[\"Pruebas internacionales\"] --> LIM[\"Que permiten afirmar\"]\n    LIM --> TRANS\n    TRANS --> ADAP[\"Propuesta de adaptación\"]\n    ADAP --> DESC[\"Lo que se descarta<br/>y por que\"]\n```",
     "marco": [
       "educación comparada: equivalencia funcional antes que semejanza aparente",
       "qué mide y qué no mide una prueba internacional de rendimiento",

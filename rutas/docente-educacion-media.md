@@ -87,7 +87,7 @@ saber qué error aparece siempre, qué analogía funciona y en qué orden convie
 064 (intervención graduada), 071 (evaluación auténtica), 121 (conocimiento pedagógico del
 contenido), 139 (retroalimentación).
 
-**Especialización · etapa F.** Las partes 18 a 24 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **21** Desafíos actuales del aula · **23** Bienestar, salud mental y sostenibilidad del oficio · **22** Diversidad cultural, lingüística y territorial.
+**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **21** Desafíos actuales del aula · **23** Bienestar, salud mental y sostenibilidad del oficio · **22** Diversidad cultural, lingüística y territorial. Entre las más recientes, súmale **27** Ciudadanía, sostenibilidad y medios · **25** Educación de personas jóvenes y adultas y contextos especiales · **26** Política, sociología y economía de la educación.
 El desenganche, la convivencia y la salud mental adolescente son el trabajo real; la 19 te da criterio para elegir método.
 
 ## 🏛️ Credenciales y habilitación en Chile

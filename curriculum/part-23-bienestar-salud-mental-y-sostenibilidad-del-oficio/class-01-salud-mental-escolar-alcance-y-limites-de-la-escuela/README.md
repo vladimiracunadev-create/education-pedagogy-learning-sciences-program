@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Frontera del rol"]
-    C --> A2["Detección"]
-    C --> A3["Umbral de acción"]
-    C --> A4["Corresponsabilidad"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué le<br/>corresponde a tu<br/>establecimiento en esta<br/>situación y qué exige<br/>otra…"}}
-    D --> E["Evidencia de aprendizaje<br/>un mapa de competencias<br/>y umbrales de acción,<br/>con la frontera del rol<br/>docente declarada"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Frontera del rol, Detección, Umbral de acción, Corresponsabilidad](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 530" width="804" height="530" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 23: Bienestar, salud mental y sostenibilidad del oficio</title>
+<desc>Observación docente → Señal de alerta; Señal de alerta → Frontera del rol; Frontera del rol → Respuesta escolar; Frontera del rol → Derivación a salud; Respuesta escolar → Aprendizaje socioemocional; Respuesta escolar → Protocolos de crisis; Carga docente real → Desgaste profesional; Desgaste profesional → Decisión institucional; Decisión institucional → Plan de bienestar; Respuesta escolar → Plan de bienestar</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="529" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M287 86 C 287 109, 287 109, 287 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 190 C 287 213, 287 213, 287 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 294 C 287 317, 264 317, 264 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 294 C 287 317, 494 317, 494 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M264 398 C 264 421, 172 421, 172 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M264 398 C 264 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 86 C 517 109, 517 109, 517 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 190 C 517 213, 517 213, 517 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 294 C 517 332, 632 332, 632 369 L 632 369 C 632 406, 632 406, 632 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M264 398 C 264 421, 632 421, 632 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="183" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Observación docente</text>
+<rect x="183" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Señal de alerta</text>
+<rect x="183" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Frontera del rol</text>
+<rect x="160" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="264" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Respuesta escolar</text>
+<rect x="390" y="340" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="494" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Derivación a salud</text>
+<rect x="68" y="444" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="172" y="469" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Aprendizaje</text><text x="172" y="486" text-anchor="middle" font-size="13" fill="#12233a">socioemocional</text>
+<rect x="298" y="444" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="478" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Protocolos de crisis</text>
+<rect x="413" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="517" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Carga docente real</text>
+<rect x="413" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="517" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Desgaste profesional</text>
+<rect x="413" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="517" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Decisión institucional</text>
+<rect x="528" y="444" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="632" y="478" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Plan de bienestar</text>
+</svg>

@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OB["Objetivo de aprendizaje"] --> PR["Proposito de la evaluacion<br/>diagnostica · formativa · sumativa"]
-    PR --> IN["Instrumento<br/>items · rubrica · desempeno"]
-    IN --> AP["Aplicacion"]
-    AP --> AN["Analisis tecnico<br/>dificultad · discriminacion · consistencia"]
-    AN --> VAL{{"Validez de la interpretacion<br/>y del uso"}}
-    VAL --> DEC["Decision<br/>calificar · promover · reensenar"]
-    AP --> RETRO["Retroalimentacion<br/>sobre la tarea"]
-    RETRO --> OB
-    DEC --> PY["Sistema de evaluacion<br/>proyecto integrador"]
-```
+![Mapa de la parte 11: Evaluación y psicometría](mapa.svg)
 
 ## 🧠 Marco de referencia
 

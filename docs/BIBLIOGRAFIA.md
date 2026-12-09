@@ -1,6 +1,6 @@
 # Bibliografía del programa
 
-Referencias que sostienen las 300 clases, organizadas por área. Cada clase cita dos o tres de
+Referencias que sostienen las 336 clases, organizadas por área. Cada clase cita dos o tres de
 estas obras con una nota sobre qué aporta esa lectura a esa clase concreta; aquí están todas
 juntas, con el criterio para escogerlas.
 
@@ -459,6 +459,27 @@ aparece ahí marcado como **pendiente**: el hueco se declara, no se rellena a oj
 - **OCDE.** *PISA: marco técnico y de evaluación*.
 - **Steiner-Khamsi, G. (2004).** *The Global Politics of Educational Borrowing and Lending*.
 - **Zhao, Y. (2014).** *Who's Afraid of the Big Bad Dragon?*
+
+## Educación de personas jóvenes y adultas
+
+- Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40.
+- Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press.
+- National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.
+- UNESCO Institute for Lifelong Learning (2021). *Education in Prison: A Literature Review*.
+
+## Política, sociología y economía de la educación
+
+- Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change.
+- Ball, S., Maguire, M. & Braun, A. (2012). *How Schools Do Policy: Policy Enactments in Secondary Schools*. Routledge.
+- Epple, D., Romano, R. & Urquiola, M. (2017). *School Vouchers: A Survey of the Economics Literature*. Journal of Economic Literature.
+- Cartwright, N. & Hardie, J. (2012). *Evidence-Based Policy: A Practical Guide to Doing It Better*. Oxford University Press.
+
+## Ciudadanía, sostenibilidad y medios
+
+- Hess, D. & McAvoy, P. (2015). *The Political Classroom*.
+- Banks, J. A. (2017). *Failed Citizenship and Transformative Civic Education*. Educational Researcher.
+- Sterling, S. (2001). *Sustainable Education: Re-visioning Learning and Change*. Green Books.
+- Barton, K. & Levstik, L. (2004). *Teaching History for the Common Good*. Lawrence Erlbaum Associates.
 
 ## Fuentes institucionales y normativas
 

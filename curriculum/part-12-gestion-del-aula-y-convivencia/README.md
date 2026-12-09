@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    DI["Diseno previo<br/>rutinas · normas · espacio"] --> CL["Clima de aula"]
-    CL --> PRE["Prevencion<br/>anticipar en vez de reaccionar"]
-    PRE --> INT["Intervencion graduada<br/>sin escalada"]
-    INT --> REP["Reparacion<br/>y restauracion del vinculo"]
-    CON["Conflicto entre estudiantes"] --> INT
-    RI{{"Situacion de riesgo<br/>o vulneracion"}} --> PRO["Protocolo y derivacion"]
-    INT --> AP["Trabajo con la familia"]
-    PRO --> AP
-    REP --> PY["Plan de gestion de aula<br/>proyecto integrador"]
-```
+![Mapa de la parte 12: Gestión del aula y convivencia](mapa.svg)
 
 ## 🧠 Marco de referencia
 

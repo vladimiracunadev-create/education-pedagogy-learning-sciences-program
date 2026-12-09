@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Segregación escolar"]
-    C --> A2["Efecto par"]
-    C --> A3["Valor agregado"]
-    C --> A4["Composición de<br/>matrícula"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué parte del<br/>resultado de tu<br/>establecimiento es<br/>efecto de composición y<br/>qué parte…"}}
-    D --> E["Evidencia de aprendizaje<br/>un análisis de<br/>resultados que distingue<br/>composición de valor<br/>agregado, con sus<br/>límites…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Segregación escolar, Efecto par, Valor agregado, Composición de matrícula](flujo.svg)
 
 ## 📖 Desarrollo
 

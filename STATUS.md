@@ -8,22 +8,22 @@ coincidiendo con lo publicado.
 
 | Métrica | Valor |
 |---|---:|
-| Versión | 2.2.0 |
+| Versión | 3.0.0 |
 | Etapas | 6 |
-| Partes | 25 |
-| Clases | 300 |
+| Partes | 28 |
+| Clases | 336 |
 | Clases por parte | 12 |
-| Palabras en las 300 clases | 1.195.079 |
-| Palabras por clase | 3842–4194 (mediana 3981) |
-| Diagramas mermaid | 325 (uno por clase y uno por parte) |
-| Conceptos con definición operacional | 1.200 |
-| Decisiones profesionales habilitadas | 300 (una por clase) |
-| Evidencias de aprendizaje definidas | 300 |
-| Preguntas de comprobación | 900 |
-| Referencias bibliográficas citadas en clases | 622 |
-| Obras en el registro de fuentes | 489 |
-| Obras con localizador verificado (ISBN-13, DOI o URL oficial) | 376 (76%) |
-| Obras pendientes de localizador, declaradas y no borradas | 113 |
+| Palabras en las 336 clases | 1.333.144 |
+| Palabras por clase | 3793–4326 (mediana 3939) |
+| Diagramas SVG | 364 (uno por clase y uno por parte) |
+| Conceptos con definición operacional | 1.344 |
+| Decisiones profesionales habilitadas | 336 (una por clase) |
+| Evidencias de aprendizaje definidas | 336 |
+| Preguntas de comprobación | 1.008 |
+| Referencias bibliográficas citadas en clases | 729 |
+| Obras en el registro de fuentes | 594 |
+| Obras con localizador verificado (ISBN-13, DOI o URL oficial) | 439 (73%) |
+| Obras pendientes de localizador, declaradas y no borradas | 155 |
 | Documentos transversales (`docs/`) | 20 |
 | Casos profesionales (`cases/`) | 9 |
 | Proyectos integradores mayores (`projects/`) | 6 |
@@ -37,12 +37,12 @@ robusta y cuánto es marco normativo o práctica profesional.
 
 | Estado | Clases | Proporción |
 |---|---:|---:|
-| `CONSISTENTE` | 129 | 43% |
-| `ROBUSTA` | 54 | 18% |
-| `PRACTICA-PROFESIONAL` | 41 | 13% |
-| `MARCO-NORMATIVO` | 29 | 9% |
-| `EN-DEBATE` | 24 | 8% |
-| `EMERGENTE` | 23 | 7% |
+| `CONSISTENTE` | 137 | 40% |
+| `ROBUSTA` | 54 | 16% |
+| `PRACTICA-PROFESIONAL` | 48 | 14% |
+| `MARCO-NORMATIVO` | 37 | 11% |
+| `EN-DEBATE` | 32 | 9% |
+| `EMERGENTE` | 28 | 8% |
 
 ## Etapas
 
@@ -53,7 +53,7 @@ robusta y cuánto es marco normativo o práctica profesional.
 | 🟣 Etapa C — Núcleo profesional docente | 6 | 72 | diseñar, enseñar, evaluar y gestionar un curso completo con evidencia |
 | 🟠 Etapa D — Educación superior y liderazgo | 2 | 24 | sostener la calidad del trabajo de otros, no solo del propio |
 | 🔴 Etapa E — Investigación avanzada y formación de formadores | 2 | 24 | producir conocimiento educativo defendible y formar a quienes enseñan |
-| 🟤 Etapa F — Especialización y desafíos contemporáneos | 7 | 84 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
+| 🟤 Etapa F — Especialización y desafíos contemporáneos | 10 | 120 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
 
 ## Cómo reproducir estas cifras
 

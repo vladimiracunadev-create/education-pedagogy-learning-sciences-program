@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    F["Para que educamos<br/>fines y valores"] --> H["Historia<br/>de donde viene la practica"]
-    F --> FIL["Filosofia<br/>que justifica la decision"]
-    H --> S["Sistema educativo<br/>estructura y gobierno"]
-    FIL --> E["Etica profesional<br/>limites del rol docente"]
-    S --> D["Derecho a la educacion<br/>garantias exigibles"]
-    E --> D
-    D --> C{{"Calidad y equidad<br/>que se mide y que se omite"}}
-    S --> C
-    C --> P["Mapa del sistema<br/>proyecto integrador"]
-```
+![Mapa de la parte 00: Fundamentos de la educación](mapa.svg)
 
 ## 🧠 Marco de referencia
 

@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    AD["Adolescencia<br/>identidad · pertenencia · justicia"] --> AU["Autoridad pedagogica<br/>consistencia y competencia"]
-    AD --> MO["Motivacion<br/>autonomia · relevancia · pertenencia"]
-    AU --> GA["Gestion de aula"]
-    MO --> ME["Metodologias activas<br/>proyectos · problemas · debate"]
-    GA --> ME
-    ME --> EA{{"Evaluacion autentica<br/>desempeno real con rubrica"}}
-    MO --> OV["Orientacion vocacional<br/>y ciudadania digital"]
-    EA --> PY["Desafio de educacion media<br/>proyecto integrador"]
-    OV --> PY
-```
+![Mapa de la parte 05: Educación media y adolescencia](mapa.svg)
 
 ## 🧠 Marco de referencia
 

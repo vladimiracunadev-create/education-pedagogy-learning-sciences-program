@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Coaching"]
-    C --> A2["Observación de<br/>desempeño"]
-    C --> A3["Pregunta de coaching"]
-    C --> A4["Límite de rol"]
-    A1 & A2 & A3 & A4 --> D{{"determinar si la<br/>situación requiere<br/>coaching, mentoría,<br/>supervisión o derivación<br/>a otro…"}}
-    D --> E["Evidencia de aprendizaje<br/>un protocolo de<br/>conversación de coaching<br/>con su estructura, sus<br/>preguntas y sus límites…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Coaching, Observación de desempeño, Pregunta de coaching, Límite de rol](flujo.svg)
 
 ## 📖 Desarrollo
 

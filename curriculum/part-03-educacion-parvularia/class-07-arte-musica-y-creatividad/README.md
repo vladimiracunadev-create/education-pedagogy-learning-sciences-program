@@ -70,25 +70,13 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Lenguaje expresivo"]
-    C --> A2["Proceso y producto"]
-    C --> A3["Exploración sonora"]
-    C --> A4["Decisión estética"]
-    A1 & A2 & A3 & A4 --> D{{"determinar si una<br/>actividad artística<br/>persigue la expresión<br/>del niño o la producción<br/>de un…"}}
-    D --> E["Evidencia de aprendizaje<br/>el rediseño de una<br/>actividad artística<br/>típica que devuelva al<br/>niño las decisiones<br/>estéticas y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Lenguaje expresivo, Proceso y producto, Exploración sonora, Decisión estética](flujo.svg)
 
 ## 📖 Desarrollo
 
 ### 1. El fondo del asunto
 
-Cuando un niño elige el color, decide dónde poner la línea y cambia de idea a mitad del trabajo, está tomando decisiones, representando y resolviendo problemas. Cuando repite un modelo entregado por el adulto, ejercita motricidad y poco más. La diferencia no está en el material ni en el resultado visible sino en dónde reside la decisión, y eso es observable con facilidad en cualquier sala.
+Cuando un niño elige el color, decide dónde poner la línea y cambia de idea a mitad del trabajo, está tomando decisiones, representando y resolviendo problemas. Cuando repite un modelo entregado por el adulto, ejercita motricidad y poco más. La diferencia no está en el material ni en el resultado visible sino en dónde reside la decisión, y eso es observable con facilidad en cualquier sala. En música, el mismo criterio distingue entre repetir una canción para un acto y explorar timbre, intensidad, pulso y silencio: escuchar, producir sonidos y decidir cómo ordenarlos. La didáctica específica de la música en niveles posteriores añade lectura, interpretación y creación en conjunto, y requiere formación especializada que esta clase no sustituye.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

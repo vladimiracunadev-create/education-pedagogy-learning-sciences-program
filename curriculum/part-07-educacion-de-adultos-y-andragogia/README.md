@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    NE["Necesidad real<br/>problema del participante"] --> DI["Diseno orientado a tarea"]
-    EX["Experiencia previa<br/>recurso y a veces obstaculo"] --> DI
-    DI --> MO["Modalidad<br/>presencial · microlearning · mentoria"]
-    MO --> PR["Practica con retroalimentacion"]
-    PR --> TR{{"Transferencia al puesto<br/>oportunidad · apoyo · tiempo"}}
-    TR --> EV["Evaluacion<br/>reaccion · aprendizaje · conducta · resultado"]
-    EV --> RE["Rediseno del programa"]
-    RE --> DI
-    EV --> PY["Programa de capacitacion<br/>proyecto integrador"]
-```
+![Mapa de la parte 07: Educación de adultos y andragogía](mapa.svg)
 
 ## 🧠 Marco de referencia
 

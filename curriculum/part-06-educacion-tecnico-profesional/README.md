@@ -35,19 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PE["Perfil de egreso<br/>competencias del oficio"] --> ES["Estandar de desempeno<br/>criterio observable"]
-    ES --> TA["Taller<br/>modelamiento · practica · correccion"]
-    SEG["Seguridad y cultura preventiva"] --> TA
-    TA --> RU["Rubrica de desempeno"]
-    RU --> PO["Portafolio de evidencias"]
-    TA --> DU["Formacion dual<br/>y vinculo con empresa"]
-    DU --> PR["Practica profesional<br/>supervisada"]
-    PO --> EM{{"Empleabilidad<br/>y transicion al trabajo"}}
-    PR --> EM
-    EM --> PY["Modulo TP completo<br/>proyecto integrador"]
-```
+![Mapa de la parte 06: Educación técnico-profesional](mapa.svg)
 
 ## 🧠 Marco de referencia
 

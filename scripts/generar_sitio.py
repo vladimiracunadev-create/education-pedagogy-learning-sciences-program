@@ -2,8 +2,8 @@
 """Genera el sitio estático que se publica en GitHub Pages.
 
 Convierte todo el Markdown del repositorio a HTML autocontenido en `site/`, con
-navegación lateral, buscador de las 300 clases en cliente, tema claro/oscuro y
-diagramas mermaid. No requiere dependencias externas: incluye un conversor de
+navegación lateral, buscador de clases en cliente, tema claro/oscuro y
+diagramas SVG. No requiere dependencias externas: incluye un conversor de
 Markdown acotado al subconjunto que este repositorio usa.
 
 Uso:
@@ -25,7 +25,12 @@ RAIZ = Path(__file__).resolve().parents[1]
 SALIDA = RAIZ / "site"
 
 TITULO = "Programa de Pedagogía, Docencia y Ciencias del Aprendizaje"
-SUBTITULO = "25 partes · 300 clases · de los fundamentos del aprendizaje a la formación de formadores"
+_DECLARADO = json.loads((Path(__file__).resolve().parents[1] / "manifests" / "curriculum.json")
+                        .read_text(encoding="utf-8"))
+TOTAL_CLASES = len(_DECLARADO)
+TOTAL_PARTES = len({c["part"] for c in _DECLARADO})
+SUBTITULO = (f"{TOTAL_PARTES} partes · {TOTAL_CLASES} clases · "
+             "de los fundamentos del aprendizaje a la formación de formadores")
 REPO = "https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program"
 
 SECCIONES = [
@@ -99,6 +104,8 @@ def convertir_enlaces(texto: str, carpeta: Path) -> str:
         if destino.startswith(("http://", "https://", "mailto:", "#")):
             return match.group(0)
         ruta, _, ancla = destino.partition("#")
+        if ruta.endswith(".svg"):
+            return match.group(0)
         sufijo = f"#{ancla}" if ancla else ""
         if ruta.endswith("README.md"):
             return f"[{etiqueta}]({ruta[:-9]}index.html{sufijo})"
@@ -149,11 +156,8 @@ def markdown_a_html(fuente: str, carpeta: Path) -> str:
                 cuerpo.append(lineas[indice])
                 indice += 1
             contenido = html.escape("\n".join(cuerpo))
-            if lenguaje == "mermaid":
-                salida.append(f'<pre class="mermaid">{contenido}</pre>')
-            else:
-                clase = f' class="lenguaje-{lenguaje}"' if lenguaje else ""
-                salida.append(f"<pre><code{clase}>{contenido}</code></pre>")
+            clase = f' class="lenguaje-{lenguaje}"' if lenguaje else ""
+            salida.append(f"<pre><code{clase}>{contenido}</code></pre>")
             indice += 1
             continue
 
@@ -324,11 +328,6 @@ code{background:var(--codigo);padding:.13em .38em;border-radius:5px;
 pre{background:var(--codigo);border:1px solid var(--borde);border-radius:10px;
   padding:.9rem 1rem;overflow-x:auto}
 pre code{background:none;padding:0}
-pre.mermaid{background:var(--fondo-2);border:1px solid var(--borde);border-radius:12px;
-  padding:1.1rem;overflow-x:auto;text-align:center;font:.85em ui-monospace,Menlo,Consolas,monospace;
-  color:var(--tenue);min-height:3rem}
-pre.mermaid[data-processed="true"]{color:inherit;font:inherit}
-pre.mermaid svg{max-width:100%;height:auto}
 .tabla{overflow-x:auto;margin:1rem 0;border:1px solid var(--borde);border-radius:10px}
 table{border-collapse:collapse;width:100%;font-size:.93rem}
 th,td{text-align:left;padding:.55rem .75rem;border-bottom:1px solid var(--borde);vertical-align:top}
@@ -352,37 +351,6 @@ footer{border-top:1px solid var(--borde);color:var(--tenue);font-size:.85rem;
   .envoltura{grid-template-columns:1fr;gap:1rem}
   aside{position:static;max-height:none;border-bottom:1px solid var(--borde);padding-bottom:1rem}
 }
-"""
-
-GUION_MERMAID = """
-// Los diagramas son el único recurso externo del sitio. Se cargan como módulo con
-// versión fijada; si la carga falla —red, bloqueo, uso sin conexión— el bloque queda
-// como código legible y el resto de la página funciona igual.
-import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs';
-
-const raiz = document.documentElement;
-const oscuro = () => (raiz.getAttribute('data-tema')
-  || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro')) === 'oscuro';
-
-const pintar = async () => {
-  mermaid.initialize({
-    startOnLoad: false,
-    securityLevel: 'strict',
-    theme: oscuro() ? 'dark' : 'default',
-    flowchart: { curve: 'basis', useMaxWidth: true },
-    fontFamily: 'ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif'
-  });
-  const nodos = document.querySelectorAll('pre.mermaid');
-  nodos.forEach(n => {
-    if (!n.dataset.fuente) n.dataset.fuente = n.textContent;
-    n.innerHTML = n.dataset.fuente;
-    n.removeAttribute('data-processed');
-  });
-  try { await mermaid.run({ nodes: nodos }); } catch (e) { /* queda el código visible */ }
-};
-
-pintar();
-document.addEventListener('tema-cambiado', pintar);
 """
 
 GUION = """
@@ -449,7 +417,7 @@ def pagina(titulo: str, cuerpo: str, base: str, menu: str) -> str:
 </header>
 <div class="envoltura">
 <aside>
-  <input class="buscador" id="buscador" type="search" placeholder="Buscar entre las 300 clases…" aria-label="Buscar clases">
+  <input class="buscador" id="buscador" type="search" placeholder="Buscar entre las {TOTAL_CLASES} clases…" aria-label="Buscar clases">
   <div class="resultados" id="resultados" data-base="{base}"></div>
   {menu}
 </aside>
@@ -463,7 +431,6 @@ def pagina(titulo: str, cuerpo: str, base: str, menu: str) -> str:
 </footer>
 <script src="{base}assets/indice.js"></script>
 <script src="{base}assets/sitio.js"></script>
-<script type="module" src="{base}assets/diagramas.js"></script>
 </body>
 </html>
 """
@@ -517,7 +484,7 @@ def construir_menu(curriculo: list[dict], base: str) -> str:
 </ul>
 <h2>Documentos</h2>
 <ul>{docs}</ul>
-<h2>Las 25 partes</h2>
+<h2>Las {TOTAL_PARTES} partes</h2>
 <ul>{partes}</ul>
 <h2>Rutas por rol</h2>
 <ul>
@@ -595,9 +562,13 @@ def main() -> int:
     activos.mkdir()
     (activos / "estilos.css").write_text(ESTILOS.strip() + "\n", encoding="utf-8")
     (activos / "sitio.js").write_text(GUION.strip() + "\n", encoding="utf-8")
-    (activos / "diagramas.js").write_text(GUION_MERMAID.strip() + "\n", encoding="utf-8")
     (activos / "indice.js").write_text(
         f"window.INDICE={indice_busqueda(curriculo)};\n", encoding="utf-8")
+
+    for grafico in sorted([*(RAIZ / "curriculum").rglob("*.svg"), *(RAIZ / "assets").rglob("*.svg")]):
+        copia = SALIDA / grafico.relative_to(RAIZ)
+        copia.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(grafico, copia)
 
     for destino, contenido in paginas:
         destino.parent.mkdir(parents=True, exist_ok=True)

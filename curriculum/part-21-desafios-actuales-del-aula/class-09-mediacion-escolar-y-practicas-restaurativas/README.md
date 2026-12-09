@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Justicia restaurativa"]
-    C --> A2["Mediación escolar"]
-    C --> A3["Acuerdo de reparación"]
-    C --> A4["Contraindicación"]
-    A1 & A2 & A3 & A4 --> D{{"determinar si este caso<br/>admite mediación<br/>restaurativa y qué<br/>reparación concreta<br/>corresponde"}}
-    D --> E["Evidencia de aprendizaje<br/>un acta de mediación con<br/>acuerdo de reparación,<br/>plazo y fecha de<br/>verificación"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Justicia restaurativa, Mediación escolar, Acuerdo de reparación, Contraindicación](flujo.svg)
 
 ## 📖 Desarrollo
 

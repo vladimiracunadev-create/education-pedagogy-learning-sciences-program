@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Coherencia interna"]
-    C --> A2["Alcance declarado"]
-    C --> A3["Limitación"]
-    C --> A4["Contribución"]
-    A1 & A2 & A3 & A4 --> D{{"determinar el conjunto<br/>completo de decisiones<br/>de tu investigación y<br/>qué podrás afirmar con<br/>ella"}}
-    D --> E["Evidencia de aprendizaje<br/>un informe de<br/>investigación completo<br/>con pregunta, marco,<br/>diseño, análisis,<br/>resultados y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Coherencia interna, Alcance declarado, Limitación, Contribución](flujo.svg)
 
 ## 📖 Desarrollo
 

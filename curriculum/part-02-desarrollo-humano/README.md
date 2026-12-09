@@ -35,25 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart LR
-    P["Prenatal y<br/>primera infancia"] --> N["Ninez media"]
-    N --> AD["Adolescencia"]
-    AD --> AE["Adultez emergente<br/>y adultez"]
-    AE --> EN["Envejecimiento y<br/>aprendizaje permanente"]
-    subgraph Dominios que avanzan a la vez
-      M["Motor y sensorial"]
-      L["Lenguaje"]
-      C["Cognitivo"]
-      S["Socioemocional y apego"]
-    end
-    P --- M
-    P --- L
-    N --- C
-    AD --- S
-    EN --> V{{"Diferencias individuales<br/>rango normal vs senal de alerta"}}
-    V --> TR["Trayectoria de desarrollo<br/>proyecto integrador"]
-```
+![Mapa de la parte 02: Desarrollo humano](mapa.svg)
 
 ## 🧠 Marco de referencia
 

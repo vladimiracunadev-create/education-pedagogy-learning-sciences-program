@@ -36,18 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OR["Lenguaje oral<br/>vocabulario y conocimiento"] --> COMP["Comprension lectora"]
-    CF["Conciencia fonologica"] --> DEC["Decodificacion"]
-    DEC --> FLU["Fluidez"]
-    FLU --> COMP
-    COMP --> DISC["Alfabetizacion disciplinar"]
-    EV["Evaluacion por componentes"] --> INT["Intervencion por niveles"]
-    INT --> DEC
-    INT --> FLU
-    INT --> COMP
-```
+![Mapa de la parte 18: Alfabetización inicial y ciencia de la lectura](mapa.svg)
 
 ## 🧠 Marco de referencia
 

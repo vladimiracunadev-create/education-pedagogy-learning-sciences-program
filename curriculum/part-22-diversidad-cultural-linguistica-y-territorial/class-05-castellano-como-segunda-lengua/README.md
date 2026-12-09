@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Lengua conversacional"]
-    C --> A2["Lengua académica"]
-    C --> A3["Andamiaje lingüístico"]
-    C --> A4["Doble carga"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué demanda<br/>lingüística tiene tu<br/>asignatura y cómo la<br/>enseñas explícitamente"}}
-    D --> E["Evidencia de aprendizaje<br/>una planificación con<br/>andamiaje lingüístico<br/>declarado por tipo de<br/>texto y de tarea"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Lengua conversacional, Lengua académica, Andamiaje lingüístico, Doble carga](flujo.svg)
 
 ## 📖 Desarrollo
 

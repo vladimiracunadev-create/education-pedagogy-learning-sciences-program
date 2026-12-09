@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Conductismo"]
-    C --> A2["Cognitivismo"]
-    C --> A3["Constructivismo"]
-    C --> A4["Supuesto operante"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué supuesto<br/>sobre el aprendizaje<br/>está detrás de la<br/>práctica que usas todos<br/>los días"}}
-    D --> E["Evidencia de aprendizaje<br/>un análisis de tres<br/>prácticas propias que<br/>identifica el supuesto<br/>teórico de cada una y<br/>sus…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Conductismo, Cognitivismo, Constructivismo, Supuesto operante](flujo.svg)
 
 ## 📖 Desarrollo
 

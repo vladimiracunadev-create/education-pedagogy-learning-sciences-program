@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PR["Principios del nivel<br/>bienestar · juego · singularidad"] --> AM["Ambiente<br/>espacio · materiales · tiempo"]
-    PR --> IN["Interaccion sensible<br/>lenguaje que amplia"]
-    AM --> EX["Experiencias intencionadas"]
-    IN --> EX
-    EX --> NUC["Nucleos<br/>lenguaje · matematica · corporalidad · arte · entorno"]
-    NUC --> OB["Observacion y<br/>documentacion pedagogica"]
-    OB --> FA["Familia y comunidad"]
-    FA --> EX
-    OB --> PY["Experiencia parvularia<br/>proyecto integrador"]
-```
+![Mapa de la parte 03: Educación parvularia](mapa.svg)
 
 ## 🧠 Marco de referencia
 

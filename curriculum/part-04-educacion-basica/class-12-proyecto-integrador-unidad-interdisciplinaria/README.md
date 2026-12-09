@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Integración curricular"]
-    C --> A2["Objetivo disciplinar"]
-    C --> A3["Producto integrador"]
-    C --> A4["Coordinación docente"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué objetivos<br/>disciplinares se<br/>sostienen en la<br/>integración y cuáles se<br/>pierden"}}
-    D --> E["Evidencia de aprendizaje<br/>una unidad<br/>interdisciplinaria con<br/>objetivos por<br/>asignatura, evaluación<br/>por objetivo y análisis…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Integración curricular, Objetivo disciplinar, Producto integrador, Coordinación docente](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -84,7 +84,7 @@ tareas produce técnicos que quedan obsoletos con el primer cambio tecnológico.
 076 (seguridad como criterio), 077 (rúbricas de desempeño), 081 (práctica profesional),
 128 (práctica guiada e independiente).
 
-**Especialización · etapa F.** Las partes 18 a 24 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **20** Estrategias pedagógicas para necesidades educativas específicas · **21** Desafíos actuales del aula · **24** Modelos educativos internacionales y evidencia comparada.
+**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **20** Estrategias pedagógicas para necesidades educativas específicas · **21** Desafíos actuales del aula · **24** Modelos educativos internacionales y evidencia comparada. Entre las más recientes, súmale **25** Educación de personas jóvenes y adultas y contextos especiales · **26** Política, sociología y economía de la educación.
 El enfoque por competencias de la 19 y las estrategias de apoyo de la 20 son directamente aplicables al taller.
 
 ## 🏛️ Credenciales y habilitación en Chile

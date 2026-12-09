@@ -7,6 +7,40 @@ Versionado semántico: `MAYOR.MENOR.PARCHE`.
 - **MENOR:** se agrega contenido o material de apoyo sin romper la estructura.
 - **PARCHE:** correcciones de contenido, fuentes, enlaces o generadores.
 
+## [3.0.0] — 2026-12-09
+
+Tres partes nuevas y diagramas en SVG. El programa pasa a **28 partes y 336 clases**.
+
+### Añadido
+
+- **Parte 25 · Educación de personas jóvenes y adultas y contextos especiales** (clases 301–312):
+  modalidad EPJA, trayectorias interrumpidas, alfabetización y numeracidad adulta, contextos de
+  encierro y aulas hospitalarias.
+- **Parte 26 · Política, sociología y economía de la educación** (clases 313–324): reproducción y
+  trayectorias, gobernanza, financiamiento, rendición de cuentas, carrera docente y costo-efectividad.
+- **Parte 27 · Ciudadanía, sostenibilidad y medios** (clases 325–336): formación ciudadana,
+  educación para el desarrollo sostenible, desinformación, educación financiera y derechos humanos.
+- Tres casos persistentes, una obra académica en la clase 007 y precisiones sobre sala cuna,
+  jefatura de curso, asistentes de la educación, música y enseñanza de la filosofía.
+- Portada, mapa de etapas y diagrama de arquitectura en `assets/diagramas/`.
+
+### Cambiado
+
+- **Los diagramas pasan de Mermaid a SVG** generados por `scripts/diagramas.py` desde los
+  manifiestos, con `title` y `desc`. El portal deja de cargar JavaScript externo y el paquete LMS
+  lleva cada diagrama incrustado.
+- Las cifras de partes y clases se derivan de `manifests/curriculum.json` en validadores, pruebas,
+  generadores y portal.
+- Los mapas de parte recuperan las tildes que les faltaban.
+
+### Pendiente de revisión humana
+
+- Las clases 301–336 son material redactado con asistencia de IA. Las obras se comprobaron por
+  autor, año y título, en general sin lectura del texto completo.
+- Normativa en movimiento: reforma de los Servicios Locales y del Sistema de Admisión Escolar
+  (clases 315 y 318), y reglamento de evaluación EPJA (clase 309).
+- 155 obras siguen sin localizador verificado y así se declaran en el registro de fuentes.
+
 ## [2.2.0] — 2026-12-09
 
 Desarrollo de habilidades y competencias a lo largo de la vida, sin cambiar la estructura de

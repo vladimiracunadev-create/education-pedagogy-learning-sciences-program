@@ -13,7 +13,7 @@ documento declara qué cumple el repositorio, cómo se verifica y qué queda pen
 | Enlaces con texto descriptivo | nunca «haz clic aquí»: el texto del enlace dice a dónde lleva |
 | Sin dependencia del color para transmitir información | los estados de evidencia se nombran en texto, no solo con un color |
 | Sitio HTML con contraste alto y tema claro y oscuro | respeta la preferencia del sistema y permite cambiarla |
-| Diagramas con alternativa textual | si mermaid no carga, el bloque queda como texto legible que describe el flujo |
+| Diagramas con alternativa textual | cada SVG lleva `title` y `desc`, y cada imagen su texto alternativo |
 | Sin imágenes portadoras de contenido | nada del programa se pierde si las imágenes no cargan |
 | Tipografía del sistema y unidades relativas | respeta el tamaño de letra configurado por la persona |
 
@@ -55,11 +55,11 @@ encabezados y las tablas con encabezado.
 
 ## 5. Limitaciones declaradas
 
-- **Los diagramas mermaid no tienen descripción larga.** Su contenido está también en el texto de
-  la clase, pero un diagrama complejo leído por un lector de pantalla no equivale a la versión
-  visual. Es una brecha conocida.
-- **El sitio depende de un recurso externo para renderizar diagramas.** Sin conexión, quedan como
-  texto: la información no se pierde, la representación visual sí.
+- **La descripción de los diagramas es lineal.** Cada SVG enumera sus relaciones en `desc`, pero un
+  diagrama complejo leído por un lector de pantalla no equivale a la versión visual. Su contenido está
+  también en el texto de la clase.
+- **El texto de los diagramas no se amplía por separado.** En pantallas pequeñas el SVG se reduce al
+  ancho disponible y hay que usar el zoom del navegador.
 - **No hay versión en lectura fácil** de las clases. Sería un aporte real y no existe todavía.
 - **No hay traducción a otros idiomas ni a lengua de señas.**
 

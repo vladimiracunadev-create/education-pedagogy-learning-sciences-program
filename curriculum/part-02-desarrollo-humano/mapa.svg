@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 857" width="804" height="857" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 02: Desarrollo humano</title>
+<desc>Prenatal y primera infancia → Niñez media; Niñez media → Adolescencia; Adolescencia → Adultez emergente y adultez; Adultez emergente y adultez → Envejecimiento y aprendizaje permanente; Prenatal y primera infancia → Motor y sensorial; Prenatal y primera infancia → Lenguaje; Niñez media → Cognitivo; Adolescencia → Socioemocional y apego; Envejecimiento y aprendizaje permanente → Diferencias individuales rango normal vs señal de alerta; Diferencias individuales rango normal vs señal de alerta → Trayectoria de desarrollo proyecto integrador</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="856" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<rect x="288" y="129" width="458" height="347" rx="12" fill="none" stroke="#8a9bb0" stroke-dasharray="4 4"/>
+<text x="298" y="142" font-size="11" fill="#55657a">Dominios que avanzan a la vez</text>
+<path d="M402 103 C 402 126, 172 126, 172 149" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M172 224 C 172 247, 287 247, 287 270" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 345 C 287 368, 287 368, 287 391" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 466 C 287 489, 402 489, 402 512" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 103 C 402 126, 402 126, 402 149" fill="none" stroke="#8a9bb0" stroke-width="1.6"/>
+<path d="M402 103 C 402 126, 632 126, 632 149" fill="none" stroke="#8a9bb0" stroke-width="1.6"/>
+<path d="M172 224 C 172 247, 517 247, 517 270" fill="none" stroke="#8a9bb0" stroke-width="1.6"/>
+<path d="M287 345 C 287 368, 517 368, 517 391" fill="none" stroke="#8a9bb0" stroke-width="1.6"/>
+<path d="M402 587 C 402 610, 402 610, 402 633" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 708 C 402 731, 402 731, 402 754" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="298" y="28" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Prenatal y</text><text x="402" y="78" text-anchor="middle" font-size="13" fill="#12233a">primera infancia</text>
+<rect x="68" y="149" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="191" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Niñez media</text>
+<rect x="183" y="270" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="312" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Adolescencia</text>
+<rect x="183" y="391" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="424" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Adultez emergente</text><text x="287" y="442" text-anchor="middle" font-size="13" fill="#12233a">y adultez</text>
+<rect x="298" y="512" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="546" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Envejecimiento y</text><text x="402" y="562" text-anchor="middle" font-size="13" fill="#12233a">aprendizaje permanente</text>
+<rect x="298" y="149" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="191" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Motor y sensorial</text>
+<rect x="528" y="149" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="632" y="191" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Lenguaje</text>
+<rect x="413" y="270" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="517" y="312" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Cognitivo</text>
+<rect x="413" y="391" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="517" y="433" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Socioemocional y apego</text>
+<polygon points="314,633 490,633 506,670 490,708 314,708 298,670" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="402" y="658" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Diferencias individuales</text><text x="402" y="675" text-anchor="middle" font-size="13" fill="#12233a">rango normal vs señal de</text><text x="402" y="692" text-anchor="middle" font-size="13" fill="#12233a">alerta</text>
+<rect x="298" y="754" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="779" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Trayectoria de</text><text x="402" y="796" text-anchor="middle" font-size="13" fill="#12233a">desarrollo</text><text x="402" y="813" text-anchor="middle" font-size="13" fill="#12233a">proyecto integrador</text>
+</svg>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-08-19",
+  "verified_on": "2026-12-09",
   "policy": "Toda afirmacion del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: lo que no resuelve queda marcado como pendiente, nunca borrado ni completado a ojo.",
   "entries": [
     {
@@ -71,6 +71,25 @@
         "titulo_devuelto": "Taxonomy for Learning, Teaching, and Assessing, A",
         "similitud": 1.0
       }
+    },
+    {
+      "id": "andersson-harris-2006-re-theorising-the-recognition-of-prior",
+      "type": "book",
+      "cita": "Andersson, P. & Harris, J. (eds.) (2006). *Re-theorising the Recognition of Prior Learning*. NIACE.",
+      "authors": [
+        "Andersson, P.",
+        "Harris, J."
+      ],
+      "title": "Re-theorising the Recognition of Prior Learning",
+      "published": "2006",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "angrist-pischke-2009-mostly-harmless-econometrics",
@@ -183,6 +202,26 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "ball-maguire-2012-how-schools-do-policy-policy-enactments",
+      "type": "book",
+      "cita": "Ball, S., Maguire, M. & Braun, A. (2012). *How Schools Do Policy: Policy Enactments in Secondary Schools*. Routledge.",
+      "authors": [
+        "Ball, S.",
+        "Maguire, M.",
+        "Braun, A."
+      ],
+      "title": "How Schools Do Policy: Policy Enactments in Secondary Schools",
+      "published": "2012",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "baltes-baltes-1990-successful-aging-perspectives-from-the-behavioral",
       "type": "book",
       "cita": "Baltes, P. & Baltes, M. (1990). *Successful Aging: Perspectives from the Behavioral Sciences*.",
@@ -197,6 +236,25 @@
       "accessed": "",
       "used_in": [
         "curriculum/part-02-desarrollo-humano/class-10-envejecimiento-y-aprendizaje-permanente/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "bardach-patashnik-2020-a-practical-guide-for-policy-analysis",
+      "type": "book",
+      "cita": "Bardach, E. & Patashnik, E. (2020). *A Practical Guide for Policy Analysis*. CQ Press.",
+      "authors": [
+        "Bardach, E.",
+        "Patashnik, E."
+      ],
+      "title": "A Practical Guide for Policy Analysis",
+      "published": "2020",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md"
       ],
       "status": "pendiente",
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
@@ -260,6 +318,55 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "barton-levstik-2004-teaching-history-for-the-common-good",
+      "type": "book",
+      "cita": "Barton, K. & Levstik, L. (2004). *Teaching History for the Common Good*. Lawrence Erlbaum Associates.",
+      "authors": [
+        "Barton, K.",
+        "Levstik, L."
+      ],
+      "title": "Teaching History for the Common Good",
+      "published": "2004",
+      "isbn13": "9781282374973",
+      "locator": "https://openlibrary.org/isbn/9781282374973",
+      "authority": "Taylor & Francis Group",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Teaching History for the Common Good",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
+      "id": "bascia-2015-teacher-unions-in-public-education",
+      "type": "book",
+      "cita": "Bascia, N. (ed.) (2015). *Teacher Unions in Public Education*. Palgrave Macmillan.",
+      "authors": [
+        "Bascia, N."
+      ],
+      "title": "Teacher Unions in Public Education",
+      "published": "2015",
+      "isbn13": "9781137426567",
+      "locator": "https://openlibrary.org/isbn/9781137426567",
+      "authority": "Palgrave Macmillan",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Teacher Unions in Public Education",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
       "id": "beane-1997-curriculum-integration",
       "type": "book",
       "cita": "Beane, J. (1997). *Curriculum Integration*.",
@@ -280,6 +387,30 @@
         "fuente": "openlibrary",
         "titulo_devuelto": "Curriculum integration",
         "similitud": 1.0
+      }
+    },
+    {
+      "id": "becker-1964-human-capital",
+      "type": "book",
+      "cita": "Becker, G. (1964). *Human Capital*. National Bureau of Economic Research y Columbia University Press.",
+      "authors": [
+        "Becker, G."
+      ],
+      "title": "Human Capital",
+      "published": "1964",
+      "isbn13": "9780226041193",
+      "locator": "https://openlibrary.org/isbn/9780226041193",
+      "authority": "The University of Chicago Press",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Human capital",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
       }
     },
     {
@@ -558,6 +689,30 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "boudon-1974-education-opportunity-and-social-inequality",
+      "type": "book",
+      "cita": "Boudon, R. (1974). *Education, Opportunity, and Social Inequality*. Wiley.",
+      "authors": [
+        "Boudon, R."
+      ],
+      "title": "Education, Opportunity, and Social Inequality",
+      "published": "1974",
+      "isbn13": "9780471091059",
+      "locator": "https://openlibrary.org/isbn/9780471091059",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Education, opportunity, and social inequality",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
       "id": "bourdieu-passeron-1970-la-reproduccion",
       "type": "book",
       "cita": "Bourdieu, P. & Passeron, J.-C. (1970). *La reproducción*.",
@@ -572,7 +727,8 @@
       "accessed": "",
       "used_in": [
         "curriculum/part-00-fundamentos-de-la-educacion/class-08-rol-social-de-la-escuela/README.md",
-        "curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-01-lo-que-la-escuela-da-por-supuesto/README.md"
+        "curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-01-lo-que-la-escuela-da-por-supuesto/README.md",
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md"
       ],
       "status": "pendiente",
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
@@ -818,6 +974,7 @@
         "curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-11-financiamiento-recursos-y-decisiones-pedagogicas/README.md",
         "curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-08-ontario-mejora-sistemica-sostenida/README.md",
         "curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-12-proyecto-integrador/README.md",
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md",
         "curriculum/part-15-gestion-y-liderazgo-educativo/README.md"
       ],
       "status": "verificada",
@@ -858,6 +1015,24 @@
         "similitud": 1.0,
         "confirmacion": "edicion"
       }
+    },
+    {
+      "id": "buckingham-2003-media-education-literacy-learning-and-contemporary",
+      "type": "book",
+      "cita": "Buckingham, D. (2003). *Media Education: Literacy, Learning and Contemporary Culture*. Polity.",
+      "authors": [
+        "Buckingham, D."
+      ],
+      "title": "Media Education: Literacy, Learning and Contemporary Culture",
+      "published": "2003",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "buckley-bird-educacion-de-estudiantes-con-sindrome-de",
@@ -902,6 +1077,49 @@
         "similitud": 0.97,
         "confirmacion": "indice de busqueda"
       }
+    },
+    {
+      "id": "cartwright-hardie-2012-evidence-based-policy-a-practical-guide",
+      "type": "book",
+      "cita": "Cartwright, N. & Hardie, J. (2012). *Evidence-Based Policy: A Practical Guide to Doing It Better*. Oxford University Press.",
+      "authors": [
+        "Cartwright, N.",
+        "Hardie, J."
+      ],
+      "title": "Evidence-Based Policy: A Practical Guide to Doing It Better",
+      "published": "2012",
+      "isbn13": "9780199841608",
+      "locator": "https://openlibrary.org/isbn/9780199841608",
+      "authority": "Oxford University Press",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Evidence-Based Policy",
+        "similitud": 1.0,
+        "tipo_crossref": "monograph"
+      }
+    },
+    {
+      "id": "cedefop-2023-european-guidelines-for-validating-non-formal",
+      "type": "book",
+      "cita": "Cedefop (2023). *European Guidelines for Validating Non-Formal and Informal Learning*. Publications Office of the European Union.",
+      "authors": [
+        "Cedefop"
+      ],
+      "title": "European Guidelines for Validating Non-Formal and Informal Learning",
+      "published": "2023",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "center-on-the-developing-child-working-papers",
@@ -1249,6 +1467,25 @@
         "similitud": 1.0,
         "tipo_crossref": "monograph"
       }
+    },
+    {
+      "id": "cox-castillo-2015-aprendizaje-de-la-ciudadania-contextos-experiencias",
+      "type": "book",
+      "cita": "Cox, C. & Castillo, J. C. (eds.) (2015). *Aprendizaje de la ciudadanía: contextos, experiencias y resultados*. Ediciones UC.",
+      "authors": [
+        "Cox, C.",
+        "Castillo, J. C."
+      ],
+      "title": "Aprendizaje de la ciudadanía: contextos, experiencias y resultados",
+      "published": "2015",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "crehan-2016-cleverlands",
@@ -1899,6 +2136,24 @@
       }
     },
     {
+      "id": "friedman-1955-the-role-of-government-in-education",
+      "type": "book",
+      "cita": "Friedman, M. (1955). *The Role of Government in Education*. En R. Solo (ed.), Economics and the Public Interest. Rutgers University Press.",
+      "authors": [
+        "Friedman, M."
+      ],
+      "title": "The Role of Government in Education",
+      "published": "1955",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "friend-cook-interactions-collaboration-skills-for-school-professionals",
       "type": "book",
       "cita": "Friend, M. & Cook, L. *Interactions: Collaboration Skills for School Professionals* (edición vigente).",
@@ -2270,6 +2525,24 @@
       }
     },
     {
+      "id": "hart-1992-children-s-participation-from-tokenism-to",
+      "type": "book",
+      "cita": "Hart, R. (1992). *Children's Participation: From Tokenism to Citizenship*. UNICEF.",
+      "authors": [
+        "Hart, R."
+      ],
+      "title": "Children's Participation: From Tokenism to Citizenship",
+      "published": "1992",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "hess-mcavoy-2015-the-political-classroom",
       "type": "book",
       "cita": "Hess, D. & McAvoy, P. (2015). *The Political Classroom*.",
@@ -2285,7 +2558,9 @@
       "accessed": "2026-08-19",
       "used_in": [
         "curriculum/part-04-educacion-basica/class-05-historia-geografia-y-ciudadania/README.md",
-        "curriculum/part-05-educacion-media-y-adolescencia/class-07-debate-y-argumentacion/README.md"
+        "curriculum/part-05-educacion-media-y-adolescencia/class-07-debate-y-argumentacion/README.md",
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md",
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md"
       ],
       "status": "verificada",
       "resolucion": {
@@ -2462,6 +2737,72 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "jelin-2002-los-trabajos-de-la-memoria",
+      "type": "book",
+      "cita": "Jelin, E. (2002). *Los trabajos de la memoria*. Siglo XXI de España Editores.",
+      "authors": [
+        "Jelin, E."
+      ],
+      "title": "Los trabajos de la memoria",
+      "published": "2002",
+      "isbn13": "9788432310935",
+      "locator": "https://openlibrary.org/isbn/9788432310935",
+      "authority": "Siglo XXI de España Editores",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Los trabajos de la memoria",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
+      "id": "kalman-2004-saber-lo-que-es-la-letra",
+      "type": "book",
+      "cita": "Kalman, J. (2004). *Saber lo que es la letra: una experiencia de lectoescritura con mujeres de Mixquic*. Siglo XXI.",
+      "authors": [
+        "Kalman, J."
+      ],
+      "title": "Saber lo que es la letra: una experiencia de lectoescritura con mujeres de Mixquic",
+      "published": "2004",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "kingdon-1984-agendas-alternatives-and-public-policies",
+      "type": "book",
+      "cita": "Kingdon, J. (1984). *Agendas, Alternatives, and Public Policies*. Little, Brown.",
+      "authors": [
+        "Kingdon, J."
+      ],
+      "title": "Agendas, Alternatives, and Public Policies",
+      "published": "1984",
+      "isbn13": "9781292039206",
+      "locator": "https://openlibrary.org/isbn/9781292039206",
+      "authority": "Pearson Education",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Agendas, alternatives, and public policies",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
       "id": "kirkpatrick-kirkpatrick-2006-evaluating-training-programs",
       "type": "book",
       "cita": "Kirkpatrick, D. & Kirkpatrick, J. (2006). *Evaluating Training Programs*.",
@@ -2596,6 +2937,30 @@
       }
     },
     {
+      "id": "koretz-2017-the-testing-charade",
+      "type": "book",
+      "cita": "Koretz, D. (2017). *The Testing Charade*. University of Chicago Press.",
+      "authors": [
+        "Koretz, D."
+      ],
+      "title": "The Testing Charade",
+      "published": "2017",
+      "isbn13": "9780226644882",
+      "locator": "https://openlibrary.org/isbn/9780226644882",
+      "authority": "University of Chicago Press",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "The Testing Charade",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
       "id": "kounin-1970-discipline-and-group-management-in-classrooms",
       "type": "book",
       "cita": "Kounin, J. (1970). *Discipline and Group Management in Classrooms*.",
@@ -2619,6 +2984,43 @@
         "titulo_devuelto": "Discipline and group management in classrooms",
         "similitud": 1.0
       }
+    },
+    {
+      "id": "kretzmann-mcknight-1993-building-communities-from-the-inside-out",
+      "type": "book",
+      "cita": "Kretzmann, J. & McKnight, J. (1993). *Building Communities from the Inside Out: A Path Toward Finding and Mobilizing a Community's Assets*. ACTA Publications.",
+      "authors": [
+        "Kretzmann, J.",
+        "McKnight, J."
+      ],
+      "title": "Building Communities from the Inside Out: A Path Toward Finding and Mobilizing a Community's Assets",
+      "published": "1993",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "lareau-2003-unequal-childhoods-class-race-and-family",
+      "type": "book",
+      "cita": "Lareau, A. (2003). *Unequal Childhoods: Class, Race, and Family Life*. University of California Press.",
+      "authors": [
+        "Lareau, A."
+      ],
+      "title": "Unequal Childhoods: Class, Race, and Family Life",
+      "published": "2003",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "lave-wenger-1991-situated-learning",
@@ -2686,6 +3088,34 @@
       ],
       "status": "pendiente",
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "levin-mcewan-2018-economic-evaluation-in-education-cost-effectiveness",
+      "type": "book",
+      "cita": "Levin, H., McEwan, P., Belfield, C., Bowden, A. B. & Shand, R. (2018). *Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis*. SAGE.",
+      "authors": [
+        "Levin, H.",
+        "McEwan, P.",
+        "Belfield, C.",
+        "Bowden, A. B.",
+        "Shand, R."
+      ],
+      "title": "Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis",
+      "published": "2018",
+      "isbn13": "9781483381800",
+      "locator": "https://openlibrary.org/isbn/9781483381800",
+      "authority": "SAGE Publications, Inc",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis",
+        "similitud": 1.0,
+        "tipo_crossref": "monograph"
+      }
     },
     {
       "id": "lewis-2002-lesson-study-a-handbook-of-teacher",
@@ -2789,6 +3219,66 @@
         "titulo_devuelto": "Naturalistic inquiry",
         "similitud": 1.0
       }
+    },
+    {
+      "id": "lipsky-1980-street-level-bureaucracy",
+      "type": "book",
+      "cita": "Lipsky, M. (1980). *Street-Level Bureaucracy*. Russell Sage Foundation.",
+      "authors": [
+        "Lipsky, M."
+      ],
+      "title": "Street-Level Bureaucracy",
+      "published": "1980",
+      "isbn13": "9780871545268",
+      "locator": "https://openlibrary.org/isbn/9780871545268",
+      "authority": "Russell Sage Foundation Publications",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Street Level Bureaucracy (Publications of Russell Sage Foundation)",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
+      }
+    },
+    {
+      "id": "looney-2008-teaching-learning-and-assessment-for-adults",
+      "type": "book",
+      "cita": "Looney, J. (2008). *Teaching, Learning and Assessment for Adults: Improving Foundation Skills*. OECD Publishing.",
+      "authors": [
+        "Looney, J."
+      ],
+      "title": "Teaching, Learning and Assessment for Adults: Improving Foundation Skills",
+      "published": "2008",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "magendzo-2006-educacion-en-derechos-humanos-un-desafio",
+      "type": "book",
+      "cita": "Magendzo, A. (2006). *Educación en derechos humanos: un desafío para los docentes de hoy*. LOM Ediciones.",
+      "authors": [
+        "Magendzo, A."
+      ],
+      "title": "Educación en derechos humanos: un desafío para los docentes de hoy",
+      "published": "2006",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "marton-booth-1997-learning-and-awareness",
@@ -2948,6 +3438,24 @@
       }
     },
     {
+      "id": "mccowan-2013-education-as-a-human-right-principles",
+      "type": "book",
+      "cita": "McCowan, T. (2013). *Education as a Human Right: Principles for a Universal Entitlement to Learning*. Bloomsbury.",
+      "authors": [
+        "McCowan, T."
+      ],
+      "title": "Education as a Human Right: Principles for a Universal Entitlement to Learning",
+      "published": "2013",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "meirieu-1996-frankenstein-educador",
       "type": "book",
       "cita": "Meirieu, P. (1996). *Frankenstein educador*.",
@@ -3074,6 +3582,44 @@
       }
     },
     {
+      "id": "mirra-garcia-2016-doing-youth-participatory-action-research-transforming",
+      "type": "book",
+      "cita": "Mirra, N., Garcia, A. & Morrell, E. (2016). *Doing Youth Participatory Action Research: Transforming Inquiry with Researchers, Educators, and Students*. Routledge.",
+      "authors": [
+        "Mirra, N.",
+        "Garcia, A.",
+        "Morrell, E."
+      ],
+      "title": "Doing Youth Participatory Action Research: Transforming Inquiry with Researchers, Educators, and Students",
+      "published": "2016",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "moe-2011-special-interest-teachers-unions-and-america",
+      "type": "book",
+      "cita": "Moe, T. (2011). *Special Interest: Teachers Unions and America's Public Schools*. Brookings Institution Press.",
+      "authors": [
+        "Moe, T."
+      ],
+      "title": "Special Interest: Teachers Unions and America's Public Schools",
+      "published": "2011",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "muller-2018-the-tyranny-of-metrics",
       "type": "book",
       "cita": "Muller, J. (2018). *The Tyranny of Metrics*.",
@@ -3119,6 +3665,24 @@
         "titulo_devuelto": "Methods matter",
         "similitud": 1.0
       }
+    },
+    {
+      "id": "naciones-unidas-2015-reglas-minimas-de-las-naciones-unidas",
+      "type": "book",
+      "cita": "Naciones Unidas (2015). *Reglas Mínimas de las Naciones Unidas para el Tratamiento de los Reclusos (Reglas Nelson Mandela)*.",
+      "authors": [
+        "Naciones Unidas"
+      ],
+      "title": "Reglas Mínimas de las Naciones Unidas para el Tratamiento de los Reclusos (Reglas Nelson Mandela)",
+      "published": "2015",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "national-academy-of-engineering-nrc-2014-stem-integration-in-k-12-education",
@@ -3203,6 +3767,70 @@
         "titulo_devuelto": "How People Learn: Brain, Mind, Experience, and School",
         "similitud": 1.0,
         "confirmacion": "indice de busqueda"
+      }
+    },
+    {
+      "id": "national-research-council-2012-improving-adult-literacy-instruction-options-for",
+      "type": "book",
+      "cita": "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+      "authors": [
+        "National Research Council"
+      ],
+      "title": "Improving Adult Literacy Instruction: Options for Practice and Research",
+      "published": "2012",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "noddings-2005-the-challenge-to-care-in-schools",
+      "type": "book",
+      "cita": "Noddings, N. (2005). *The Challenge to Care in Schools: An Alternative Approach to Education*. Teachers College Press.",
+      "authors": [
+        "Noddings, N."
+      ],
+      "title": "The Challenge to Care in Schools: An Alternative Approach to Education",
+      "published": "2005",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "nunes-schliemann-1993-street-mathematics-and-school-mathematics",
+      "type": "book",
+      "cita": "Nunes, T., Schliemann, A. & Carraher, D. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press.",
+      "authors": [
+        "Nunes, T.",
+        "Schliemann, A.",
+        "Carraher, D."
+      ],
+      "title": "Street Mathematics and School Mathematics",
+      "published": "1993",
+      "isbn13": "9780521388139",
+      "locator": "https://openlibrary.org/isbn/9780521388139",
+      "authority": "Cambridge University Press",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "openlibrary",
+        "titulo_devuelto": "Street mathematics and school mathematics",
+        "similitud": 1.0,
+        "confirmacion": "edicion"
       }
     },
     {
@@ -3596,6 +4224,31 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "rumberger-2011-dropping-out-why-students-drop-out",
+      "type": "book",
+      "cita": "Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press.",
+      "authors": [
+        "Rumberger, R."
+      ],
+      "title": "Dropping Out: Why Students Drop Out of High School and What Can Be Done About It",
+      "published": "2011",
+      "isbn13": "9780674062207",
+      "locator": "https://openlibrary.org/isbn/9780674062207",
+      "authority": "Harvard University Press",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Dropping Out",
+        "similitud": 1.0,
+        "tipo_crossref": "edited-book"
+      }
+    },
+    {
       "id": "russell-norvig-artificial-intelligence-a-modern-approach",
       "type": "book",
       "cita": "Russell, S. & Norvig, P. *Artificial Intelligence: A Modern Approach* (edición vigente).",
@@ -3748,6 +4401,30 @@
         "fuente": "openlibrary",
         "titulo_devuelto": "The reflective practitioner",
         "similitud": 1.0
+      }
+    },
+    {
+      "id": "schulz-2025-education-for-citizenship-in-times-of",
+      "type": "book",
+      "cita": "Schulz, W. et al. (2025). *Education for Citizenship in Times of Global Challenge: IEA International Civic and Citizenship Education Study 2022 International Report*. Springer.",
+      "authors": [
+        "Schulz, W. et al"
+      ],
+      "title": "Education for Citizenship in Times of Global Challenge: IEA International Civic and Citizenship Education Study 2022 International Report",
+      "published": "2025",
+      "isbn13": "9783031656026",
+      "locator": "https://openlibrary.org/isbn/9783031656026",
+      "authority": "Springer Nature Switzerland",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Education for Citizenship in Times of Global Challenge",
+        "similitud": 1.0,
+        "tipo_crossref": "book"
       }
     },
     {
@@ -4133,6 +4810,24 @@
       }
     },
     {
+      "id": "sterling-2001-sustainable-education-re-visioning-learning-and",
+      "type": "book",
+      "cita": "Sterling, S. (2001). *Sustainable Education: Re-visioning Learning and Change*. Green Books.",
+      "authors": [
+        "Sterling, S."
+      ],
+      "title": "Sustainable Education: Re-visioning Learning and Change",
+      "published": "2001",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "subsecretaria-de-educacion-superior-chile-sistemas-de-informacion-sobre-empleabi",
       "type": "book",
       "cita": "Subsecretaría de Educación Superior (Chile). *Sistemas de información sobre empleabilidad e ingresos* (edición vigente).",
@@ -4421,6 +5116,25 @@
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
+      "id": "wardle-derakhshan-2017-information-disorder-toward-an-interdisciplinary-framewor",
+      "type": "book",
+      "cita": "Wardle, C. & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe.",
+      "authors": [
+        "Wardle, C.",
+        "Derakhshan, H."
+      ],
+      "title": "Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making",
+      "published": "2017",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "wasserstein-lazar-2016-the-asa-statement-on-p-values",
       "type": "book",
       "cita": "Wasserstein, R. & Lazar, N. (2016). *The ASA Statement on p-Values*.",
@@ -4459,6 +5173,30 @@
       ],
       "status": "pendiente",
       "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "werquin-2010-recognising-non-formal-and-informal-learning",
+      "type": "book",
+      "cita": "Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing.",
+      "authors": [
+        "Werquin, P."
+      ],
+      "title": "Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices",
+      "published": "2010",
+      "isbn13": "9789264063846",
+      "locator": "https://openlibrary.org/isbn/9789264063846",
+      "authority": "OECD",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Recognising Non-Formal and Informal Learning",
+        "similitud": 1.0,
+        "tipo_crossref": "book"
+      }
     },
     {
       "id": "what-works-clearinghouse-standards-handbook",
@@ -4522,6 +5260,7 @@
         "curriculum/part-04-educacion-basica/class-12-proyecto-integrador-unidad-interdisciplinaria/README.md",
         "curriculum/part-09-diseno-curricular/class-08-backward-design/README.md",
         "curriculum/part-09-diseno-curricular/class-11-planificacion-anual-y-por-unidad/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md",
         "curriculum/part-09-diseno-curricular/README.md"
       ],
       "status": "pendiente",
@@ -4800,6 +5539,30 @@
       }
     },
     {
+      "id": "anderson-1998-toward-authentic-participation-deconstructing-the-discourses",
+      "type": "paper",
+      "cita": "Anderson, G. (1998). *Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education*. American Educational Research Journal.",
+      "authors": [
+        "Anderson, G."
+      ],
+      "title": "Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education",
+      "published": "1998",
+      "doi": "10.2307/1163460",
+      "locator": "https://doi.org/10.2307/1163460",
+      "authority": "SAGE Publications",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "anderson-shattuck-2012-design-based-research-a-decade-of",
       "type": "paper",
       "cita": "Anderson, T. & Shattuck, J. (2012). *Design-Based Research: A Decade of Progress in Education Research?*",
@@ -5046,6 +5809,30 @@
       }
     },
     {
+      "id": "banks-2017-failed-citizenship-and-transformative-civic-education",
+      "type": "paper",
+      "cita": "Banks, J. A. (2017). *Failed Citizenship and Transformative Civic Education*. Educational Researcher.",
+      "authors": [
+        "Banks, J. A."
+      ],
+      "title": "Failed Citizenship and Transformative Civic Education",
+      "published": "2017",
+      "doi": "10.3102/0013189x17726741",
+      "locator": "https://doi.org/10.3102/0013189x17726741",
+      "authority": "American Educational Research Association (AERA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Failed Citizenship and Transformative Civic Education",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "barnett-ceci-2002-when-and-where-do-we-apply",
       "type": "paper",
       "cita": "Barnett, S. & Ceci, S. (2002). *When and Where Do We Apply What We Learn? A Taxonomy for Far Transfer*. Psychological Bulletin, 128(4).",
@@ -5066,6 +5853,30 @@
       "resolucion": {
         "fuente": "crossref",
         "titulo_devuelto": "When and where do we apply what we learn?: A taxonomy for far transfer.",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "behan-2014-learning-to-escape-prison-education-rehabilitation",
+      "type": "paper",
+      "cita": "Behan, C. (2014). *Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation*. Journal of Prison Education and Reentry, 1(1).",
+      "authors": [
+        "Behan, C."
+      ],
+      "title": "Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation",
+      "published": "2014",
+      "doi": "10.15845/jper.v1i1.594",
+      "locator": "https://doi.org/10.15845/jper.v1i1.594",
+      "authority": "Universtity of Bergen Library",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
@@ -5099,6 +5910,32 @@
       }
     },
     {
+      "id": "bellei-munoz-2023-models-of-regulation-education-policies-and",
+      "type": "paper",
+      "cita": "Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change.",
+      "authors": [
+        "Bellei, C.",
+        "Muñoz, G."
+      ],
+      "title": "Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case",
+      "published": "2023",
+      "doi": "10.1007/s10833-021-09435-1",
+      "locator": "https://doi.org/10.1007/s10833-021-09435-1",
+      "authority": "Springer Science and Business Media LLC",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md",
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Models of regulation, education policies, and changes in the education system: a long-term analysis of the Chilean case",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "bender-2021-on-the-dangers-of-stochastic-parrots",
       "type": "paper",
       "cita": "Bender, E. et al. (2021). *On the Dangers of Stochastic Parrots*.",
@@ -5121,6 +5958,26 @@
         "similitud": 1.0,
         "tipo_crossref": "proceedings-article"
       }
+    },
+    {
+      "id": "bian-leslie-2017-gender-stereotypes-about-intellectual-ability-emerge",
+      "type": "paper",
+      "cita": "Bian, L., Leslie, S.-J. & Cimpian, A. (2017). *Gender Stereotypes about Intellectual Ability Emerge Early and Influence Children's Interests*. Science.",
+      "authors": [
+        "Bian, L.",
+        "Leslie, S.-J.",
+        "Cimpian, A."
+      ],
+      "title": "Gender Stereotypes about Intellectual Ability Emerge Early and Influence Children's Interests",
+      "published": "2017",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "biemans-nieuwenhuis-2004-competence-based-vet-in-the-netherlands",
@@ -5452,6 +6309,33 @@
       }
     },
     {
+      "id": "bozick-steele-2018-does-providing-inmates-with-education-improve",
+      "type": "paper",
+      "cita": "Bozick, R., Steele, J., Davis, L. & Turner, S. (2018). *Does Providing Inmates with Education Improve Postrelease Outcomes? A Meta-Analysis of Correctional Education Programs in the United States*. Journal of Experimental Criminology, 14(3).",
+      "authors": [
+        "Bozick, R.",
+        "Steele, J.",
+        "Davis, L.",
+        "Turner, S."
+      ],
+      "title": "Does Providing Inmates with Education Improve Postrelease Outcomes? A Meta-Analysis of Correctional Education Programs in the United States",
+      "published": "2018",
+      "doi": "10.1007/s11292-018-9334-6",
+      "locator": "https://doi.org/10.1007/s11292-018-9334-6",
+      "authority": "Springer Science and Business Media LLC",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Does providing inmates with education improve postrelease outcomes? A meta-analysis of correctional education programs in the United States",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "braun-clarke-2006-using-thematic-analysis-in-psychology",
       "type": "paper",
       "cita": "Braun, V. & Clarke, V. (2006). *Using Thematic Analysis in Psychology*.",
@@ -5550,6 +6434,30 @@
       }
     },
     {
+      "id": "campbell-1979-assessing-the-impact-of-planned-social",
+      "type": "paper",
+      "cita": "Campbell, D. (1979). *Assessing the Impact of Planned Social Change*. Evaluation and Program Planning.",
+      "authors": [
+        "Campbell, D."
+      ],
+      "title": "Assessing the Impact of Planned Social Change",
+      "published": "1979",
+      "doi": "10.1016/0149-7189(79)90048-x",
+      "locator": "https://doi.org/10.1016/0149-7189(79)90048-x",
+      "authority": "Elsevier BV",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Assessing the impact of planned social change",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "capp-2017-the-effectiveness-of-universal-design-for",
       "type": "paper",
       "cita": "Capp, M. (2017). *The Effectiveness of Universal Design for Learning: A Meta-Analysis*.",
@@ -5570,6 +6478,31 @@
         "fuente": "crossref",
         "titulo_devuelto": "The effectiveness of universal design for learning: a meta-analysis of literature between 2013 and 2016",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "capurso-dennis-2017-key-educational-factors-in-the-education",
+      "type": "paper",
+      "cita": "Capurso, M. & Dennis, J. (2017). *Key Educational Factors in the Education of Students with a Medical Condition*. Support for Learning, 32(2).",
+      "authors": [
+        "Capurso, M.",
+        "Dennis, J."
+      ],
+      "title": "Key Educational Factors in the Education of Students with a Medical Condition",
+      "published": "2017",
+      "doi": "10.1111/1467-9604.12156",
+      "locator": "https://doi.org/10.1111/1467-9604.12156",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Key Educational Factors in the education of students with a medical condition",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -5782,6 +6715,30 @@
       }
     },
     {
+      "id": "cornejo-chavez-2009-condiciones-de-trabajo-y-bienestar-malestar",
+      "type": "paper",
+      "cita": "Cornejo Chávez, R. (2009). *Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile*. Educação & Sociedade.",
+      "authors": [
+        "Cornejo Chávez, R."
+      ],
+      "title": "Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile",
+      "published": "2009",
+      "doi": "10.1590/s0101-73302009000200006",
+      "locator": "https://doi.org/10.1590/s0101-73302009000200006",
+      "authority": "FapUNIFESP (SciELO)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "darling-hammond-2017-effective-teacher-professional-development",
       "type": "paper",
       "cita": "Darling-Hammond, L. et al. (2017). *Effective Teacher Professional Development*. Learning Policy Institute.",
@@ -5880,6 +6837,55 @@
         "fuente": "crossref",
         "titulo_devuelto": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "dee-jacob-2011-the-impact-of-no-child-left",
+      "type": "paper",
+      "cita": "Dee, T. & Jacob, B. (2011). *The Impact of No Child Left Behind on Student Achievement*. Journal of Policy Analysis and Management.",
+      "authors": [
+        "Dee, T.",
+        "Jacob, B."
+      ],
+      "title": "The Impact of No Child Left Behind on Student Achievement",
+      "published": "2011",
+      "doi": "10.3386/w15531",
+      "locator": "https://doi.org/10.3386/w15531",
+      "authority": "National Bureau of Economic Research",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The Impact of No Child Left Behind on Student Achievement",
+        "similitud": 1.0,
+        "tipo_crossref": "report"
+      }
+    },
+    {
+      "id": "dehaene-2010-how-learning-to-read-changes-the",
+      "type": "paper",
+      "cita": "Dehaene, S. et al. (2010). *How Learning to Read Changes the Cortical Networks for Vision and Language*. Science, 330(6009).",
+      "authors": [
+        "Dehaene, S. et al"
+      ],
+      "title": "How Learning to Read Changes the Cortical Networks for Vision and Language",
+      "published": "2010",
+      "doi": "10.1126/science.1194140",
+      "locator": "https://doi.org/10.1126/science.1194140",
+      "authority": "American Association for the Advancement of Science (AAAS)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "How Learning to Read Changes the Cortical Networks for Vision and Language",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -6254,6 +7260,104 @@
       }
     },
     {
+      "id": "epple-romano-2017-school-vouchers-a-survey-of-the",
+      "type": "paper",
+      "cita": "Epple, D., Romano, R. & Urquiola, M. (2017). *School Vouchers: A Survey of the Economics Literature*. Journal of Economic Literature.",
+      "authors": [
+        "Epple, D.",
+        "Romano, R.",
+        "Urquiola, M."
+      ],
+      "title": "School Vouchers: A Survey of the Economics Literature",
+      "published": "2017",
+      "doi": "10.3386/w21523",
+      "locator": "https://doi.org/10.3386/w21523",
+      "authority": "National Bureau of Economic Research",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "School Vouchers:  A Survey of the Economics Literature",
+        "similitud": 1.0,
+        "tipo_crossref": "report"
+      }
+    },
+    {
+      "id": "espinoza-castillo-2014-desercion-escolar-en-chile-un-estudio",
+      "type": "paper",
+      "cita": "Espinoza, O., Castillo, D., González, L. E., Loyola, J. & Santa Cruz, E. (2014). *Deserción escolar en Chile: un estudio de caso en relación con factores intraescolares*. Educación y Educadores, 17(1).",
+      "authors": [
+        "Espinoza, O.",
+        "Castillo, D.",
+        "González, L. E.",
+        "Loyola, J.",
+        "Santa Cruz, E."
+      ],
+      "title": "Deserción escolar en Chile: un estudio de caso en relación con factores intraescolares",
+      "published": "2014",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "espinoza-gonzalez-2019-condicionantes-de-la-retencion-estudiantil-en",
+      "type": "paper",
+      "cita": "Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2).",
+      "authors": [
+        "Espinoza, O.",
+        "González, L. E.",
+        "Castillo, D.",
+        "Neut, S."
+      ],
+      "title": "Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile",
+      "published": "2019",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
+      "id": "espinoza-loyola-2014-la-educacion-de-adultos-en-chile",
+      "type": "paper",
+      "cita": "Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40.",
+      "authors": [
+        "Espinoza, O.",
+        "Loyola, J.",
+        "Castillo, D.",
+        "González, L. E."
+      ],
+      "title": "La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular",
+      "published": "2014",
+      "doi": "10.4067/s0718-22362014000100008",
+      "locator": "https://doi.org/10.4067/s0718-22362014000100008",
+      "authority": "Universidad de Chile",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "La Educación de Adultos en Chile: Experiencias y Expectativas de los Estudiantes de la Modalidad Regular",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "evertson-emmer-classroom-management-for-elementary-secondary-teachers",
       "type": "paper",
       "cita": "Evertson, C. & Emmer, E. *Classroom Management for Elementary/Secondary Teachers* (edición vigente).",
@@ -6276,6 +7380,56 @@
         "titulo_devuelto": "Classroom Management",
         "similitud": 0.97,
         "tipo_crossref": "reference-entry"
+      }
+    },
+    {
+      "id": "falabella-2015-el-mercado-escolar-en-chile-y",
+      "type": "paper",
+      "cita": "Falabella, A. (2015). *El mercado escolar en Chile y el surgimiento de la Nueva Gestión Pública*. Educação & Sociedade.",
+      "authors": [
+        "Falabella, A."
+      ],
+      "title": "El mercado escolar en Chile y el surgimiento de la Nueva Gestión Pública",
+      "published": "2015",
+      "doi": "10.1590/es0101-73302015152420",
+      "locator": "https://doi.org/10.1590/es0101-73302015152420",
+      "authority": "FapUNIFESP (SciELO)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "El mercado escolar en Chile y el surgimiento de la nueva gestión pública: el tejido de la política entre la dictadura neoliberal y los gobiernos de la centroizquierda (1979 a 2009)",
+        "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "fernandes-lynch-2014-financial-literacy-financial-education-and-downstream",
+      "type": "paper",
+      "cita": "Fernandes, D., Lynch, J. & Netemeyer, R. (2014). *Financial Literacy, Financial Education, and Downstream Financial Behaviors*. Management Science.",
+      "authors": [
+        "Fernandes, D.",
+        "Lynch, J.",
+        "Netemeyer, R."
+      ],
+      "title": "Financial Literacy, Financial Education, and Downstream Financial Behaviors",
+      "published": "2014",
+      "doi": "10.1287/mnsc.2013.1849",
+      "locator": "https://doi.org/10.1287/mnsc.2013.1849",
+      "authority": "Institute for Operations Research and the Management Sciences (INFORMS)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Financial Literacy, Financial Education, and Downstream Financial Behaviors",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
       }
     },
     {
@@ -6478,6 +7632,33 @@
       }
     },
     {
+      "id": "gal-grotluschen-2020-numeracy-adult-education-and-vulnerable-adults",
+      "type": "paper",
+      "cita": "Gal, I., Grotlüschen, A., Tout, D. & Kaiser, G. (2020). *Numeracy, Adult Education, and Vulnerable Adults: A Critical View of a Neglected Field*. ZDM Mathematics Education, 52.",
+      "authors": [
+        "Gal, I.",
+        "Grotlüschen, A.",
+        "Tout, D.",
+        "Kaiser, G."
+      ],
+      "title": "Numeracy, Adult Education, and Vulnerable Adults: A Critical View of a Neglected Field",
+      "published": "2020",
+      "doi": "10.1007/s11858-020-01155-9",
+      "locator": "https://doi.org/10.1007/s11858-020-01155-9",
+      "authority": "Springer Science and Business Media LLC",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Numeracy, adult education, and vulnerable adults: a critical view of a neglected field",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "garrison-anderson-2000-critical-inquiry-in-a-text-based",
       "type": "paper",
       "cita": "Garrison, D., Anderson, T. & Archer, W. (2000). *Critical Inquiry in a Text-Based Environment*.",
@@ -6500,6 +7681,33 @@
         "fuente": "crossref",
         "titulo_devuelto": "Critical Inquiry in a Text-Based Environment: Computer Conferencing in Higher Education",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "geboers-geijsel-2013-review-of-the-effects-of-citizenship",
+      "type": "paper",
+      "cita": "Geboers, E., Geijsel, F., Admiraal, W. & ten Dam, G. (2013). *Review of the Effects of Citizenship Education*. Educational Research Review.",
+      "authors": [
+        "Geboers, E.",
+        "Geijsel, F.",
+        "Admiraal, W.",
+        "ten Dam, G."
+      ],
+      "title": "Review of the Effects of Citizenship Education",
+      "published": "2013",
+      "doi": "10.1016/j.edurev.2012.02.001",
+      "locator": "https://doi.org/10.1016/j.edurev.2012.02.001",
+      "authority": "Elsevier BV",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Review of the effects of citizenship education",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -6673,6 +7881,48 @@
       }
     },
     {
+      "id": "hand-2008-what-should-we-teach-as-controversial",
+      "type": "paper",
+      "cita": "Hand, M. (2008). *What Should We Teach as Controversial? A Defense of the Epistemic Criterion*. Educational Theory.",
+      "authors": [
+        "Hand, M."
+      ],
+      "title": "What Should We Teach as Controversial? A Defense of the Epistemic Criterion",
+      "published": "2008",
+      "doi": "10.1111/j.1741-5446.2008.00285.x",
+      "locator": "https://doi.org/10.1111/j.1741-5446.2008.00285.x",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "WHAT SHOULD WE TEACH AS CONTROVERSIAL? A DEFENSE OF THE EPISTEMIC CRITERION",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "hanushek-2003-the-failure-of-input-based-schooling",
+      "type": "paper",
+      "cita": "Hanushek, E. (2003). *The Failure of Input-Based Schooling Policies*. The Economic Journal.",
+      "authors": [
+        "Hanushek, E."
+      ],
+      "title": "The Failure of Input-Based Schooling Policies",
+      "published": "2003",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
+    },
+    {
       "id": "hanushek-woessmann-2006-does-educational-tracking-affect-performance-and",
       "type": "paper",
       "cita": "Hanushek, E. & Woessmann, L. (2006). *Does Educational Tracking Affect Performance and Inequality?*",
@@ -6824,6 +8074,31 @@
       }
     },
     {
+      "id": "hsieh-urquiola-2006-the-effects-of-generalized-school-choice",
+      "type": "paper",
+      "cita": "Hsieh, C.-T. & Urquiola, M. (2006). *The Effects of Generalized School Choice on Achievement and Stratification: Evidence from Chile's Voucher Program*. Journal of Public Economics.",
+      "authors": [
+        "Hsieh, C.-T.",
+        "Urquiola, M."
+      ],
+      "title": "The Effects of Generalized School Choice on Achievement and Stratification: Evidence from Chile's Voucher Program",
+      "published": "2006",
+      "doi": "10.1016/j.jpubeco.2005.11.002",
+      "locator": "https://doi.org/10.1016/j.jpubeco.2005.11.002",
+      "authority": "Elsevier BV",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The effects of generalized school choice on achievement and stratification: Evidence from Chile's voucher program",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "hulleman-harackiewicz-2009-promoting-interest-and-performance-in-high",
       "type": "paper",
       "cita": "Hulleman, C. & Harackiewicz, J. (2009). *Promoting Interest and Performance in High School Science Classes*. Science, 326.",
@@ -6893,6 +8168,83 @@
       "resolucion": {
         "fuente": "crossref",
         "titulo_devuelto": "Why Most Published Research Findings Are False",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "jackson-johnson-2016-the-effects-of-school-spending-on",
+      "type": "paper",
+      "cita": "Jackson, C. K., Johnson, R. & Persico, C. (2016). *The Effects of School Spending on Educational and Economic Outcomes*. The Quarterly Journal of Economics.",
+      "authors": [
+        "Jackson, C. K.",
+        "Johnson, R.",
+        "Persico, C."
+      ],
+      "title": "The Effects of School Spending on Educational and Economic Outcomes",
+      "published": "2016",
+      "doi": "10.3386/w20847",
+      "locator": "https://doi.org/10.3386/w20847",
+      "authority": "National Bureau of Economic Research",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The Effects of School Spending on Educational and Economic Outcomes: Evidence from School Finance Reforms",
+        "similitud": 0.97,
+        "tipo_crossref": "report"
+      }
+    },
+    {
+      "id": "jeong-cho-2012-media-literacy-interventions-a-meta-analytic",
+      "type": "paper",
+      "cita": "Jeong, S.-H., Cho, H. & Hwang, Y. (2012). *Media Literacy Interventions: A Meta-Analytic Review*. Journal of Communication.",
+      "authors": [
+        "Jeong, S.-H.",
+        "Cho, H.",
+        "Hwang, Y."
+      ],
+      "title": "Media Literacy Interventions: A Meta-Analytic Review",
+      "published": "2012",
+      "doi": "10.1111/j.1460-2466.2012.01643.x",
+      "locator": "https://doi.org/10.1111/j.1460-2466.2012.01643.x",
+      "authority": "Oxford University Press (OUP)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Media Literacy Interventions: A Meta-Analytic Review",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "jickling-wals-2008-globalization-and-environmental-education-looking-beyond",
+      "type": "paper",
+      "cita": "Jickling, B. & Wals, A. (2008). *Globalization and Environmental Education: Looking Beyond Sustainable Development*. Journal of Curriculum Studies.",
+      "authors": [
+        "Jickling, B.",
+        "Wals, A."
+      ],
+      "title": "Globalization and Environmental Education: Looking Beyond Sustainable Development",
+      "published": "2008",
+      "doi": "10.1080/00220270701684667",
+      "locator": "https://doi.org/10.1080/00220270701684667",
+      "authority": "Informa UK Limited",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Globalization and environmental education: looking beyond sustainable development",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
@@ -6996,6 +8348,60 @@
         "titulo_devuelto": "The use of scoring rubrics: Reliability, validity and educational consequences",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "joseph-sempik-2020-young-carers-research-practice-and-policy",
+      "type": "paper",
+      "cita": "Joseph, S., Sempik, J., Leu, A. & Becker, S. (2020). *Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions*. Adolescent Research Review, 5.",
+      "authors": [
+        "Joseph, S.",
+        "Sempik, J.",
+        "Leu, A.",
+        "Becker, S."
+      ],
+      "title": "Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions",
+      "published": "2020",
+      "doi": "10.1007/s40894-019-00119-9",
+      "locator": "https://doi.org/10.1007/s40894-019-00119-9",
+      "authority": "Springer Science and Business Media LLC",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "kaiser-lusardi-2022-financial-education-affects-financial-knowledge-and",
+      "type": "paper",
+      "cita": "Kaiser, T., Lusardi, A., Menkhoff, L. & Urban, C. (2022). *Financial Education Affects Financial Knowledge and Downstream Behaviors*. Journal of Financial Economics.",
+      "authors": [
+        "Kaiser, T.",
+        "Lusardi, A.",
+        "Menkhoff, L.",
+        "Urban, C."
+      ],
+      "title": "Financial Education Affects Financial Knowledge and Downstream Behaviors",
+      "published": "2022",
+      "doi": "10.3386/w27057",
+      "locator": "https://doi.org/10.3386/w27057",
+      "authority": "National Bureau of Economic Research",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Financial Education Affects Financial Knowledge and Downstream Behaviors",
+        "similitud": 1.0,
+        "tipo_crossref": "report"
       }
     },
     {
@@ -7149,6 +8555,30 @@
         "fuente": "crossref",
         "titulo_devuelto": "Bullying in the digital age: A critical review and meta-analysis of cyberbullying research among youth.",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "kraft-2020-interpreting-effect-sizes-of-education-interventions",
+      "type": "paper",
+      "cita": "Kraft, M. (2020). *Interpreting Effect Sizes of Education Interventions*. Educational Researcher.",
+      "authors": [
+        "Kraft, M."
+      ],
+      "title": "Interpreting Effect Sizes of Education Interventions",
+      "published": "2020",
+      "doi": "10.3102/0013189x20912798",
+      "locator": "https://doi.org/10.3102/0013189x20912798",
+      "authority": "American Educational Research Association (AERA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Interpreting Effect Sizes of Education Interventions",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -7377,6 +8807,79 @@
         "fuente": "crossref",
         "titulo_devuelto": "Autism spectrum disorder",
         "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "lum-2017-understanding-the-school-experiences-of-children",
+      "type": "paper",
+      "cita": "Lum, A. et al. (2017). *Understanding the School Experiences of Children and Adolescents with Serious Chronic Illness: A Systematic Meta-Review*. Child: Care, Health and Development.",
+      "authors": [
+        "Lum, A. et al"
+      ],
+      "title": "Understanding the School Experiences of Children and Adolescents with Serious Chronic Illness: A Systematic Meta-Review",
+      "published": "2017",
+      "doi": "10.1111/cch.12475",
+      "locator": "https://doi.org/10.1111/cch.12475",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Understanding the school experiences of children and adolescents with serious chronic illness: a systematic meta‐review",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "lundy-2007-voice-is-not-enough-conceptualising-article",
+      "type": "paper",
+      "cita": "Lundy, L. (2007). *'Voice' is not enough: Conceptualising Article 12 of the United Nations Convention on the Rights of the Child*. British Educational Research Journal.",
+      "authors": [
+        "Lundy, L."
+      ],
+      "title": "'Voice' is not enough: Conceptualising Article 12 of the United Nations Convention on the Rights of the Child",
+      "published": "2007",
+      "doi": "10.1080/01411920701657033",
+      "locator": "https://doi.org/10.1080/01411920701657033",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "‘Voice’ is not enough: conceptualising Article 12 of the United Nations Convention on the Rights of the Child",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "mager-nowak-2012-effects-of-student-participation-in-decision",
+      "type": "paper",
+      "cita": "Mager, U. & Nowak, P. (2012). *Effects of Student Participation in Decision Making at School*. Educational Research Review.",
+      "authors": [
+        "Mager, U.",
+        "Nowak, P."
+      ],
+      "title": "Effects of Student Participation in Decision Making at School",
+      "published": "2012",
+      "doi": "10.1016/j.edurev.2011.11.001",
+      "locator": "https://doi.org/10.1016/j.edurev.2011.11.001",
+      "authority": "Elsevier BV",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Effects of student participation in decision making at school. A systematic review and synthesis of empirical research",
+        "similitud": 0.97,
         "tipo_crossref": "journal-article"
       }
     },
@@ -7704,6 +9207,31 @@
       }
     },
     {
+      "id": "mizala-schneider-2014-negotiating-education-reform-teacher-evaluations-and",
+      "type": "paper",
+      "cita": "Mizala, A. & Schneider, B. R. (2014). *Negotiating Education Reform: Teacher Evaluations and Incentives in Chile (1990-2010)*. Governance.",
+      "authors": [
+        "Mizala, A.",
+        "Schneider, B. R."
+      ],
+      "title": "Negotiating Education Reform: Teacher Evaluations and Incentives in Chile (1990-2010)",
+      "published": "2014",
+      "doi": "10.1111/gove.12020",
+      "locator": "https://doi.org/10.1111/gove.12020",
+      "authority": "Wiley",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Negotiating Education Reform: Teacher Evaluations and Incentives in\n                    <scp>C</scp>\n                    hile (1990–2010)",
+        "similitud": 0.948,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "moll-1992-funds-of-knowledge-for-teaching",
       "type": "paper",
       "cita": "Moll, L. et al. (1992). *Funds of Knowledge for Teaching*.",
@@ -7726,6 +9254,60 @@
         "fuente": "crossref",
         "titulo_devuelto": "Funds of knowledge for teaching: Using a qualitative approach to connect homes and classrooms",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "monahan-lee-2011-revisiting-the-impact-of-part-time",
+      "type": "paper",
+      "cita": "Monahan, K., Lee, J. & Steinberg, L. (2011). *Revisiting the Impact of Part-Time Work on Adolescent Adjustment*. Child Development, 82(1).",
+      "authors": [
+        "Monahan, K.",
+        "Lee, J.",
+        "Steinberg, L."
+      ],
+      "title": "Revisiting the Impact of Part-Time Work on Adolescent Adjustment",
+      "published": "2011",
+      "doi": "10.1111/j.1467-8624.2010.01543.x",
+      "locator": "https://doi.org/10.1111/j.1467-8624.2010.01543.x",
+      "authority": "Oxford University Press (OUP)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Revisiting the Impact of Part-Time Work on Adolescent Adjustment: Distinguishing Between Selection and Socialization Using Propensity Score Matching",
+        "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "monroe-plate-2019-identifying-effective-climate-change-education-strategies",
+      "type": "paper",
+      "cita": "Monroe, M., Plate, R., Oxarart, A., Bowers, A. & Chaves, W. (2019). *Identifying Effective Climate Change Education Strategies: A Systematic Review of the Research*. Environmental Education Research.",
+      "authors": [
+        "Monroe, M.",
+        "Plate, R.",
+        "Oxarart, A.",
+        "Bowers, A.",
+        "Chaves, W."
+      ],
+      "title": "Identifying Effective Climate Change Education Strategies: A Systematic Review of the Research",
+      "published": "2019",
+      "doi": "10.1080/13504622.2017.1360842",
+      "locator": "https://doi.org/10.1080/13504622.2017.1360842",
+      "authority": "Informa UK Limited",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Identifying effective climate change education strategies: a systematic review of the research",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -7775,6 +9357,30 @@
         "fuente": "crossref",
         "titulo_devuelto": "Formative assessment and self‐regulated learning: a model and seven principles of good feedback practice",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "ojala-2012-hope-and-climate-change-the-importance",
+      "type": "paper",
+      "cita": "Ojala, M. (2012). *Hope and Climate Change: The Importance of Hope for Environmental Engagement among Young People*. Environmental Education Research.",
+      "authors": [
+        "Ojala, M."
+      ],
+      "title": "Hope and Climate Change: The Importance of Hope for Environmental Engagement among Young People",
+      "published": "2012",
+      "doi": "10.1080/13504622.2011.637157",
+      "locator": "https://doi.org/10.1080/13504622.2011.637157",
+      "authority": "Informa UK Limited",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Hope and climate change: the importance of hope for environmental engagement among young people",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -7846,6 +9452,30 @@
       }
     },
     {
+      "id": "ozer-2017-youth-led-participatory-action-research-overview",
+      "type": "paper",
+      "cita": "Ozer, E. (2017). *Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development*. Child Development Perspectives.",
+      "authors": [
+        "Ozer, E."
+      ],
+      "title": "Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development",
+      "published": "2017",
+      "doi": "10.1111/cdep.12228",
+      "locator": "https://doi.org/10.1111/cdep.12228",
+      "authority": "Oxford University Press (OUP)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "pashler-2008-learning-styles-concepts-and-evidence",
       "type": "paper",
       "cita": "Pashler, H. et al. (2008). *Learning Styles: Concepts and Evidence*. Psychological Science in the Public Interest, 9(3).",
@@ -7865,6 +9495,30 @@
       "resolucion": {
         "fuente": "crossref",
         "titulo_devuelto": "Learning Styles",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "pihkala-2020-anxiety-and-the-ecological-crisis-an",
+      "type": "paper",
+      "cita": "Pihkala, P. (2020). *Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety*. Sustainability.",
+      "authors": [
+        "Pihkala, P."
+      ],
+      "title": "Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety",
+      "published": "2020",
+      "doi": "10.3390/su12197836",
+      "locator": "https://doi.org/10.3390/su12197836",
+      "authority": "MDPI AG",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
@@ -7891,6 +9545,33 @@
         "fuente": "crossref",
         "titulo_devuelto": "Does comparing solution methods facilitate conceptual and procedural knowledge? An experimental study on learning to solve equations.",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "robinson-cimpian-lubienski-2014-teachers-perceptions-of-students-mathematics-pro",
+      "type": "paper",
+      "cita": "Robinson-Cimpian, J., Lubienski, S., Ganley, C. & Copur-Gencturk, Y. (2014). *Teachers' Perceptions of Students' Mathematics Proficiency May Exacerbate Early Gender Gaps in Achievement*. Developmental Psychology.",
+      "authors": [
+        "Robinson-Cimpian, J.",
+        "Lubienski, S.",
+        "Ganley, C.",
+        "Copur-Gencturk, Y."
+      ],
+      "title": "Teachers' Perceptions of Students' Mathematics Proficiency May Exacerbate Early Gender Gaps in Achievement",
+      "published": "2014",
+      "doi": "10.1037/a0035073",
+      "locator": "https://doi.org/10.1037/a0035073",
+      "authority": "American Psychological Association (APA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Teachers’ perceptions of students’ mathematics proficiency may exacerbate early gender gaps in achievement.",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -7968,6 +9649,60 @@
       }
     },
     {
+      "id": "roorda-koomen-2011-the-influence-of-affective-teacher-student",
+      "type": "paper",
+      "cita": "Roorda, D., Koomen, H., Spilt, J. & Oort, F. (2011). *The Influence of Affective Teacher-Student Relationships on Students' School Engagement and Achievement*. Review of Educational Research, 81(4).",
+      "authors": [
+        "Roorda, D.",
+        "Koomen, H.",
+        "Spilt, J.",
+        "Oort, F."
+      ],
+      "title": "The Influence of Affective Teacher-Student Relationships on Students' School Engagement and Achievement",
+      "published": "2011",
+      "doi": "10.3102/0034654311421793",
+      "locator": "https://doi.org/10.3102/0034654311421793",
+      "authority": "American Educational Research Association (AERA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The Influence of Affective Teacher–Student Relationships on Students’ School Engagement and Achievement",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "roozenbeek-goldberg-2022-psychological-inoculation-improves-resilience-against-m",
+      "type": "paper",
+      "cita": "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S. & Lewandowsky, S. (2022). *Psychological Inoculation Improves Resilience against Misinformation on Social Media*. Science Advances.",
+      "authors": [
+        "Roozenbeek, J., van der Linden, S.",
+        "Goldberg, B.",
+        "Rathje, S.",
+        "Lewandowsky, S."
+      ],
+      "title": "Psychological Inoculation Improves Resilience against Misinformation on Social Media",
+      "published": "2022",
+      "doi": "10.1126/sciadv.abo6254",
+      "locator": "https://doi.org/10.1126/sciadv.abo6254",
+      "authority": "American Association for the Advancement of Science (AAAS)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Psychological inoculation improves resilience against misinformation on social media",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "rosenshine-2012-principles-of-instruction-2",
       "type": "paper",
       "cita": "Rosenshine, B. (2012). *Principles of Instruction*. American Educator, 36(1).",
@@ -8010,6 +9745,30 @@
       }
     },
     {
+      "id": "ruffinelli-2016-ley-de-desarrollo-profesional-docente-en",
+      "type": "paper",
+      "cita": "Ruffinelli, A. (2016). *Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización*. Estudios Pedagógicos.",
+      "authors": [
+        "Ruffinelli, A."
+      ],
+      "title": "Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización",
+      "published": "2016",
+      "doi": "10.4067/s0718-07052016000500015",
+      "locator": "https://doi.org/10.4067/s0718-07052016000500015",
+      "authority": "SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "ryan-deci-2000-self-determination-theory-and-the-facilitation",
       "type": "paper",
       "cita": "Ryan, R. & Deci, E. (2000). *Self-Determination Theory and the Facilitation of Intrinsic Motivation*. American Psychologist, 55(1).",
@@ -8031,6 +9790,31 @@
         "fuente": "crossref",
         "titulo_devuelto": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "sadker-sadker-1994-failing-at-fairness-how-america-s",
+      "type": "paper",
+      "cita": "Sadker, M. & Sadker, D. (1994). *Failing at Fairness: How America's Schools Cheat Girls*. Scribner.",
+      "authors": [
+        "Sadker, M.",
+        "Sadker, D."
+      ],
+      "title": "Failing at Fairness: How America's Schools Cheat Girls",
+      "published": "1994",
+      "doi": "10.2307/2075124",
+      "locator": "https://doi.org/10.2307/2075124",
+      "authority": "SAGE Publications",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Failing at Fairness: How America's Schools Cheat Girls.",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -8132,6 +9916,24 @@
         "similitud": 0.97,
         "tipo_crossref": "journal-article"
       }
+    },
+    {
+      "id": "schultz-1961-investment-in-human-capital",
+      "type": "paper",
+      "cita": "Schultz, T. (1961). *Investment in Human Capital*. American Economic Review.",
+      "authors": [
+        "Schultz, T."
+      ],
+      "title": "Investment in Human Capital",
+      "published": "1961",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "ni OpenLibrary ni Crossref devolvieron una coincidencia estricta de título, autor y año; vuelve a intentarlo con scripts/refrescar_fuentes.py"
     },
     {
       "id": "shulman-1986-those-who-understand-knowledge-growth-in",
@@ -8386,6 +10188,82 @@
       }
     },
     {
+      "id": "spence-1973-job-market-signaling",
+      "type": "paper",
+      "cita": "Spence, M. (1973). *Job Market Signaling*. The Quarterly Journal of Economics.",
+      "authors": [
+        "Spence, M."
+      ],
+      "title": "Job Market Signaling",
+      "published": "1973",
+      "doi": "10.2307/1882010",
+      "locator": "https://doi.org/10.2307/1882010",
+      "authority": "Oxford University Press (OUP)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Job Market Signaling",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "spillane-reiser-2002-policy-implementation-and-cognition-reframing-and",
+      "type": "paper",
+      "cita": "Spillane, J., Reiser, B. & Reimer, T. (2002). *Policy Implementation and Cognition: Reframing and Refocusing Implementation Research*. Review of Educational Research.",
+      "authors": [
+        "Spillane, J.",
+        "Reiser, B.",
+        "Reimer, T."
+      ],
+      "title": "Policy Implementation and Cognition: Reframing and Refocusing Implementation Research",
+      "published": "2002",
+      "doi": "10.3102/00346543072003387",
+      "locator": "https://doi.org/10.3102/00346543072003387",
+      "authority": "American Educational Research Association (AERA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Policy Implementation and Cognition: Reframing and Refocusing Implementation Research",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "staff-schulenberg-2010-adolescent-work-intensity-school-performance-and",
+      "type": "paper",
+      "cita": "Staff, J., Schulenberg, J. & Bachman, J. (2010). *Adolescent Work Intensity, School Performance, and Academic Engagement*. Sociology of Education, 83(3).",
+      "authors": [
+        "Staff, J.",
+        "Schulenberg, J.",
+        "Bachman, J."
+      ],
+      "title": "Adolescent Work Intensity, School Performance, and Academic Engagement",
+      "published": "2010",
+      "doi": "10.1177/0038040710374585",
+      "locator": "https://doi.org/10.1177/0038040710374585",
+      "authority": "SAGE Publications",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Adolescent Work Intensity, School Performance, and Academic Engagement",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "subotnik-olszewski-kubilius-2011-rethinking-giftedness-and-gifted-education",
       "type": "paper",
       "cita": "Subotnik, R., Olszewski-Kubilius, P. & Worrell, F. (2011). *Rethinking Giftedness and Gifted Education*.",
@@ -8462,6 +10340,33 @@
       }
     },
     {
+      "id": "toledo-magendzo-2015-ensenanza-de-temas-controversiales-en-la",
+      "type": "paper",
+      "cita": "Toledo, M., Magendzo, A., Gutiérrez, V. & Iglesias, R. (2015). *Enseñanza de «temas controversiales» en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores*. Estudios Pedagógicos.",
+      "authors": [
+        "Toledo, M.",
+        "Magendzo, A.",
+        "Gutiérrez, V.",
+        "Iglesias, R."
+      ],
+      "title": "Enseñanza de «temas controversiales» en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores",
+      "published": "2015",
+      "doi": "10.4067/s0718-07052015000100016",
+      "locator": "https://doi.org/10.4067/s0718-07052015000100016",
+      "authority": "SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Enseñanza de 'temas controversiales' en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "ttofi-farrington-2011-effectiveness-of-school-based-programs-to",
       "type": "paper",
       "cita": "Ttofi, M. & Farrington, D. (2011). *Effectiveness of School-Based Programs to Reduce Bullying*.",
@@ -8508,6 +10413,32 @@
       "resolucion": {
         "fuente": "crossref",
         "titulo_devuelto": "Tinkering toward Utopia: A Century of Public School Reform.",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "valenzuela-bellei-2014-socioeconomic-school-segregation-in-a-market",
+      "type": "paper",
+      "cita": "Valenzuela, J. P., Bellei, C. & de los Ríos, D. (2014). *Socioeconomic School Segregation in a Market-Oriented Educational System: The Case of Chile*. Journal of Education Policy.",
+      "authors": [
+        "Valenzuela, J. P.",
+        "Bellei, C.",
+        "de los Ríos, D."
+      ],
+      "title": "Socioeconomic School Segregation in a Market-Oriented Educational System: The Case of Chile",
+      "published": "2014",
+      "doi": "10.1080/02680939.2013.806995",
+      "locator": "https://doi.org/10.1080/02680939.2013.806995",
+      "authority": "Informa UK Limited",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Socioeconomic school segregation in a market-oriented educational system. The case of Chile",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
@@ -8737,6 +10668,79 @@
       }
     },
     {
+      "id": "weiss-1979-the-many-meanings-of-research-utilization",
+      "type": "paper",
+      "cita": "Weiss, C. (1979). *The Many Meanings of Research Utilization*. Public Administration Review.",
+      "authors": [
+        "Weiss, C."
+      ],
+      "title": "The Many Meanings of Research Utilization",
+      "published": "1979",
+      "doi": "10.2307/3109916",
+      "locator": "https://doi.org/10.2307/3109916",
+      "authority": "JSTOR",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The Many Meanings of Research Utilization",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "westheimer-kahne-2004-what-kind-of-citizen-the-politics",
+      "type": "paper",
+      "cita": "Westheimer, J. & Kahne, J. (2004). *What Kind of Citizen? The Politics of Educating for Democracy*. American Educational Research Journal.",
+      "authors": [
+        "Westheimer, J.",
+        "Kahne, J."
+      ],
+      "title": "What Kind of Citizen? The Politics of Educating for Democracy",
+      "published": "2004",
+      "doi": "10.3102/00028312041002237",
+      "locator": "https://doi.org/10.3102/00028312041002237",
+      "authority": "American Educational Research Association (AERA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "What Kind of Citizen? The Politics of Educating for                Democracy",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "wheelahan-2007-how-competency-based-training-locks-the",
+      "type": "paper",
+      "cita": "Wheelahan, L. (2007). *How Competency-Based Training Locks the Working Class out of Powerful Knowledge*. British Journal of Sociology of Education, 28(5).",
+      "authors": [
+        "Wheelahan, L."
+      ],
+      "title": "How Competency-Based Training Locks the Working Class out of Powerful Knowledge",
+      "published": "2007",
+      "doi": "10.1080/01425690701505540",
+      "locator": "https://doi.org/10.1080/01425690701505540",
+      "authority": "Informa UK Limited",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "How competency‐based training locks the working class out of powerful knowledge: a modified Bernsteinian analysis",
+        "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "whetten-1989-what-constitutes-a-theoretical-contribution",
       "type": "paper",
       "cita": "Whetten, D. (1989). *What Constitutes a Theoretical Contribution?* Academy of Management Review, 14(4).",
@@ -8756,6 +10760,32 @@
       "resolucion": {
         "fuente": "crossref",
         "titulo_devuelto": "What Constitutes a Theoretical Contribution?",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "wiek-withycombe-2011-key-competencies-in-sustainability-a-reference",
+      "type": "paper",
+      "cita": "Wiek, A., Withycombe, L. & Redman, C. (2011). *Key Competencies in Sustainability: A Reference Framework for Academic Program Development*. Sustainability Science.",
+      "authors": [
+        "Wiek, A.",
+        "Withycombe, L.",
+        "Redman, C."
+      ],
+      "title": "Key Competencies in Sustainability: A Reference Framework for Academic Program Development",
+      "published": "2011",
+      "doi": "10.1007/s11625-011-0132-6",
+      "locator": "https://doi.org/10.1007/s11625-011-0132-6",
+      "authority": "Springer Science and Business Media LLC",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Key competencies in sustainability: a reference framework for academic program development",
         "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
@@ -8811,6 +10841,30 @@
       }
     },
     {
+      "id": "willis-2011-the-financial-education-fallacy",
+      "type": "paper",
+      "cita": "Willis, L. (2011). *The Financial Education Fallacy*. American Economic Review.",
+      "authors": [
+        "Willis, L."
+      ],
+      "title": "The Financial Education Fallacy",
+      "published": "2011",
+      "doi": "10.1257/aer.101.3.429",
+      "locator": "https://doi.org/10.1257/aer.101.3.429",
+      "authority": "American Economic Association",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "The Financial Education Fallacy",
+        "similitud": 1.0,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
       "id": "wineburg-2001-historical-thinking-and-other-unnatural-acts",
       "type": "paper",
       "cita": "Wineburg, S. (2001). *Historical Thinking and Other Unnatural Acts*.",
@@ -8831,6 +10885,34 @@
         "fuente": "crossref",
         "titulo_devuelto": "Historical Thinking and Other Unnatural Acts: Charting the Future of Teaching the Past",
         "similitud": 0.97,
+        "tipo_crossref": "journal-article"
+      }
+    },
+    {
+      "id": "wineburg-breakstone-2022-lateral-reading-on-the-open-internet",
+      "type": "paper",
+      "cita": "Wineburg, S., Breakstone, J., McGrew, S., Smith, M. & Ortega, T. (2022). *Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes*. Journal of Educational Psychology.",
+      "authors": [
+        "Wineburg, S.",
+        "Breakstone, J.",
+        "McGrew, S.",
+        "Smith, M.",
+        "Ortega, T."
+      ],
+      "title": "Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes",
+      "published": "2022",
+      "doi": "10.1037/edu0000740",
+      "locator": "https://doi.org/10.1037/edu0000740",
+      "authority": "American Psychological Association (APA)",
+      "accessed": "2026-12-09",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md"
+      ],
+      "status": "verificada",
+      "resolucion": {
+        "fuente": "crossref",
+        "titulo_devuelto": "Lateral reading on the open Internet: A district-wide field study in high school government classes.",
+        "similitud": 1.0,
         "tipo_crossref": "journal-article"
       }
     },
@@ -9135,6 +11217,24 @@
       }
     },
     {
+      "id": "biblioteca-del-congreso-nacional-de-chile-codigo-del-trabajo",
+      "type": "standard",
+      "cita": "Biblioteca del Congreso Nacional de Chile. *Código del Trabajo* (edición vigente).",
+      "authors": [
+        "Biblioteca del Congreso Nacional de Chile"
+      ],
+      "title": "Código del Trabajo",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
       "id": "biblioteca-del-congreso-nacional-de-chile-ley-general-de-educacion",
       "type": "standard",
       "cita": "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente).",
@@ -9147,7 +11247,8 @@
       "authority": "Biblioteca del Congreso Nacional de Chile",
       "accessed": "2026-08-19",
       "used_in": [
-        "curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md"
+        "curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md"
       ],
       "status": "verificada",
       "resolucion": {
@@ -9277,6 +11378,25 @@
           "DigCompEdu"
         ]
       }
+    },
+    {
+      "id": "comision-nacional-de-verdad-reconciliacion-1991-informe-de-la-comision-nacional",
+      "type": "standard",
+      "cita": "Comisión Nacional de Verdad y Reconciliación (1991). *Informe de la Comisión Nacional de Verdad y Reconciliación*.",
+      "authors": [
+        "Comisión Nacional de Verdad",
+        "Reconciliación"
+      ],
+      "title": "Informe de la Comisión Nacional de Verdad y Reconciliación",
+      "published": "1991",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
     },
     {
       "id": "declaration-on-research-assessment-dora",
@@ -9453,6 +11573,24 @@
       "nota": "hay URL oficial propuesta (https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html) en sources/candidatos-normativos.json, pero el sitio no respondió al verificador desde este entorno; queda pendiente de comprobación manual"
     },
     {
+      "id": "ley-19-070-1991-estatuto-de-los-profesionales-de-la",
+      "type": "standard",
+      "cita": "Ley 19.070 (1991). *Estatuto de los Profesionales de la Educación, Chile* (edición vigente).",
+      "authors": [
+        "Ley 19.070"
+      ],
+      "title": "Estatuto de los Profesionales de la Educación, Chile",
+      "published": "1991",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
       "id": "ley-19-253-1993-ley-indigena-chile",
       "type": "standard",
       "cita": "Ley 19.253 (1993). *Ley Indígena, Chile*.",
@@ -9569,6 +11707,24 @@
       }
     },
     {
+      "id": "ley-20-529-2011-sistema-nacional-de-aseguramiento-de-la",
+      "type": "standard",
+      "cita": "Ley 20.529 (2011). *Sistema Nacional de Aseguramiento de la Calidad de la Educación, Chile* (edición vigente).",
+      "authors": [
+        "Ley 20.529"
+      ],
+      "title": "Sistema Nacional de Aseguramiento de la Calidad de la Educación, Chile",
+      "published": "2011",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
       "id": "ley-20-536-sobre-violencia-escolar",
       "type": "standard",
       "cita": "Ley 20.536 sobre violencia escolar y su normativa asociada (edición vigente).",
@@ -9613,6 +11769,60 @@
           "inclusion escolar"
         ]
       }
+    },
+    {
+      "id": "ley-20-903-2016-sistema-de-desarrollo-profesional-docente-chile",
+      "type": "standard",
+      "cita": "Ley 20.903 (2016). *Sistema de Desarrollo Profesional Docente, Chile* (edición vigente).",
+      "authors": [
+        "Ley 20.903"
+      ],
+      "title": "Sistema de Desarrollo Profesional Docente, Chile",
+      "published": "2016",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ley-20-911-2016-crea-el-plan-de-formacion-ciudadana",
+      "type": "standard",
+      "cita": "Ley 20.911 (2016). *Crea el Plan de Formación Ciudadana, Chile*.",
+      "authors": [
+        "Ley 20.911"
+      ],
+      "title": "Crea el Plan de Formación Ciudadana, Chile",
+      "published": "2016",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ley-21-040-2017-sistema-de-educacion-publica-chile",
+      "type": "standard",
+      "cita": "Ley 21.040 (2017). *Sistema de Educación Pública, Chile* (edición vigente).",
+      "authors": [
+        "Ley 21.040"
+      ],
+      "title": "Sistema de Educación Pública, Chile",
+      "published": "2017",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
     },
     {
       "id": "ley-21-545-2023-ley-de-autismo-chile",
@@ -10366,6 +12576,80 @@
       }
     },
     {
+      "id": "ministerio-de-educacion-de-chile-1998-decreto-con-fuerza-de-ley-2",
+      "type": "standard",
+      "cita": "Ministerio de Educación de Chile (1998). *Decreto con Fuerza de Ley 2 sobre subvención del Estado a establecimientos educacionales* (edición vigente).",
+      "authors": [
+        "Ministerio de Educación de Chile"
+      ],
+      "title": "Decreto con Fuerza de Ley 2 sobre subvención del Estado a establecimientos educacionales",
+      "published": "1998",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ministerio-de-educacion-de-chile-bases-curriculares-para-la-educacion-de",
+      "type": "standard",
+      "cita": "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+      "authors": [
+        "Ministerio de Educación de Chile"
+      ],
+      "title": "Bases Curriculares para la Educación de Personas Jóvenes y Adultas",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md",
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ministerio-de-educacion-de-chile-decreto-50-crea-la-modalidad-educativa",
+      "type": "standard",
+      "cita": "Ministerio de Educación de Chile. *Decreto 50, crea la modalidad educativa de reingreso* (edición vigente).",
+      "authors": [
+        "Ministerio de Educación de Chile"
+      ],
+      "title": "Decreto 50, crea la modalidad educativa de reingreso",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ministerio-de-educacion-de-chile-decreto-exento-2169-de-2007-reglamento",
+      "type": "standard",
+      "cita": "Ministerio de Educación de Chile. *Decreto Exento 2169 de 2007, reglamento de evaluación y promoción de la educación básica y media de adultos* (edición vigente).",
+      "authors": [
+        "Ministerio de Educación de Chile"
+      ],
+      "title": "Decreto Exento 2169 de 2007, reglamento de evaluación y promoción de la educación básica y media de adultos",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
       "id": "ministerio-de-educacion-de-chile-orientaciones-para-la-actuacion-ante-situacione",
       "type": "standard",
       "cita": "Ministerio de Educación de Chile. *Orientaciones para la actuación ante situaciones de crisis* (edición vigente).",
@@ -10430,6 +12714,24 @@
       ],
       "status": "pendiente",
       "nota": "hay URL oficial propuesta (https://migrantes.mineduc.cl/) en sources/candidatos-normativos.json, pero el sitio no respondió al verificador desde este entorno; queda pendiente de comprobación manual"
+    },
+    {
+      "id": "ministerio-de-educacion-de-chile-orientaciones-pedagogicas-y-curriculares-escuel",
+      "type": "standard",
+      "cita": "Ministerio de Educación de Chile. *Orientaciones pedagógicas y curriculares: Escuelas hospitalarias* (edición vigente).",
+      "authors": [
+        "Ministerio de Educación de Chile"
+      ],
+      "title": "Orientaciones pedagógicas y curriculares: Escuelas hospitalarias",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
     },
     {
       "id": "ministerio-de-educacion-de-chile-orientaciones-sobre-salud-mental-en-la",
@@ -10565,6 +12867,24 @@
       "accessed": "",
       "used_in": [
         "curriculum/part-05-educacion-media-y-adolescencia/class-09-orientacion-vocacional/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "ocde-2024-survey-of-adults-skills-2023-chile",
+      "type": "standard",
+      "cita": "OCDE (2024). *Survey of Adults Skills 2023: Chile*.",
+      "authors": [
+        "OCDE"
+      ],
+      "title": "Survey of Adults Skills 2023: Chile",
+      "published": "2024",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md"
       ],
       "status": "pendiente",
       "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
@@ -11203,6 +13523,42 @@
       "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
     },
     {
+      "id": "unesco-2020-education-for-sustainable-development-a-roadmap",
+      "type": "standard",
+      "cita": "UNESCO (2020). *Education for Sustainable Development: A Roadmap*.",
+      "authors": [
+        "UNESCO"
+      ],
+      "title": "Education for Sustainable Development: A Roadmap",
+      "published": "2020",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "unesco-2021-media-and-information-literate-citizens-think",
+      "type": "standard",
+      "cita": "UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely*.",
+      "authors": [
+        "UNESCO"
+      ],
+      "title": "Media and Information Literate Citizens: Think Critically, Click Wisely",
+      "published": "2021",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
       "id": "unesco-2021-recomendacion-sobre-la-etica-de-la",
       "type": "standard",
       "cita": "UNESCO (2021). *Recomendación sobre la ética de la inteligencia artificial*.",
@@ -11295,6 +13651,24 @@
       "accessed": "",
       "used_in": [
         "curriculum/part-00-fundamentos-de-la-educacion/class-06-educacion-formal-no-formal-e-informal/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
+    },
+    {
+      "id": "unesco-institute-for-lifelong-learning-2021-education-in-prison-a-literature-rev",
+      "type": "standard",
+      "cita": "UNESCO Institute for Lifelong Learning (2021). *Education in Prison: A Literature Review*.",
+      "authors": [
+        "UNESCO Institute for Lifelong Learning"
+      ],
+      "title": "Education in Prison: A Literature Review",
+      "published": "2021",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md"
       ],
       "status": "pendiente",
       "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"

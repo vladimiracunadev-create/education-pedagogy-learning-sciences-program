@@ -17,7 +17,7 @@
       "Distinguir conflicto, falta y situación de riesgo, y activar la respuesta correspondiente",
       "Conducir una entrevista difícil con un apoderado con registro y acuerdos verificables"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    DI[\"Diseno previo<br/>rutinas · normas · espacio\"] --> CL[\"Clima de aula\"]\n    CL --> PRE[\"Prevencion<br/>anticipar en vez de reaccionar\"]\n    PRE --> INT[\"Intervencion graduada<br/>sin escalada\"]\n    INT --> REP[\"Reparacion<br/>y restauracion del vinculo\"]\n    CON[\"Conflicto entre estudiantes\"] --> INT\n    RI{{\"Situacion de riesgo<br/>o vulneracion\"}} --> PRO[\"Protocolo y derivacion\"]\n    INT --> AP[\"Trabajo con la familia\"]\n    PRO --> AP\n    REP --> PY[\"Plan de gestion de aula<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    DI[\"Diseño previo<br/>rutinas · normas · espacio\"] --> CL[\"Clima de aula\"]\n    CL --> PRE[\"Prevención<br/>anticipar en vez de reaccionar\"]\n    PRE --> INT[\"Intervención graduada<br/>sin escalada\"]\n    INT --> REP[\"Reparación<br/>y restauración del vínculo\"]\n    CON[\"Conflicto entre estudiantes\"] --> INT\n    RI{{\"Situación de riesgo<br/>o vulneración\"}} --> PRO[\"Protocolo y derivación\"]\n    INT --> AP[\"Trabajo con la familia\"]\n    PRO --> AP\n    REP --> PY[\"Plan de gestión de aula<br/>proyecto integrador\"]\n```",
     "marco": [
       "prevención y organización del aula como determinantes del clima",
       "prácticas restaurativas y sistemas de apoyo conductual positivo",
@@ -100,7 +100,7 @@
       "Construir un tutor o asistente con IA con verificación, resguardo de datos y supervisión humana",
       "Definir la política de uso de IA de un curso, incluida su consecuencia sobre la evaluación"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OB[\"Objetivo de aprendizaje\"] --> DE{{\"Que aporta la tecnologia<br/>que el aula no aporta?\"}}\n    DE --> RE[\"Diseno de recursos<br/>principios multimedia\"]\n    DE --> LMS[\"LMS y aula virtual\"]\n    RE --> IA[\"IA generativa<br/>modelos de lenguaje\"]\n    IA --> RAG[\"Recuperacion sobre<br/>documentos propios\"]\n    RAG --> TU[\"Tutor o agente educativo\"]\n    TU --> SUP[\"Supervision humana<br/>y verificacion\"]\n    LMS --> AN[\"Analitica de aprendizaje\"]\n    AN --> ET[\"Etica · privacidad · sesgo\"]\n    SUP --> ET\n    ET --> PY[\"Tutor IA responsable<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OB[\"Objetivo de aprendizaje\"] --> DE{{\"Que aporta la tecnología<br/>que el aula no aporta?\"}}\n    DE --> RE[\"Diseño de recursos<br/>principios multimedia\"]\n    DE --> LMS[\"LMS y aula virtual\"]\n    RE --> IA[\"IA generativa<br/>modelos de lenguaje\"]\n    IA --> RAG[\"Recuperación sobre<br/>documentos propios\"]\n    RAG --> TU[\"Tutor o agente educativo\"]\n    TU --> SUP[\"Supervisión humana<br/>y verificación\"]\n    LMS --> AN[\"Analítica de aprendizaje\"]\n    AN --> ET[\"Ética · privacidad · sesgo\"]\n    SUP --> ET\n    ET --> PY[\"Tutor IA responsable<br/>proyecto integrador\"]\n```",
     "marco": [
       "principios del aprendizaje multimedia y diseño de recursos",
       "integración de tecnología, pedagogía y contenido en la decisión docente",
@@ -183,7 +183,7 @@
       "Conducir seminarios, laboratorios y tutorías con criterios explícitos de calidad",
       "Sostener la integridad académica con reglas claras y evaluación resistente"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>de la carrera\"] --> AS[\"Diseno de la asignatura\"]\n    AS --> SY[\"Syllabus<br/>contrato academico\"]\n    SY --> FOR[\"Formatos<br/>catedra · seminario · laboratorio · tutoria\"]\n    FOR --> ACT[\"Procesamiento activo<br/>en cada sesion\"]\n    ACT --> EVA[\"Evaluacion universitaria\"]\n    EVA --> INT{{\"Integridad academica<br/>y evaluacion resistente\"}}\n    INT --> TIT[\"Proyectos de titulo<br/>y supervision inicial\"]\n    TIT --> PY[\"Asignatura universitaria<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>de la carrera\"] --> AS[\"Diseño de la asignatura\"]\n    AS --> SY[\"Syllabus<br/>contrato académico\"]\n    SY --> FOR[\"Formatos<br/>cátedra · seminario · laboratorio · tutoría\"]\n    FOR --> ACT[\"Procesamiento activo<br/>en cada sesión\"]\n    ACT --> EVA[\"Evaluación universitaria\"]\n    EVA --> INT{{\"Integridad académica<br/>y evaluación resistente\"}}\n    INT --> TIT[\"Proyectos de título<br/>y supervisión inicial\"]\n    TIT --> PY[\"Asignatura universitaria<br/>proyecto integrador\"]\n```",
     "marco": [
       "aprendizaje en educación superior y enfoques profundo y superficial",
       "evidencia sobre métodos activos frente a exposición continua",
@@ -266,7 +266,7 @@
       "Conducir un ciclo de mejora con datos, hipótesis, intervención acotada y verificación",
       "Construir indicadores institucionales que informen decisiones en vez de decorar informes"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    DI[\"Diagnostico institucional<br/>datos y evidencia\"] --> FO[\"Foco de mejora<br/>acotado y verificable\"]\n    FO --> LP[\"Liderazgo pedagogico<br/>participar del aprendizaje docente\"]\n    LP --> OB[\"Observacion de clases\"]\n    OB --> RF[\"Retroalimentacion<br/>sobre la practica\"]\n    RF --> CPA[\"Comunidad profesional<br/>de aprendizaje\"]\n    CPA --> CI{{\"Ciclo de mejora<br/>probar · medir · ajustar\"}}\n    CI --> IND[\"Indicadores<br/>que informan decisiones\"]\n    IND --> DI\n    CONF[\"Confianza relacional\"] --> CPA\n    CI --> PY[\"Plan de mejora institucional<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    DI[\"Diagnóstico institucional<br/>datos y evidencia\"] --> FO[\"Foco de mejora<br/>acotado y verificable\"]\n    FO --> LP[\"Liderazgo pedagógico<br/>participar del aprendizaje docente\"]\n    LP --> OB[\"Observación de clases\"]\n    OB --> RF[\"Retroalimentación<br/>sobre la práctica\"]\n    RF --> CPA[\"Comunidad profesional<br/>de aprendizaje\"]\n    CPA --> CI{{\"Ciclo de mejora<br/>probar · medir · ajustar\"}}\n    CI --> IND[\"Indicadores<br/>que informan decisiones\"]\n    IND --> DI\n    CONF[\"Confianza relacional\"] --> CPA\n    CI --> PY[\"Plan de mejora institucional<br/>proyecto integrador\"]\n```",
     "marco": [
       "liderazgo centrado en el aprendizaje y sus prácticas de mayor efecto",
       "mejora continua e indagación por ciclos en organizaciones escolares",
@@ -349,7 +349,7 @@
       "Analizar datos cuantitativos o cualitativos con procedimientos trazables",
       "Someter la investigación a estándares éticos y de reproducibilidad verificables"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PB[\"Problema profesional\"] --> PR{{\"Pregunta investigable<br/>delimitada y con consecuencia\"}}\n    PR --> RL[\"Revision de literatura<br/>que se sabe ya\"]\n    RL --> MT[\"Marco teorico\"]\n    MT --> DI[\"Diseno<br/>cuantitativo · cualitativo · mixto\"]\n    DI --> MU[\"Muestreo y acceso al campo\"]\n    MU --> DA[\"Recoleccion de datos\"]\n    DA --> AN[\"Analisis\"]\n    AN --> LI[\"Limitaciones declaradas\"]\n    ET[\"Etica y reproducibilidad\"] --> DA\n    ET --> AN\n    LI --> PY[\"Investigacion de nivel magister<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PB[\"Problema profesional\"] --> PR{{\"Pregunta investigable<br/>delimitada y con consecuencia\"}}\n    PR --> RL[\"Revisión de literatura<br/>que se sabe ya\"]\n    RL --> MT[\"Marco teórico\"]\n    MT --> DI[\"Diseño<br/>cuantitativo · cualitativo · mixto\"]\n    DI --> MU[\"Muestreo y acceso al campo\"]\n    MU --> DA[\"Recolección de datos\"]\n    DA --> AN[\"Análisis\"]\n    AN --> LI[\"Limitaciones declaradas\"]\n    ET[\"Ética y reproducibilidad\"] --> DA\n    ET --> AN\n    LI --> PY[\"Investigación de nivel magíster<br/>proyecto integrador\"]\n```",
     "marco": [
       "epistemología y supuestos de los paradigmas de investigación educativa",
       "diseños experimentales, cuasiexperimentales y observacionales, y sus amenazas a la validez",
@@ -432,7 +432,7 @@
       "Escribir y publicar según los estándares de la comunidad científica del campo",
       "Diseñar y evaluar un programa de formación de docentes basado en evidencia"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OR{{\"Originalidad<br/>que se sabe y que falta\"}} --> CO[\"Contribucion<br/>mecanismo · instrumento · sintesis · teoria\"]\n    CO --> DA[\"Disenos avanzados<br/>longitudinal · multinivel · DBR\"]\n    DA --> SI[\"Sintesis<br/>metaanalisis y revision sistematica\"]\n    SI --> ES[\"Escritura cientifica\"]\n    ES --> PU[\"Publicacion y revision por pares\"]\n    PU --> DT[\"Direccion y evaluacion de tesis\"]\n    DT --> FF[\"Formacion de formadores\"]\n    FF --> PY[\"Propuesta doctoral defendible<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OR{{\"Originalidad<br/>que se sabe y que falta\"}} --> CO[\"Contribución<br/>mecanismo · instrumento · síntesis · teoría\"]\n    CO --> DA[\"Diseños avanzados<br/>longitudinal · multinivel · DBR\"]\n    DA --> SI[\"Síntesis<br/>metaanálisis y revisión sistemática\"]\n    SI --> ES[\"Escritura científica\"]\n    ES --> PU[\"Publicación y revisión por pares\"]\n    PU --> DT[\"Dirección y evaluación de tesis\"]\n    DT --> FF[\"Formación de formadores\"]\n    FF --> PY[\"Propuesta doctoral defendible<br/>proyecto integrador\"]\n```",
     "marco": [
       "criterios de originalidad y contribución en investigación educativa",
       "modelos multinivel y longitudinales para datos anidados y repetidos",

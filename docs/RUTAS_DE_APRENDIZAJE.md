@@ -1,6 +1,6 @@
 # Rutas de aprendizaje
 
-El programa completo son 25 partes en orden. Pero casi nadie necesita todo de inmediato: estas
+El programa completo son 28 partes en orden. Pero casi nadie necesita todo de inmediato: estas
 rutas ordenan el recorrido según lo que vas a hacer. Todas parten igual, porque las partes 00 a
 02 fijan el vocabulario y los mecanismos que el resto usa.
 
@@ -93,9 +93,19 @@ Para quien lidera adopción tecnológica o diseña productos educativos. **84 cl
 **Salida esperada:** criterios propios de adopción, recursos diseñados con principios
 multimedia y un tutor con IA documentado, verificado y con resguardo de datos.
 
+## Ampliaciones por interés
+
+Las partes 25 a 27 se suman a cualquier ruta sin cambiar su recorrido base:
+
+| Parte | Conviene sumarla si vienes de las rutas |
+|---|---|
+| 25 · Jóvenes y adultos y contextos especiales | 1, 4 y 7 |
+| 26 · Política, sociología y economía de la educación | 5, 6 y 8 |
+| 27 · Ciudadanía, sostenibilidad y medios | 1, 3 y 9 |
+
 ## Ruta 10 · Formador de formadores
 
-**Programa completo: las 25 partes, 300 clases.**
+**Programa completo: las 28 partes, 336 clases.**
 
 Es la única ruta que no admite recortes, porque formar docentes exige dominio de todo lo que se
 va a formar. Cierra con la parte 17: dirección de tesis, formación de docentes y propuesta

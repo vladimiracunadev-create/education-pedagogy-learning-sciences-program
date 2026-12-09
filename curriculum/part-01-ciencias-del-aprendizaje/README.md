@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    A["Atencion<br/>recurso escaso y selectivo"] --> MT["Memoria de trabajo<br/>capacidad limitada"]
-    MT --> CC{{"Carga cognitiva<br/>intrinseca · pertinente · inutil"}}
-    CC --> MLP["Memoria de largo plazo<br/>esquemas organizados"]
-    MLP --> R["Practica de recuperacion<br/>y espaciado"]
-    R --> MLP
-    MLP --> T["Transferencia<br/>uso en contexto nuevo"]
-    MET["Metacognicion<br/>y autorregulacion"] --> R
-    MOT["Motivacion<br/>autonomia · competencia · vinculo"] --> A
-    T --> D["Diseno basado en evidencia<br/>proyecto integrador"]
-```
+![Mapa de la parte 01: Ciencias del aprendizaje](mapa.svg)
 
 ## 🧠 Marco de referencia
 

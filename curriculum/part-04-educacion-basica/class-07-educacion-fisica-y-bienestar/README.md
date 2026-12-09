@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Competencia motriz"]
-    C --> A2["Hábito de actividad<br/>física"]
-    C --> A3["Tiempo de compromiso<br/>motor"]
-    C --> A4["Inclusión motriz"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué objetivo<br/>motor o de hábito<br/>persigue tu clase y cómo<br/>se evalúa sin medir<br/>solo…"}}
-    D --> E["Evidencia de aprendizaje<br/>una planificación de<br/>educación física con<br/>objetivos motores y de<br/>hábito, con evaluación<br/>que no…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Competencia motriz, Hábito de actividad física, Tiempo de compromiso motor, Inclusión motriz](flujo.svg)
 
 ## 📖 Desarrollo
 

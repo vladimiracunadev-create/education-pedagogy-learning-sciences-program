@@ -4,20 +4,7 @@ Cómo está construido este repositorio, por qué el contenido se genera y qué 
 
 ## 1. Principio: una sola fuente de verdad
 
-```mermaid
-flowchart LR
-    M["manifests/<br/>fuente unica de verdad"] --> G["scripts/generar_clases.py"]
-    G --> C["curriculum/<br/>25 partes · 300 clases"]
-    M --> I["scripts/generar_indice.py"]
-    I --> D["STATUS.md · SYLLABUS.md<br/>FILE_INDEX.md · catalog.json<br/>docs/GLOSARIO.md"]
-    C --> S["scripts/generar_sitio.py"]
-    D --> S
-    S --> W["site/<br/>sitio publicado"]
-    C --> E["scripts/exportar_capacitacion.py"]
-    E --> P["capacitacion/<br/>paquete para LMS"]
-    C --> V["scripts/validar_estructura.py<br/>scripts/validar_encoding.py"]
-    V --> CI{{"CI: falla si lo publicado<br/>no coincide con la fuente"}}
-```
+![Arquitectura: de los manifiestos al sitio, el paquete LMS y el CI](../assets/diagramas/arquitectura.svg)
 
 **Nada de `curriculum/` se edita a mano.** Lo que no está en un manifiesto no existe en el
 currículo, y si alguien edita una clase directamente, la validación del CI falla.
@@ -26,10 +13,10 @@ currículo, y si alguien edita una clase directamente, la validación del CI fal
 
 ```text
 manifests/
-├── curriculum.json          300 registros: parte, clase, número global, título, slug
+├── curriculum.json          336 registros: parte, clase, número global, título, slug
 ├── etapas.json              5 etapas con sus partes y su salida
 ├── parts/parts-NN-NN.json   18 packs de parte: narrativa, mapa, marco, riesgos, lecturas
-├── classes/part-NN.json     300 registros de contenido: conceptos, desarrollo, límites…
+├── classes/part-NN.json     336 registros de contenido: conceptos, desarrollo, límites…
 └── pedagogia/marco.json     ciclo pedagógico, estados de evidencia, criterios comunes
 
 curriculum/
@@ -54,7 +41,7 @@ validación falla si falta alguno:
 
 | Campo | Contenido |
 |---|---|
-| `n` | número global de la clase, de 1 a 300 |
+| `n` | número global de la clase, de 1 a 336 |
 | `evidencia` | uno de los seis estados definidos en `pedagogia/marco.json` |
 | `foco` | qué se explica: alimenta el resultado de aprendizaje 2 |
 | `proposito` | para qué existe la clase |
@@ -70,16 +57,16 @@ validación falla si falta alguno:
 | `reto` | aplicación que exige salir del material |
 | `conexion` | dónde se apoya y dónde se usa después |
 
-De ahí salen las 1.300 a 1.600 palabras de cada clase publicada.
+De ahí salen las 3.800 a 4.300 palabras de cada clase publicada.
 
 ## 4. Qué comprueba el CI
 
 | Comprobación | Script |
 |---|---|
 | lo publicado coincide con los manifiestos | `generar_clases.py --check` |
-| 25 partes, 300 clases, 12 por parte | `validar_estructura.py` |
-| las 13 secciones obligatorias de cada clase | `validar_estructura.py` |
-| cada clase tiene diagrama y más de 900 palabras | `validar_estructura.py` |
+| partes y clases según `curriculum.json`, 12 por parte | `validar_estructura.py` |
+| las secciones obligatorias de cada clase | `validar_estructura.py` |
+| cada clase y parte tiene su SVG, y cada sección su piso de palabras | `validar_estructura.py` |
 | ningún enlace interno roto | `validar_estructura.py` y `generar_sitio.py` |
 | estados de evidencia válidos y campos completos | `validar_estructura.py` |
 | UTF-8 sin BOM ni mojibake | `validar_encoding.py` |

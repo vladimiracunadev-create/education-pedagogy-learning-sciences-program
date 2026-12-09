@@ -2,22 +2,25 @@
 
 # 🎓 Programa de Pedagogía, Docencia y Ciencias del Aprendizaje
 
-## **300 clases · 25 partes · 750 horas · de cómo aprende una persona a cómo se forma a quien enseña**
+![Portada del programa: partes, clases, actividades y etapas](assets/diagramas/portada.svg)
+
+## **336 clases · 28 partes · 840 horas · de cómo aprende una persona a cómo se forma a quien enseña**
 
 **El programa de formación pedagógica más completo en español — desde fundamentos de la
 educación, ciencias del aprendizaje y desarrollo humano hasta inclusión, currículum, didáctica,
-evaluación, convivencia, IA educativa, liderazgo escolar e investigación doctoral, con siete
-partes de especialización en enseñanza de la lectura, metodologías, necesidades educativas
-específicas, desafíos del aula, diversidad, bienestar docente y evidencia comparada.**
+evaluación, convivencia, IA educativa, liderazgo escolar e investigación doctoral, con diez
+partes de especialización: lectura, metodologías, necesidades educativas específicas, desafíos del
+aula, diversidad, bienestar docente, evidencia comparada, educación de personas jóvenes y adultas,
+política educativa, y ciudadanía, sostenibilidad y medios.**
 
 [![CI](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/ci.yml)
 [![Pages](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/pages.yml/badge.svg?branch=main)](https://vladimiracunadev-create.github.io/education-pedagogy-learning-sciences-program/)
 [![Seguridad](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml)
 [![CodeQL](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml)
 
-[![Versión](https://img.shields.io/badge/versión-2.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-300%20·%2025%20partes-7c5cff?style=for-the-badge)](CURRICULUM.md)
-[![Contenido](https://img.shields.io/badge/contenido-1.189.170%20palabras-2e8b57?style=for-the-badge)](MANIFEST.md)
+[![Versión](https://img.shields.io/badge/versión-3.0.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-336%20·%2028%20partes-7c5cff?style=for-the-badge)](CURRICULUM.md)
+[![Contenido](https://img.shields.io/badge/contenido-1.333.144%20palabras-2e8b57?style=for-the-badge)](MANIFEST.md)
 [![Rutas](https://img.shields.io/badge/rutas%20por%20rol-14-007c83?style=for-the-badge)](rutas/README.md)
 [![Licencia](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=for-the-badge)](LICENSE-CONTENT.md)
 
@@ -36,7 +39,7 @@ específicas, desafíos del aula, diversidad, bienestar docente y evidencia comp
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [🧰 Banco de actividades](actividades/README.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
-[📚 Bibliografía (489 obras · 376 con localizador)](docs/BIBLIOGRAFIA.md) ·
+[📚 Bibliografía (594 obras · 439 con localizador)](docs/BIBLIOGRAFIA.md) ·
 [📊 Estado verificable](STATUS.md) ·
 [📦 Manifiesto](MANIFEST.md) ·
 [🗺️ Roadmap](ROADMAP.md) ·
@@ -75,9 +78,9 @@ específicas, desafíos del aula, diversidad, bienestar docente y evidencia comp
 
 ## 🎯 Qué es esto
 
-Un currículo **secuencial, basado en libros y orientado a evidencia**: 300 clases numeradas
-(001→300) en 25 partes, desde qué significa educar hasta cómo se forma a quien enseña. Cada clase
-es un documento de **3.700 a 4.100 palabras** bajo el estándar `clase-profunda`, con 22 secciones
+Un currículo **secuencial, basado en libros y orientado a evidencia**: 336 clases numeradas
+(001→336) en 28 partes, desde qué significa educar hasta cómo se forma a quien enseña. Cada clase
+es un documento de **3.800 a 4.300 palabras** bajo el estándar `clase-profunda`, con 22 secciones
 obligatorias que el CI verifica:
 
 - 🎯 **Propósito** anclado a una decisión profesional concreta, no a una definición.
@@ -100,18 +103,18 @@ obligatorias que el CI verifica:
 
 | Superficie | Cobertura |
 |---|---|
-| 📚 Currículo | 300/300 clases · 1.189.170 palabras · estándar `clase-profunda` de 22 secciones |
-| 📏 Profundidad | 3.826–4.178 palabras por clase (mediana 3.959), con piso por sección verificado en CI |
+| 📚 Currículo | 336/336 clases · 1.333.144 palabras · estándar `clase-profunda` de 22 secciones |
+| 📏 Profundidad | 3.793–4.326 palabras por clase (mediana 3.939), con piso por sección verificado en CI |
 | 🔬 Evidencia | cada clase declara su estado —`ROBUSTA` a `PRACTICA-PROFESIONAL`— y sus límites |
-| 🧩 Conceptos | 1.200 definiciones operacionales · glosario generado de 1.097 términos enlazados a su clase |
-| 📕 Bibliografía | 622 citas en clase sobre 451 obras distintas, con el lente que aporta cada una |
-| 🏫 Casos | 25 casos persistentes: cada parte trabaja las 12 clases sobre la misma realidad |
-| 🗺️ Diagramas | 325 mapas Mermaid: uno por clase y uno por parte |
-| 🏆 Evaluación | 300 evidencias de aprendizaje, 900 preguntas de comprobación, rúbrica maestra |
+| 🧩 Conceptos | 1.344 definiciones operacionales · glosario generado de 1.238 términos enlazados a su clase |
+| 📕 Bibliografía | 729 citas en clase y portada sobre 594 obras distintas, con el lente que aporta cada una |
+| 🏫 Casos | 28 casos persistentes: cada parte trabaja las 12 clases sobre la misma realidad |
+| 🗺️ Diagramas | 364 diagramas SVG: uno por clase y uno por parte, más los transversales |
+| 🏆 Evaluación | 336 evidencias de aprendizaje, 1.008 preguntas de comprobación, rúbrica maestra |
 | 🧭 Rutas por rol | 14 guías de carrera con día a día, ruta, credenciales y mitos del oficio |
-| 📖 Documentación | 17 documentos transversales, protocolo ético y guías de estudiante y formador |
+| 📖 Documentación | 20 documentos transversales, protocolo ético y guías de estudiante y formador |
 | 🧰 Actividades | banco de 72 actividades de aula, filtrables por edad, asignatura, modalidad y contexto |
-| 🖥️ Portal | sitio estático con buscador de las 300 clases, tema claro/oscuro y enlaces verificados |
+| 🖥️ Portal | sitio estático con buscador de las 336 clases, tema claro/oscuro y enlaces verificados |
 | 🏫 Capacitación | paquete exportable a LMS: HTML por lección, `manifiesto.json` y `programa.csv` |
 | 🔁 Reproducibilidad | todo lo publicado se regenera desde `manifests/`; el CI falla si difiere |
 | 🔧 Calidad | CI en Python 3.11–3.13, 4 validadores, 38 pruebas, markdownlint, gitleaks, zizmor y CodeQL |
@@ -135,17 +138,7 @@ obligatorias que el CI verifica:
 
 ## 🗺️ El recorrido en 6 etapas
 
-```mermaid
-flowchart LR
-    A["Etapa A · Fundamentos<br/>Partes 00–02"] --> B["Etapa B · Ciclo vital<br/>Partes 03–07"]
-    A --> C["Etapa C · Nucleo profesional<br/>Partes 08–13"]
-    B --> C
-    C --> D["Etapa D · Superior y liderazgo<br/>Partes 14–15"]
-    C --> F["Etapa F · Especializacion<br/>Partes 18–24"]
-    C --> E["Etapa E · Investigacion y formadores<br/>Partes 16–17"]
-    D --> E
-    F --> E
-```
+![Cómo se encadenan las etapas del programa](assets/diagramas/mapa-etapas.svg)
 
 | Etapa | Partes | Clases | Competencia que construye |
 |---|---:|---:|---|
@@ -154,9 +147,9 @@ flowchart LR
 | 🟣 **C · Núcleo profesional docente** | 08–13 | 72 | diseñar, enseñar, evaluar y gestionar un curso completo con evidencia |
 | 🟠 **D · Superior y liderazgo** | 14–15 | 24 | sostener la calidad del trabajo de otros, no solo del propio |
 | 🔴 **E · Investigación y formadores** | 16–17 | 24 | producir conocimiento defendible y formar a quienes enseñan |
-| 🟤 **F · Especialización y desafíos contemporáneos** | 18–24 | 84 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
+| 🟤 **F · Especialización y desafíos contemporáneos** | 18–27 | 120 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
 
-## 🗂️ Las 25 partes
+## 🗂️ Las 28 partes
 
 Cada parte tiene su **propio README** con narrativa, mapa, marco de referencia, riesgos
 característicos, lecturas y enlace a sus 12 clases.
@@ -188,8 +181,11 @@ característicos, lecturas y enlace a sus 12 clases.
 | 22 | Diversidad cultural, lingüística y territorial | 265–276 | Plan de pertinencia cultural y territorial | [📘 leer](curriculum/part-22-diversidad-cultural-linguistica-y-territorial/README.md) |
 | 23 | Bienestar, salud mental y sostenibilidad del oficio | 277–288 | Plan de bienestar escolar | [📘 leer](curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) |
 | 24 | Modelos educativos internacionales y evidencia comparada | 289–300 | Propuesta de adaptación fundamentada | [📘 leer](curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/README.md) |
+| 25 | Educación de personas jóvenes y adultas y contextos especiales | 301–312 | Plan de continuidad educativa para jóvenes y adultos | [📘 leer](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) |
+| 26 | Política, sociología y economía de la educación | 313–324 | Análisis de política con evidencia y costos | [📘 leer](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md) |
+| 27 | Ciudadanía, sostenibilidad y medios | 325–336 | Plan de formación ciudadana, sostenibilidad y medios | [📘 leer](curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md) |
 
-➡️ **[Ver el programa detallado con las 300 decisiones y evidencias](SYLLABUS.md)**
+➡️ **[Ver el programa detallado con las 336 decisiones y evidencias](SYLLABUS.md)**
 
 ## 🏢 El caso persistente
 
@@ -234,8 +230,8 @@ Este es el rasgo que ordena el programa: **ninguna clase afirma más de lo que p
 
 | 🧭 Recorrido práctico | Qué produce |
 |---|---|
-| 📥 **300 evidencias de aprendizaje** | Un producto profesional por clase, con rúbrica ponderada publicada antes |
-| 🏛️ **25 proyectos integradores** | Uno por parte: exige articular las 12 clases en un artefacto defendible |
+| 📥 **336 evidencias de aprendizaje** | Un producto profesional por clase, con rúbrica ponderada publicada antes |
+| 🏛️ **28 proyectos integradores** | Uno por parte: exige articular las 12 clases en un artefacto defendible |
 | 🎯 **5 proyectos mayores** | Portafolio, curso completo, plan de mejora, investigación y propuesta doctoral |
 | 🗂️ **8 casos profesionales** | Situaciones reales para resolver con el marco del programa |
 | 🧰 **10 laboratorios** | Decisión bajo presión: aula, currículo, evaluación, inclusión, tesis y tutor con IA |
@@ -285,9 +281,9 @@ conectividad o alta diversidad lingüística.
 El portal se genera desde el mismo Markdown del repositorio, así que **no puede desincronizarse**.
 Es autocontenido: sin cuentas, sin rastreadores y sin dependencias externas.
 
-- 🔎 **Buscador** de las 300 clases por título, parte y concepto, operable desde el navegador.
+- 🔎 **Buscador** de las 336 clases por título, parte y concepto, operable desde el navegador.
 - 🌗 **Tema claro, oscuro y según el sistema**, con la preferencia guardada localmente.
-- 🗺️ **Diagramas Mermaid** que degradan a texto legible si no cargan.
+- 🗺️ **Diagramas SVG** generados desde los manifiestos: sin JavaScript, sin recursos externos y con descripción para lectores de pantalla.
 - 🔗 **Enlaces internos verificados** en cada publicación: el build falla si uno se rompe.
 - 🖨️ **Markdown legible en papel**: toda página del portal existe también como documento fuente.
 
@@ -317,7 +313,7 @@ progresa y qué mitos lo rodean.
 | 📊 **[Especialista en evaluación](rutas/especialista-evaluacion.md)** | 00–02 · 09 · 11 · 16 · 17 | 108 | Argumento de validez con análisis de ítems |
 | 🤖 **[Especialista en IA educativa](rutas/especialista-ia-educativa.md)** | 00–02 · 09–11 · 13 · 16 | 120 | Tutor documentado con resguardo de datos |
 | 🔬 **[Investigador educativo](rutas/investigador-educativo.md)** | 00–02 · 11 · 16 · 17 | 84 | Investigación con ética y límites declarados |
-| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 300 | Formación docente con cambio de práctica medido |
+| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 336 | Formación docente con cambio de práctica medido |
 
 ➡️ **[Ver todas las rutas con su guía completa](rutas/README.md)** ·
 [Rutas por objetivo de aprendizaje](docs/RUTAS_DE_APRENDIZAJE.md)
@@ -374,7 +370,7 @@ python -m http.server 8000 --directory site
 **Regenerar el contenido desde los manifiestos:**
 
 ```bash
-python scripts/generar_clases.py         # 300 clases + 25 páginas de parte
+python scripts/generar_clases.py         # 336 clases + 28 páginas de parte
 python scripts/generar_indice.py         # STATUS, SYLLABUS, MANIFEST, FILE_INDEX, glosario y catálogo
 python scripts/generar_actividades.py     # banco de 72 actividades prácticas
 python scripts/generar_sitio.py          # portal estático en site/
@@ -430,7 +426,7 @@ El paquete exportable no duplica el contenido: lo deriva de la misma fuente.
 | `manifiesto.json` | Metadatos por módulo y lección para carga automatizada |
 | `programa.csv` | Tabla plana para carga manual o revisión administrativa |
 
-Cada lección conserva su código **`PED-001` a `PED-300`** para mantener la trazabilidad con la
+Cada lección conserva su código **`PED-001` a `PED-336`** para mantener la trazabilidad con la
 fuente: la evidencia de aprendizaje se carga como tarea, los criterios de logro como rúbrica y las
 preguntas de comprobación como cuestionario de cierre.
 
@@ -442,8 +438,8 @@ preguntas de comprobación como cuestionario de cierre.
 ## 📚 Sobre qué está construido
 
 El programa no cita para adornar: **cada clase declara de dos a tres obras y explica qué aporta
-cada una**. En total, **489 obras** sostienen las 300 clases y sus 25 partes con **622 citas** —**373 libros
-y artículos** de investigación y **116 fuentes institucionales o normativas**—. Todas están en un
+cada una**. En total, **594 obras** sostienen las 336 clases y sus 28 partes con **729 citas** —**459 libros
+y artículos** de investigación y **135 fuentes institucionales o normativas**—. Todas están en un
 índice generado desde la misma fuente que las clases, de modo que **ninguna obra citada puede
 quedar fuera del registro**, y el CI falla si alguna lo hace.
 
@@ -510,7 +506,7 @@ original: **ninguna obra se reproduce**, se cita para orientar la lectura direct
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial y completo** de 300 clases con 25 proyectos integradores;
+- 📚 un currículo **secuencial y completo** de 336 clases con 28 proyectos integradores;
 - 📐 un método donde **toda afirmación declara con qué evidencia se sostiene** y qué no sostiene;
 - 🧪 práctica **sin riesgo para nadie**: casos ficticios, datos sintéticos, escuela simulada;
 - 🇨🇱 normativa chilena tratada como **restricción de diseño**, no como advertencia final;
@@ -555,7 +551,7 @@ original: **ninguna obra se reproduce**, se cita para orientar la lectura direct
 
 ```text
 manifests/     fuente única de verdad: nada de curriculum/ se edita a mano
-curriculum/    25 partes · 300 clases generadas
+curriculum/    28 partes · 336 clases generadas
 rutas/         14 guías de carrera por rol
 actividades/   banco de 72 actividades de aula, generado desde manifests/
 docs/          metodología, guías, bibliografía, glosario, marcos y protocolos
@@ -591,7 +587,7 @@ generadores. Las obras citadas, normas y marcos pertenecen a sus titulares: el p
 
 **Diagnostica · decide · observa · defiende · corrige**
 
-[⬆️ Empezar por el índice de las 300 clases](SYLLABUS.md)
+[⬆️ Empezar por el índice de las 336 clases](SYLLABUS.md)
 
 **[Currículo](CURRICULUM.md)** · **[Rutas por rol](rutas/README.md)** ·
 **[Estado](STATUS.md)** · **[Índice de archivos](FILE_INDEX.md)** ·

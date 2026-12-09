@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Andamiaje"]
-    C --> A2["Ajuste"]
-    C --> A3["Desvanecimiento"]
-    C --> A4["Dependencia inducida"]
-    A1 & A2 & A3 & A4 --> D{{"determinar el criterio<br/>que activará el retiro<br/>de cada apoyo que<br/>ofreces"}}
-    D --> E["Evidencia de aprendizaje<br/>una secuencia con tres<br/>niveles de andamiaje y<br/>el criterio observable<br/>de retiro de cada uno"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Andamiaje, Ajuste, Desvanecimiento, Dependencia inducida](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Flujo de razonamiento: Concepto y niveles del currículum</title>
+<desc>Desde la situación educativa se consideran Currículum prescrito, Currículum enseñado, Currículum evaluado, Currículum oculto; se decide: determinar en qué nivel del currículum se está produciendo la brecha que observas en tus resultados; se produce la evidencia: un diagnóstico de una asignatura que compare los seis niveles del currículum con evidencia de cada uno; si no cumple el criterio de logro, se vuelve al inicio.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="879" height="559" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<rect x="270" y="24" width="340" height="56" rx="10" fill="#f4f6f9" stroke="#8a9bb0" stroke-width="1.5"/><text x="440" y="48" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Situación educativa</text><text x="440" y="65" text-anchor="middle" font-size="13" fill="#12233a">nivel · grupo · propósito</text>
+<path d="M440 80 C 440 112, 128 96, 128 128" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="34" y="128" width="188" height="60" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/><text x="128" y="162" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Currículum prescrito</text>
+<path d="M128 188 C 128 222, 440 208, 440 238" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M440 80 C 440 112, 336 96, 336 128" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="242" y="128" width="188" height="60" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/><text x="336" y="162" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Currículum enseñado</text>
+<path d="M336 188 C 336 222, 440 208, 440 238" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M440 80 C 440 112, 544 96, 544 128" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="450" y="128" width="188" height="60" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/><text x="544" y="162" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Currículum evaluado</text>
+<path d="M544 188 C 544 222, 440 208, 440 238" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M440 80 C 440 112, 752 96, 752 128" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="658" y="128" width="188" height="60" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/><text x="752" y="162" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Currículum oculto</text>
+<path d="M752 188 C 752 222, 440 208, 440 238" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<polygon points="196,239 684,239 700,282 684,325 196,325 180,282" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="440" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Decisión:</text><text x="440" y="286" text-anchor="middle" font-size="13" fill="#12233a">determinar en qué nivel del currículum se está produciendo la</text><text x="440" y="304" text-anchor="middle" font-size="13" fill="#12233a">brecha que observas en tus resultados</text>
+<path d="M440 325 L 440 354" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="180" y="354" width="520" height="88" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="386" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Evidencia de aprendizaje</text><text x="440" y="402" text-anchor="middle" font-size="13" fill="#12233a">un diagnóstico de una asignatura que compare los seis niveles del</text><text x="440" y="420" text-anchor="middle" font-size="13" fill="#12233a">currículum con evidencia de cada uno</text>
+<path d="M440 442 L 440 470" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<polygon points="306,471 574,471 590,504 574,537 306,537 290,504" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="440" y="500" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">¿Cumple el criterio</text><text x="440" y="517" text-anchor="middle" font-size="13" fill="#12233a">de logro?</text>
+<path d="M590 504 L 704 504" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="707" y="476" width="154" height="56" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="784" y="500" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Sí: archivar</text><text x="784" y="517" text-anchor="middle" font-size="13" fill="#12233a">y avanzar</text>
+<text x="647" y="496" text-anchor="middle" font-size="12" fill="#55657a">sí</text>
+<path d="M290 504 L 34 504 L 34 52 L 270 52" fill="none" stroke="#8a9bb0" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<text x="230" y="496" text-anchor="middle" font-size="12" fill="#55657a">no: revisar desde el contexto</text>
+</svg>

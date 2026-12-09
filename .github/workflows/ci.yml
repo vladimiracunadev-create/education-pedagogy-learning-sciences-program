@@ -69,7 +69,7 @@ jobs:
             echo "- Clases: **$(find curriculum -mindepth 3 -name README.md | wc -l)**"
             echo "- Palabras del currículo: **$(find curriculum -mindepth 3 -name README.md -exec cat {} + | wc -w)**"
             echo "- Documentos transversales: **$(find docs -maxdepth 1 -name '*.md' | wc -l)**"
-            echo "- Diagramas mermaid: **$(grep -rc '```mermaid' curriculum --include=README.md | awk -F: '{s+=$2} END {print s}')**"
+            echo "- Diagramas SVG: **$(find curriculum -name '*.svg' | wc -l)**"
           } >> "$GITHUB_STEP_SUMMARY"
 
   markdown:
@@ -119,11 +119,8 @@ jobs:
           test -f site/index.html
           test -f site/assets/estilos.css
           test -f site/assets/indice.js
-          test -f site/assets/diagramas.js
           test -f site/.nojekyll
 
-      # Los diagramas se comprueban aquí y no en el job de currículo porque es
-      # el HTML emitido, no el Markdown, el que debe llevar el bloque mermaid.
       - name: Verificar que las rutas por rol se publicaron
         run: |
           guias=$(find site/rutas -name '*.html' | wc -l)
@@ -131,11 +128,13 @@ jobs:
           test "$guias" -ge 15
           test -f site/rutas/index.html
 
-      - name: Verificar que los diagramas llegaron al HTML
+      - name: Verificar que los diagramas llegaron al sitio
         run: |
-          con_diagrama=$(grep -rl 'class="mermaid"' site --include='*.html' | wc -l)
-          echo "Páginas con diagrama: $con_diagrama"
-          test "$con_diagrama" -ge 234
+          clases=$(find curriculum -name flujo.svg | wc -l)
+          publicados=$(find site/curriculum -name flujo.svg | wc -l)
+          echo "Diagramas de clase: $clases · publicados: $publicados"
+          test "$publicados" -eq "$clases"
+          test -f site/assets/diagramas/portada.svg
 
   capacitacion:
     name: Paquete de capacitación

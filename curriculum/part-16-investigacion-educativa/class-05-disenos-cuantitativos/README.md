@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Validez interna"]
-    C --> A2["Amenaza a la validez"]
-    C --> A3["Asignación aleatoria"]
-    C --> A4["Diseño<br/>cuasiexperimental"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué diseño<br/>permite sostener la<br/>afirmación causal que tu<br/>pregunta exige"}}
-    D --> E["Evidencia de aprendizaje<br/>la justificación de un<br/>diseño cuantitativo con<br/>sus amenazas a la<br/>validez y los controles…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Validez interna, Amenaza a la validez, Asignación aleatoria, Diseño cuasiexperimental](flujo.svg)
 
 ## 📖 Desarrollo
 

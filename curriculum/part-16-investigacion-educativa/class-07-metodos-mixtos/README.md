@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Diseño mixto"]
-    C --> A2["Secuencia"]
-    C --> A3["Integración"]
-    C --> A4["Yuxtaposición"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué aporta la<br/>combinación de métodos<br/>que ninguno de los dos<br/>aportaría por separado"}}
-    D --> E["Evidencia de aprendizaje<br/>un diseño mixto con su<br/>justificación, su<br/>secuencia y el punto<br/>explícito de integración<br/>de los…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Diseño mixto, Secuencia, Integración, Yuxtaposición](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -7,7 +7,7 @@ para que ninguna cifra del repositorio se escriba a mano y quede desactualizada:
   STATUS.md      métricas verificables con el comando que las reproduce
   FILE_INDEX.md  índice completo de archivos con su propósito
   CURRICULUM.md  tabla de partes y etapas
-  catalog.json   catálogo legible por máquina de las 300 clases
+  catalog.json   catálogo legible por máquina de las clases
 
 Uso:
   python scripts/generar_indice.py
@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import diagramas  # noqa: E402
 from fuentes import es_institucional  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -142,7 +143,7 @@ coincidiendo con lo publicado.
 | Clases por parte | 12 |
 | Palabras en las {len(curriculo)} clases | {numero(sum(palabras))} |
 | Palabras por clase | {min(palabras)}–{max(palabras)} (mediana {sorted(palabras)[len(palabras) // 2]}) |
-| Diagramas mermaid | {len(paginas) + len(packs)} (uno por clase y uno por parte) |
+| Diagramas SVG | {len(paginas) + len(packs)} (uno por clase y uno por parte) |
 | Conceptos con definición operacional | {numero(conceptos)} |
 | Decisiones profesionales habilitadas | {len(curriculo)} (una por clase) |
 | Evidencias de aprendizaje definidas | {len(curriculo)} |
@@ -198,7 +199,7 @@ python -m unittest discover -s tests -v
 # --------------------------------------------------------------------------- #
 
 DESCRIPCIONES = {
-    "curriculum": "las 25 partes y sus 300 clases, generadas desde `manifests/`",
+    "curriculum": "las partes y sus clases, generadas desde `manifests/`",
     "manifests": "fuente única de verdad del currículo: nada se edita a mano en `curriculum/`",
     "docs": "documentos transversales: metodología, guías, bibliografía, marcos y protocolos",
     "rutas": "guías de carrera por rol: qué es, día a día, ruta en el programa y credenciales",
@@ -234,7 +235,7 @@ def construir_indice(curriculo, packs) -> str:
     ]
     proposito_raiz = {
         "README.md": "presentación del programa y punto de entrada",
-        "CURRICULUM.md": "las 25 partes y las 300 clases en una tabla",
+        "CURRICULUM.md": "las partes y las clases en una tabla",
         "SYLLABUS.md": "programa detallado con decisiones y evidencias por clase",
         "STATUS.md": "cifras verificables del estado del repositorio",
         "ROADMAP.md": "etapas de dominio y condiciones para avanzar",
@@ -322,7 +323,7 @@ def construir_manifiesto(curriculo, packs, clases) -> str:
         ("Señales observables exigidas", len(curriculo) * 3),
         ("Obras distintas citadas en clase", len(obras)),
         ("Citas bibliográficas en clase", sum(len(c["lecturas"]) for c in clases.values())),
-        ("Diagramas mermaid", len(paginas) + len(packs)),
+        ("Diagramas SVG", len(paginas) + len(packs)),
         ("Preguntas de comprobación", len(curriculo) * 3),
         ("Evidencias de aprendizaje", len(curriculo)),
         ("Proyectos integradores de parte", len(packs)),
@@ -667,7 +668,7 @@ def construir_syllabus(curriculo, packs, clases, etapas) -> str:
     bloques = [
         "# Programa detallado",
         "",
-        "Las 300 clases con lo que cada una habilita, la evidencia que exige y el estado de la "
+        f"Las {len(curriculo)} clases con lo que cada una habilita, la evidencia que exige y el estado de la "
         "evidencia que la sostiene. Se genera con `python scripts/generar_indice.py`; la fuente "
         "es `manifests/`.",
         "",
@@ -725,6 +726,18 @@ def main() -> int:
             construir_catalogo(curriculo, packs, clases, etapas),
             ensure_ascii=False, indent=1) + "\n",
     }
+    transversales = leer("diagramas.json")
+    activos = RAIZ / "assets" / "diagramas"
+    actividades = sum(
+        len(json.loads(a.read_text(encoding="utf-8")))
+        for a in (MANIFIESTOS / "pedagogia").glob("actividades-*.json"))
+    salidas[activos / "portada.svg"] = diagramas.portada(
+        "Pedagogía, Docencia y Ciencias del Aprendizaje", len(packs), len(curriculo),
+        actividades, etapas)
+    salidas[activos / "mapa-etapas.svg"] = diagramas.grafo(
+        transversales["mapa_etapas"], "Cómo se encadenan las etapas del programa")
+    salidas[activos / "arquitectura.svg"] = diagramas.grafo(
+        transversales["arquitectura"], "Arquitectura del repositorio")
 
     if args.check:
         desviados = [r.name for r, c in salidas.items()
@@ -736,6 +749,7 @@ def main() -> int:
         return 0
 
     for ruta, contenido in salidas.items():
+        ruta.parent.mkdir(parents=True, exist_ok=True)
         ruta.write_text(contenido, encoding="utf-8", newline="\n")
     print("OK: STATUS, SYLLABUS, MANIFEST, FILE_INDEX, GLOSARIO, CURRICULUM, OBRAS_CITADAS y catalog.json regenerados.")
     return 0

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 530" width="804" height="530" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 24: Modelos educativos internacionales y evidencia comparada</title>
+<desc>Sistema observado → Mecanismo declarado; Sistema observado → Contexto que lo sostiene; Mecanismo declarado → Condición de transferencia; Contexto que lo sostiene → Condición de transferencia; Pruebas internacionales → Que permiten afirmar; Que permiten afirmar → Condición de transferencia; Condición de transferencia → Propuesta de adaptación; Propuesta de adaptación → Lo que se descarta y por que</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="529" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M287 86 C 287 109, 172 109, 172 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 86 C 287 109, 402 109, 402 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M172 190 C 172 213, 402 213, 402 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 402 213, 402 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 86 C 517 109, 632 109, 632 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 190 C 632 213, 402 213, 402 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 294 C 402 317, 402 317, 402 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 398 C 402 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="183" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Sistema observado</text>
+<rect x="68" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Mecanismo declarado</text>
+<rect x="298" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Contexto que lo sostiene</text>
+<rect x="298" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="261" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Condición de</text><text x="402" y="278" text-anchor="middle" font-size="13" fill="#12233a">transferencia</text>
+<rect x="413" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="517" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Pruebas internacionales</text>
+<rect x="528" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Que permiten afirmar</text>
+<rect x="298" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Propuesta de adaptación</text>
+<rect x="298" y="444" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="469" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Lo que se descarta</text><text x="402" y="486" text-anchor="middle" font-size="13" fill="#12233a">y por que</text>
+</svg>

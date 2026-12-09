@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 736" width="804" height="736" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 18: Alfabetización inicial y ciencia de la lectura</title>
+<desc>Lenguaje oral vocabulario y conocimiento → Comprensión lectora; Conciencia fonológica → Decodificación; Decodificación → Fluidez; Fluidez → Comprensión lectora; Comprensión lectora → Alfabetización disciplinar; Evaluación por componentes → Intervención por niveles; Intervención por niveles → Decodificación; Intervención por niveles → Fluidez; Intervención por niveles → Comprensión lectora</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="735" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M172 103 C 172 145, 264 145, 264 186 L 264 186 C 264 247, 241 247, 241 308 L 241 308 C 241 368, 264 368, 264 428 L 264 428 C 264 470, 402 470, 402 512" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 103 C 402 145, 310 145, 310 186 L 310 186 C 310 228, 379 228, 379 270" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M379 345 C 379 368, 402 368, 402 391" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 466 C 402 489, 402 489, 402 512" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 587 C 402 610, 402 610, 402 633" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 103 C 632 126, 448 126, 448 149" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M448 224 C 448 247, 379 247, 379 270" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M448 224 C 448 266, 517 266, 517 308 L 517 308 C 517 349, 402 349, 402 391" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M448 224 C 448 266, 563 266, 563 308 L 563 308 C 563 368, 540 368, 540 428 L 540 428 C 540 470, 402 470, 402 512" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="68" y="28" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="53" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Lenguaje oral</text><text x="172" y="70" text-anchor="middle" font-size="13" fill="#12233a">vocabulario y</text><text x="172" y="87" text-anchor="middle" font-size="13" fill="#12233a">conocimiento</text>
+<rect x="298" y="512" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="554" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Comprensión lectora</text>
+<rect x="298" y="28" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="70" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Conciencia fonológica</text>
+<rect x="275" y="270" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="379" y="312" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Decodificación</text>
+<rect x="298" y="391" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="433" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Fluidez</text>
+<rect x="298" y="633" width="208" height="75" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="666" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Alfabetización</text><text x="402" y="684" text-anchor="middle" font-size="13" fill="#12233a">disciplinar</text>
+<rect x="528" y="28" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Evaluación por</text><text x="632" y="78" text-anchor="middle" font-size="13" fill="#12233a">componentes</text>
+<rect x="344" y="149" width="208" height="75" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="448" y="191" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Intervención por niveles</text>
+</svg>

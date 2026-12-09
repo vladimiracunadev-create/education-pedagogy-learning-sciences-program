@@ -2698,5 +2698,329 @@
     "global_class": 300,
     "title": "Proyecto integrador: propuesta de adaptación fundamentada",
     "slug": "class-12-proyecto-integrador"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 1,
+    "global_class": 301,
+    "title": "La EPJA como modalidad: norma, vías y población",
+    "slug": "class-01-la-epja-como-modalidad-norma-vias-y-poblacion"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 2,
+    "global_class": 302,
+    "title": "Trayectorias interrumpidas y reingreso",
+    "slug": "class-02-trayectorias-interrumpidas-y-reingreso"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 3,
+    "global_class": 303,
+    "title": "Vínculo, pertenencia y bienestar en la EPJA",
+    "slug": "class-03-vinculo-pertenencia-y-bienestar-en-la-epja"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 4,
+    "global_class": 304,
+    "title": "Jóvenes que trabajan o cuidan",
+    "slug": "class-04-jovenes-que-trabajan-o-cuidan"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 5,
+    "global_class": 305,
+    "title": "Alfabetización de personas adultas",
+    "slug": "class-05-alfabetizacion-de-personas-adultas"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 6,
+    "global_class": 306,
+    "title": "Numeracidad adulta",
+    "slug": "class-06-numeracidad-adulta"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 7,
+    "global_class": 307,
+    "title": "Reconocimiento de aprendizajes previos",
+    "slug": "class-07-reconocimiento-de-aprendizajes-previos"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 8,
+    "global_class": 308,
+    "title": "Planificación modular en EPJA",
+    "slug": "class-08-planificacion-modular-en-epja"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 9,
+    "global_class": 309,
+    "title": "Evaluación, promoción y certificación en EPJA",
+    "slug": "class-09-evaluacion-promocion-y-certificacion-en-epja"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 10,
+    "global_class": 310,
+    "title": "Educación en contextos de encierro",
+    "slug": "class-10-educacion-en-contextos-de-encierro"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 11,
+    "global_class": 311,
+    "title": "Aulas hospitalarias y atención domiciliaria",
+    "slug": "class-11-aulas-hospitalarias-y-atencion-domiciliaria"
+  },
+  {
+    "part": 25,
+    "part_title": "Educación de personas jóvenes y adultas y contextos especiales",
+    "part_slug": "part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales",
+    "class": 12,
+    "global_class": 312,
+    "title": "Proyecto integrador: plan de una jornada EPJA que sostiene trayectorias",
+    "slug": "class-12-proyecto-integrador"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 1,
+    "global_class": 313,
+    "title": "Reproducción, capital cultural y trayectorias",
+    "slug": "class-01-reproduccion-capital-cultural-y-trayectorias"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 2,
+    "global_class": 314,
+    "title": "Ciclo de las políticas educativas e implementación",
+    "slug": "class-02-ciclo-de-las-politicas-educativas-e-implementacion"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 3,
+    "global_class": 315,
+    "title": "Gobernanza y aseguramiento de la calidad en Chile",
+    "slug": "class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 4,
+    "global_class": 316,
+    "title": "Financiamiento del sistema: fórmulas e incentivos",
+    "slug": "class-04-financiamiento-del-sistema-formulas-e-incentivos"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 5,
+    "global_class": 317,
+    "title": "Capital humano y señalización: cuánto vale estudiar",
+    "slug": "class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 6,
+    "global_class": 318,
+    "title": "Mercado, elección escolar y segregación",
+    "slug": "class-06-mercado-eleccion-escolar-y-segregacion"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 7,
+    "global_class": 319,
+    "title": "Rendición de cuentas y sus efectos",
+    "slug": "class-07-rendicion-de-cuentas-y-sus-efectos"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 8,
+    "global_class": 320,
+    "title": "Carrera y desarrollo profesional docente",
+    "slug": "class-08-carrera-y-desarrollo-profesional-docente"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 9,
+    "global_class": 321,
+    "title": "Derechos y deberes laborales docentes",
+    "slug": "class-09-derechos-y-deberes-laborales-docentes"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 10,
+    "global_class": 322,
+    "title": "Participación y actores de la política escolar",
+    "slug": "class-10-participacion-y-actores-de-la-politica-escolar"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 11,
+    "global_class": 323,
+    "title": "Evidencia y costo-efectividad en la política",
+    "slug": "class-11-evidencia-y-costo-efectividad-en-la-politica"
+  },
+  {
+    "part": 26,
+    "part_title": "Política, sociología y economía de la educación",
+    "part_slug": "part-26-politica-sociologia-y-economia-de-la-educacion",
+    "class": 12,
+    "global_class": 324,
+    "title": "Proyecto integrador: informe de decisión de política",
+    "slug": "class-12-proyecto-integrador"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 1,
+    "global_class": 325,
+    "title": "Formación ciudadana y su marco chileno",
+    "slug": "class-01-formacion-ciudadana-y-su-marco-chileno"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 2,
+    "global_class": 326,
+    "title": "Discusión de temas controversiales",
+    "slug": "class-02-discusion-de-temas-controversiales"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 3,
+    "global_class": 327,
+    "title": "Participación y democracia escolar",
+    "slug": "class-03-participacion-y-democracia-escolar"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 4,
+    "global_class": 328,
+    "title": "Educación para el desarrollo sostenible",
+    "slug": "class-04-educacion-para-el-desarrollo-sostenible"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 5,
+    "global_class": 329,
+    "title": "Cambio climático y ecoansiedad",
+    "slug": "class-05-cambio-climatico-y-ecoansiedad"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 6,
+    "global_class": 330,
+    "title": "Alfabetización mediática e informacional",
+    "slug": "class-06-alfabetizacion-mediatica-e-informacional"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 7,
+    "global_class": 331,
+    "title": "Desinformación y verificación",
+    "slug": "class-07-desinformacion-y-verificacion"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 8,
+    "global_class": 332,
+    "title": "Educación financiera",
+    "slug": "class-08-educacion-financiera"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 9,
+    "global_class": 333,
+    "title": "Género y equidad en el aula",
+    "slug": "class-09-genero-y-equidad-en-el-aula"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 10,
+    "global_class": 334,
+    "title": "Derechos humanos y memoria",
+    "slug": "class-10-derechos-humanos-y-memoria"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 11,
+    "global_class": 335,
+    "title": "Acción comunitaria con estudiantes",
+    "slug": "class-11-accion-comunitaria-con-estudiantes"
+  },
+  {
+    "part": 27,
+    "part_title": "Ciudadanía, sostenibilidad y medios",
+    "part_slug": "part-27-ciudadania-sostenibilidad-y-medios",
+    "class": 12,
+    "global_class": 336,
+    "title": "Proyecto integrador: plan anual de ciudadanía, sostenibilidad y medios",
+    "slug": "class-12-proyecto-integrador"
   }
 ]

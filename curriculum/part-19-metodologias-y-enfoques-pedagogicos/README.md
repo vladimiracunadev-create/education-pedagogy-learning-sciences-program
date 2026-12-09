@@ -36,20 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OBJ["Objetivo de aprendizaje"] --> CRIT["Criterios de eleccion"]
-    PREV["Conocimiento previo"] --> CRIT
-    CONT["Tipo de contenido"] --> CRIT
-    CRIT --> EXPL["Instruccion explicita"]
-    CRIT --> IND["Indagacion guiada"]
-    CRIT --> TRAD["Tradiciones activas<br/>Montessori · Freinet · Reggio"]
-    CRIT --> ABX["Aprendizaje basado en<br/>proyectos · problemas · servicio"]
-    EXPL --> VER["Plan de verificacion"]
-    IND --> VER
-    TRAD --> VER
-    ABX --> VER
-```
+![Mapa de la parte 19: Metodologías y enfoques pedagógicos](mapa.svg)
 
 ## 🧠 Marco de referencia
 

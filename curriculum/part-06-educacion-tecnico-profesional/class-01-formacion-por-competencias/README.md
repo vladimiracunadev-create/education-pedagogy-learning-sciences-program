@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Competencia"]
-    C --> A2["Estándar de desempeño"]
-    C --> A3["Evidencia de<br/>competencia"]
-    C --> A4["Condición de ejecución"]
-    A1 & A2 & A3 & A4 --> D{{"determinar el estándar<br/>de desempeño que hará<br/>observable la<br/>competencia que<br/>declaraste"}}
-    D --> E["Evidencia de aprendizaje<br/>tres competencias<br/>reescritas con su<br/>estándar de desempeño,<br/>sus evidencias y sus<br/>condiciones de…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Competencia, Estándar de desempeño, Evidencia de competencia, Condición de ejecución](flujo.svg)
 
 ## 📖 Desarrollo
 

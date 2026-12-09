@@ -14,14 +14,16 @@ import re
 import subprocess
 import sys
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 MANIFIESTOS = RAIZ / "manifests"
 CURRICULO = RAIZ / "curriculum"
 
-PARTES = 25
-CLASES = 300
+_DECLARADO = json.loads((MANIFIESTOS / "curriculum.json").read_text(encoding="utf-8"))
+PARTES = len({c["part"] for c in _DECLARADO})
+CLASES = len(_DECLARADO)
 CLASES_POR_PARTE = 12
 
 
@@ -46,13 +48,14 @@ class PruebaManifiestos(unittest.TestCase):
         cls.clases = cargar_clases()
         cls.marco = leer_json(MANIFIESTOS / "pedagogia" / "marco.json")
 
-    def test_hay_300_clases_declaradas(self) -> None:
-        self.assertEqual(len(self.curriculo), CLASES)
+    def test_las_clases_declaradas_no_disminuyen(self) -> None:
+        self.assertGreaterEqual(len(self.curriculo), 300)
+        self.assertEqual(len(self.clases), len(self.curriculo))
 
     def test_numeracion_global_correlativa(self) -> None:
         self.assertEqual([c["global_class"] for c in self.curriculo], list(range(1, CLASES + 1)))
 
-    def test_hay_25_partes_con_12_clases(self) -> None:
+    def test_cada_parte_tiene_12_clases(self) -> None:
         partes: dict[int, int] = {}
         for clase in self.curriculo:
             partes[clase["part"]] = partes.get(clase["part"], 0) + 1
@@ -108,7 +111,7 @@ class PruebaCurriculoPublicado(unittest.TestCase):
         cls.paginas = sorted(CURRICULO.glob("part-*/class-*/README.md"))
         cls.partes = sorted(p for p in CURRICULO.glob("part-*") if p.is_dir())
 
-    def test_hay_300_paginas_de_clase(self) -> None:
+    def test_hay_una_pagina_por_clase(self) -> None:
         self.assertEqual(len(self.paginas), CLASES)
 
     def test_cada_parte_tiene_readme(self) -> None:
@@ -137,7 +140,8 @@ class PruebaCurriculoPublicado(unittest.TestCase):
     def test_cada_clase_tiene_diagrama(self) -> None:
         for pagina in self.paginas:
             with self.subTest(clase=pagina.parent.name):
-                self.assertIn("```mermaid", pagina.read_text(encoding="utf-8"))
+                self.assertIn("](flujo.svg)", pagina.read_text(encoding="utf-8"))
+                ET.fromstring(pagina.with_name("flujo.svg").read_text(encoding="utf-8"))
 
     def test_profundidad_minima(self) -> None:
         # Estándar `clase-profunda`: por debajo de 2.500 palabras la clase perdió

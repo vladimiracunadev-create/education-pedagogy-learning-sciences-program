@@ -9,7 +9,7 @@
 | [`CHANGELOG.md`](CHANGELOG.md) | historial de versiones |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | normas de convivencia del proyecto |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | cómo contribuir y qué exige una contribución |
-| [`CURRICULUM.md`](CURRICULUM.md) | las 25 partes y las 300 clases en una tabla |
+| [`CURRICULUM.md`](CURRICULUM.md) | las partes y las clases en una tabla |
 | [`FILE_INDEX.md`](FILE_INDEX.md) | este índice |
 | [`LICENSE`](LICENSE) | licencia MIT del código |
 | [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) | licencia CC BY-NC-SA 4.0 del contenido educativo |
@@ -33,17 +33,17 @@
 | `books/` | 1 | guía de lectura del programa |
 | `cases/` | 9 | casos profesionales para resolver con el marco del programa |
 | `chile-education-system/` | 9 | marco institucional y normativo chileno |
-| `curriculum/` | 325 | las 25 partes y sus 300 clases, generadas desde `manifests/` |
+| `curriculum/` | 728 | las partes y sus clases, generadas desde `manifests/` |
 | `datasets/` | 2 | datos sintéticos para practicar análisis |
 | `docs/` | 20 | documentos transversales: metodología, guías, bibliografía, marcos y protocolos |
 | `international-education/` | 1 | comparación internacional de sistemas educativos |
 | `labs/` | 13 | laboratorios y simuladores de práctica |
-| `manifests/` | 37 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
+| `manifests/` | 42 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
 | `notebooks/` | 1 | actividades analíticas reproducibles |
 | `papers/` | 1 | plantilla de revisión crítica de artículos |
 | `projects/` | 6 | proyectos integradores mayores del programa |
 | `rutas/` | 15 | guías de carrera por rol: qué es, día a día, ruta en el programa y credenciales |
-| `scripts/` | 10 | generadores y validadores; todo lo publicado se reconstruye con ellos |
+| `scripts/` | 11 | generadores y validadores; todo lo publicado se reconstruye con ellos |
 | `sources/` | 2 | registro de fuentes: cada obra citada con su ISBN-13, su DOI o su URL oficial |
 | `templates/` | 5 | plantillas de trabajo reutilizables |
 | `tests/` | 2 | pruebas estructurales del repositorio |
@@ -475,6 +475,57 @@
 - `298` [Escuela Nueva de Colombia y modelos de bajo costo](curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-10-escuela-nueva-de-colombia-y-modelos-de-bajo-costo/README.md)
 - `299` [Chile en perspectiva comparada](curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-11-chile-en-perspectiva-comparada/README.md)
 - `300` [Proyecto integrador: propuesta de adaptación fundamentada](curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-12-proyecto-integrador/README.md)
+
+### Parte 25 — Educación de personas jóvenes y adultas y contextos especiales
+
+[README de la parte](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) · clases 301–312
+
+- `301` [La EPJA como modalidad: norma, vías y población](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md)
+- `302` [Trayectorias interrumpidas y reingreso](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md)
+- `303` [Vínculo, pertenencia y bienestar en la EPJA](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md)
+- `304` [Jóvenes que trabajan o cuidan](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md)
+- `305` [Alfabetización de personas adultas](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md)
+- `306` [Numeracidad adulta](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md)
+- `307` [Reconocimiento de aprendizajes previos](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md)
+- `308` [Planificación modular en EPJA](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md)
+- `309` [Evaluación, promoción y certificación en EPJA](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md)
+- `310` [Educación en contextos de encierro](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md)
+- `311` [Aulas hospitalarias y atención domiciliaria](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md)
+- `312` [Proyecto integrador: plan de una jornada EPJA que sostiene trayectorias](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md)
+
+### Parte 26 — Política, sociología y economía de la educación
+
+[README de la parte](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md) · clases 313–324
+
+- `313` [Reproducción, capital cultural y trayectorias](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md)
+- `314` [Ciclo de las políticas educativas e implementación](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md)
+- `315` [Gobernanza y aseguramiento de la calidad en Chile](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md)
+- `316` [Financiamiento del sistema: fórmulas e incentivos](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md)
+- `317` [Capital humano y señalización: cuánto vale estudiar](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md)
+- `318` [Mercado, elección escolar y segregación](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md)
+- `319` [Rendición de cuentas y sus efectos](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md)
+- `320` [Carrera y desarrollo profesional docente](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md)
+- `321` [Derechos y deberes laborales docentes](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md)
+- `322` [Participación y actores de la política escolar](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md)
+- `323` [Evidencia y costo-efectividad en la política](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md)
+- `324` [Proyecto integrador: informe de decisión de política](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md)
+
+### Parte 27 — Ciudadanía, sostenibilidad y medios
+
+[README de la parte](curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md) · clases 325–336
+
+- `325` [Formación ciudadana y su marco chileno](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md)
+- `326` [Discusión de temas controversiales](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md)
+- `327` [Participación y democracia escolar](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md)
+- `328` [Educación para el desarrollo sostenible](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md)
+- `329` [Cambio climático y ecoansiedad](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md)
+- `330` [Alfabetización mediática e informacional](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md)
+- `331` [Desinformación y verificación](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md)
+- `332` [Educación financiera](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md)
+- `333` [Género y equidad en el aula](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md)
+- `334` [Derechos humanos y memoria](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md)
+- `335` [Acción comunitaria con estudiantes](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md)
+- `336` [Proyecto integrador: plan anual de ciudadanía, sostenibilidad y medios](curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md)
 
 ## Documentos transversales
 

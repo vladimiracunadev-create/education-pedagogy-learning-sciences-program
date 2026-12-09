@@ -1,0 +1,706 @@
+[
+  {
+    "n": 301,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "qué hace de la educación de personas jóvenes y adultas una modalidad y no una escuela comprimida",
+    "proposito": "Reconocer el marco vigente y las vías de la EPJA chilena, para orientar a cada persona hacia la que efectivamente le sirve.",
+    "decision": "determinar qué vía de la modalidad corresponde a cada persona que consulta y con qué efectos",
+    "entregable": "una ficha de orientación con vía recomendada, efectos de la certificación y norma verificada",
+    "conceptos": [
+      [
+        "Modalidad educativa",
+        "opción organizativa y curricular de la educación regular que responde a requerimientos específicos de aprendizaje"
+      ],
+      [
+        "Vía regular de adultos",
+        "estudio por niveles en un establecimiento reconocido, con asistencia, evaluación y certificación propias"
+      ],
+      [
+        "Vía flexible",
+        "plan semipresencial impartido por una entidad ejecutora autorizada, con exámenes según calendario oficial"
+      ],
+      [
+        "Validación de estudios",
+        "certificación mediante exámenes, sin cursar el nivel, con efectos que dependen de su finalidad"
+      ]
+    ],
+    "desarrollo": "La Ley General de Educación define la educación de adultos como una modalidad para quienes desean iniciar o completar estudios, estructurada en básica y media, presencial o mediante planes flexibles semipresenciales. Las bases curriculares propias, aprobadas por el Decreto Supremo 10 y modificadas por el Decreto 136, distinguen formación general, instrumental y diferenciada, y se implementan gradualmente. La consecuencia pedagógica es directa: planificar la jornada vespertina reduciendo el programa diurno ignora que el currículo, el tiempo escolar y la población son otros, y que la persona suele compatibilizar el estudio con trabajo y responsabilidades de la vida adulta.",
+    "practica": "La orientación parte por tres preguntas antes de matricular: para qué necesita la certificación, cuánto tiempo real tiene cada semana y qué estudios puede acreditar con documentos. Con esas respuestas se contrasta cada vía: regular, flexible o validación. La diferencia más costosa de omitir es el efecto del certificado, porque la validación orientada a fines laborales no habilita para continuar estudios superiores ni otorga licencia de educación media. La ficha registra vía propuesta, requisitos, fechas de inscripción, norma consultada con fecha de revisión y la alternativa si la persona no puede sostener la vía elegida.",
+    "limites": "La norma ordena las vías y no dice cuál conviene a una persona concreta. Los requisitos de edad, las fechas y las condiciones de cada convocatoria cambian y las fuentes divulgativas no siempre coinciden, de modo que la verificación en el sitio oficial no es opcional. Además, el calendario de implementación de las bases nuevas hace convivir niveles con currículos distintos. Una ficha bien llenada tampoco asegura continuidad: las razones para persistir dependen del apoyo, el horario y el clima, que la orientación inicial solo alcanza a anticipar.",
+    "errores": [
+      "Presentar la validación para fines laborales como equivalente a la licencia que permite seguir estudiando.",
+      "Planificar la jornada de adultos copiando el programa diurno con menos horas por asignatura."
+    ],
+    "criterios": [
+      "la ficha distingue la vía propuesta de los efectos de su certificado;",
+      "cada dato normativo registra fuente oficial y fecha de consulta;"
+    ],
+    "preguntas": [
+      "¿Qué efecto del certificado desconoce hoy quien se matricula contigo?",
+      "¿Qué parte de tu planificación vespertina proviene de la jornada diurna?",
+      "¿Cuándo verificaste por última vez los requisitos que informas?"
+    ],
+    "lecturas": [
+      [
+        "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente).",
+        "la definición de la modalidad, sus niveles y la posibilidad de planes flexibles."
+      ],
+      [
+        "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+        "la estructura curricular propia, el tiempo escolar y la organización por niveles."
+      ],
+      [
+        "Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40.",
+        "qué buscan y qué sostiene a estudiantes chilenos de la modalidad regular."
+      ]
+    ],
+    "inclusion": "La modalidad reúne desde adolescentes expulsados recientemente del sistema hasta personas mayores y migrantes con estudios sin reconocimiento. Una orientación única, escrita y rápida deja fuera a quien lee con dificultad o no domina los trámites, y exige explicación oral y apoyo para reunir documentos.",
+    "reto": "Construye la ficha para tres personas reales o verosímiles con propósitos distintos y verifica cada requisito en fuente oficial.",
+    "conexion": "Abre la parte 25. Presupone la andragogía de la parte 07, clases 85 a 96, y prepara el diagnóstico de la clase 302."
+  },
+  {
+    "n": 302,
+    "evidencia": "CONSISTENTE",
+    "foco": "por qué la salida del sistema escolar suele ser un proceso largo y no una decisión de un día",
+    "proposito": "Reconstruir la trayectoria de quien dejó de estudiar para diseñar un reingreso que responda a lo que produjo la salida.",
+    "decision": "determinar qué condición que produjo la salida sigue activa y qué respuesta de reingreso exige",
+    "entregable": "una cronología de trayectoria con condiciones activas y un plan de las primeras seis semanas",
+    "conceptos": [
+      [
+        "Escolaridad discontinua",
+        "recorrido escolar con salidas, repeticiones o pausas que se aparta de la secuencia teórica por grados"
+      ],
+      [
+        "Desvinculación progresiva",
+        "alejamiento gradual visible en inasistencia, baja participación y fracaso antes de la salida formal"
+      ],
+      [
+        "Factor de expulsión",
+        "condición escolar o social que empuja fuera aunque la persona quiera seguir estudiando"
+      ],
+      [
+        "Recompromiso educativo",
+        "fase que reconstruye la relación con el estudio antes de exigir el avance curricular completo"
+      ]
+    ],
+    "desarrollo": "La investigación sobre abandono, resumida por Rumberger, muestra que rara vez hay una causa única: se acumulan fracaso, inasistencia, conflictos, trabajo, maternidad, salud y condiciones familiares durante años. En Chile, un estudio de caso en Cerro Navia indagó además factores internos de la escuela. Por eso el reingreso fracasa cuando devuelve a la persona a las mismas condiciones que la sacaron. El Decreto 50 creó una modalidad de reingreso para niños y jóvenes de 12 a 21 años fuera del sistema, organizada en programas de recompromiso y de reingreso escolar, con equipo multidisciplinario. No reemplaza a la EPJA: atiende otra puerta de entrada.",
+    "practica": "La entrevista de ingreso reconstruye la cronología con la persona, sin interrogatorio: cuándo cambió su asistencia, qué ocurrió entonces, qué intentó y quién ayudó. Cada hecho se marca como resuelto, activo o desconocido. Las condiciones activas definen el plan de las primeras seis semanas, con una tarea alcanzable la primera semana, un adulto de referencia, un horario compatible y una regla clara para volver después de faltar. Antes de matricular se revisa si corresponde la modalidad de reingreso, la EPJA o la educación regular, según edad, tiempo fuera y estudios aprobados, verificando la norma vigente.",
+    "limites": "La evidencia sobre predictores de abandono es mayoritariamente correlacional y no permite anticipar qué ocurrirá con una persona concreta. Los relatos retrospectivos reordenan los hechos y pueden omitir lo que avergüenza, como violencia o consumo. Muchas condiciones activas exceden a la escuela, y la oferta de establecimientos con modalidad de reingreso no está disponible en todos los territorios. Además, el financiamiento específico de esa modalidad ha estado en discusión legislativa, de modo que su alcance real debe comprobarse antes de ofrecerla como alternativa a una familia.",
+    "errores": [
+      "Atribuir la salida a falta de interés sin reconstruir lo que ocurrió antes de ella.",
+      "Exigir la primera semana el mismo ritmo que la persona no pudo sostener antes de irse."
+    ],
+    "criterios": [
+      "la cronología distingue condiciones resueltas, activas y desconocidas;",
+      "cada condición activa tiene respuesta, responsable o derivación declarada;"
+    ],
+    "preguntas": [
+      "¿Qué condición de tu establecimiento contribuyó a que alguien se fuera?",
+      "¿Qué sabe hoy tu equipo de quienes dejaron de venir este año?",
+      "¿Qué ocurre la primera vez que quien reingresó vuelve a faltar?"
+    ],
+    "lecturas": [
+      [
+        "Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press.",
+        "el abandono como proceso acumulativo con causas personales e institucionales."
+      ],
+      [
+        "Espinoza, O., Castillo, D., González, L. E., Loyola, J. & Santa Cruz, E. (2014). *Deserción escolar en Chile: un estudio de caso en relación con factores intraescolares*. Educación y Educadores, 17(1).",
+        "factores intraescolares observados en un territorio chileno concreto."
+      ],
+      [
+        "Ministerio de Educación de Chile. *Decreto 50, crea la modalidad educativa de reingreso* (edición vigente).",
+        "población, programas y exigencias de la modalidad de reingreso."
+      ]
+    ],
+    "inclusion": "La salida no se distribuye al azar: pesa más en hogares pobres, en estudiantes con barreras de aprendizaje no atendidas y en madres adolescentes. La ley impide que embarazo o maternidad obstaculicen el ingreso y la permanencia, y el plan de reingreso debe hacerlo efectivo.",
+    "reto": "Reconstruye dos trayectorias con consentimiento y reserva, y contrasta qué condiciones activas tu plan actual no atiende.",
+    "conexion": "Continúa la clase 301 y abre el trabajo sobre vínculo de la clase 303; se relaciona con la clase 33."
+  },
+  {
+    "n": 303,
+    "evidencia": "CONSISTENTE",
+    "foco": "cuándo la relación con la persona sostiene la permanencia y cuándo se vuelve paternalismo",
+    "proposito": "Diseñar un acompañamiento adulto que sostenga la asistencia y el bienestar sin infantilizar ni asumir funciones ajenas.",
+    "decision": "determinar qué acompañamiento mínimo recibe cada persona y qué situaciones se derivan",
+    "entregable": "un protocolo de acompañamiento con contactos acordados, derivaciones y registro de resultados",
+    "conceptos": [
+      [
+        "Trato entre adultos",
+        "relación que ofrece exigencia y cuidado reconociendo la autonomía, la historia y las decisiones del otro"
+      ],
+      [
+        "Sentido de pertenencia recuperada",
+        "percepción de tener lugar legítimo en un espacio donde antes se fue rechazado"
+      ],
+      [
+        "Contacto acordado",
+        "forma, plazo y persona de comunicación ante la ausencia, pactados de antemano con quien estudia"
+      ],
+      [
+        "Límite del acompañamiento",
+        "frontera declarada desde la cual una necesidad pasa a otro profesional o red"
+      ]
+    ],
+    "desarrollo": "Quien vuelve a estudiar suele traer memoria de humillación escolar, y la interpreta ante la primera señal de desinterés o condescendencia. Estudiantes chilenos de la modalidad regular señalan la convivencia y el apoyo de docentes y familias entre lo que los mantiene, y en escuelas de segunda oportunidad aparecen el acompañamiento afectivo, la acogida y una exigencia contextualizada. Cuidar, en el sentido de Noddings, supone escuchar y responder a lo que la persona necesita, no sentir lástima. El mecanismo plausible es que sentirse esperado y capaz vuelve más probable regresar después de una ausencia, que es cuando se decide gran parte de la continuidad.",
+    "practica": "En la primera semana cada persona acuerda por escrito u oralmente cómo y cuándo quiere ser contactada si falta, quién lo hará y qué información reserva. Dos ausencias seguidas activan un mensaje sin reproche que informa qué se trabajó y cómo retomarlo. Cada sesión cierra con un avance visible y nombrado. Las situaciones de salud mental, violencia, consumo o precariedad se derivan según umbrales definidos con las reglas de la parte 23, registrando solo lo necesario. A fin de mes se revisa quién dejó de venir sin que nadie lo contactara, y se corrige el procedimiento antes que la actitud.",
+    "limites": "La evidencia sobre relación docente y estudiante es amplia pero proviene sobre todo de niñez y adolescencia y es principalmente correlacional. Los estudios chilenos citados recogen percepciones de quienes permanecieron o trabajan en los centros, no de quienes se fueron. El contacto insistente puede vivirse como vigilancia, y un vínculo muy dependiente de una persona se rompe con la rotación docente. Ningún acompañamiento compensa un horario incompatible, un trayecto inseguro o la falta de dinero para el transporte, y presentarlo como solución traslada la responsabilidad a la buena voluntad.",
+    "errores": [
+      "Bajar la exigencia por compasión y confirmar a la persona que no se espera mucho de ella.",
+      "Insistir con llamadas no acordadas hasta que quien faltó deje de contestar."
+    ],
+    "criterios": [
+      "cada persona tiene contacto acordado y reserva de información declarada;",
+      "el protocolo fija umbrales de derivación y no solo buenas intenciones;"
+    ],
+    "preguntas": [
+      "¿Quién dejó de venir este mes sin que nadie le escribiera?",
+      "¿Qué gesto de tu aula podría leerse como trato de niño?",
+      "¿Qué necesidad estás sosteniendo que corresponde a otra red?"
+    ],
+    "lecturas": [
+      [
+        "Roorda, D., Koomen, H., Spilt, J. & Oort, F. (2011). *The Influence of Affective Teacher-Student Relationships on Students' School Engagement and Achievement*. Review of Educational Research, 81(4).",
+        "la síntesis sobre relación afectiva, compromiso y logro, con sus límites de edad."
+      ],
+      [
+        "Noddings, N. (2005). *The Challenge to Care in Schools: An Alternative Approach to Education*. Teachers College Press.",
+        "una concepción del cuidado como relación atenta y no como indulgencia."
+      ],
+      [
+        "Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2).",
+        "qué identifican estudiantes y equipos chilenos como condición de permanencia."
+      ]
+    ],
+    "inclusion": "Personas mayores, migrantes, diversidades sexuales y quienes tienen discapacidad pueden recibir burlas de pares muy distintos en edad. El acompañamiento debe incluir reglas de trato construidas con el grupo y vías de reporte que no dependan de exponerse ante todos.",
+    "reto": "Aplica el protocolo durante cuatro semanas y compara regresos tras ausencia con el mes anterior, declarando qué otra cosa cambió.",
+    "conexion": "Se apoya en las clases 301 y 302, remite a la clase 88 y a la parte 23, y alimenta la clase 312."
+  },
+  {
+    "n": 304,
+    "evidencia": "CONSISTENTE",
+    "foco": "cuánto trabajo o cuidado puede coexistir con el estudio antes de desplazarlo",
+    "proposito": "Identificar cargas de trabajo y cuidado que casi nunca se declaran y rediseñar exigencias sin renunciar a los aprendizajes.",
+    "decision": "determinar qué ajuste de tiempos y evidencias requiere quien trabaja o cuida",
+    "entregable": "un acuerdo de continuidad con mapa de tiempos, ajustes, entregas mínimas y fecha de revisión",
+    "conceptos": [
+      [
+        "Intensidad laboral",
+        "cantidad de horas semanales dedicadas a trabajo remunerado, distinta del solo hecho de trabajar"
+      ],
+      [
+        "Estudiante cuidador",
+        "niño o joven que asume de modo regular el cuidado de un familiar enfermo, dependiente o menor"
+      ],
+      [
+        "Efecto de selección",
+        "diferencia previa entre quienes trabajan y quienes no, que confunde la estimación del daño"
+      ],
+      [
+        "Acuerdo de continuidad",
+        "pacto revisable sobre tiempos, entregas y apoyos que mantiene los objetivos esenciales"
+      ]
+    ],
+    "desarrollo": "Trabajar no tiene un efecto único. Los estudios estadounidenses distinguen la intensidad: jornadas altas se asocian a peor desempeño y compromiso, aunque parte de la diferencia existía antes, porque quien ya se desenganchaba busca trabajar más. Monahan y colaboradores, controlando selección, encontraron problemas sobre todo por encima de veinte horas semanales. El cuidado familiar es menos visible: una revisión sitúa entre 2 y 8 por ciento a niñas, niños y jóvenes cuidadores en los estudios disponibles, con repercusiones en educación y salud. Muchos lo ocultan por temor a intervenciones sobre su familia, y la escuela lee cansancio o desinterés.",
+    "practica": "El mapa de tiempos registra una semana real: turnos, traslados, horas de cuidado, sueño y momentos posibles de estudio. Con ese mapa se separan los aprendizajes esenciales, que no se negocian, de formatos y plazos, que sí. El acuerdo define qué se resuelve en clase, qué material puede usarse desde el celular, cuántas entregas mínimas hay por módulo, cómo avisar un cambio de turno y cuándo revisar. La pregunta por cuidado se hace en privado y explicando para qué se usará la respuesta. Si aparece sobrecarga grave o vulneración de derechos, se activa la derivación con redes locales.",
+    "limites": "Los estudios sobre intensidad laboral provienen mayormente de Estados Unidos, con mercados juveniles y jornadas distintos, de modo que el umbral de veinte horas no es una regla trasladable. La investigación sobre jóvenes cuidadores usa definiciones diversas y sus cifras no son comparables entre países ni representan a Chile. Además, para muchas personas el trabajo es sustento y no elección: recomendar reducir horas puede ser irrealizable u ofensivo. El acuerdo de continuidad redistribuye el esfuerzo y no crea tiempo, y se agota cuando la carga supera lo que cualquier diseño puede absorber.",
+    "errores": [
+      "Castigar el atraso de quien llega desde un turno como si fuera falta de compromiso.",
+      "Reducir los objetivos hasta que la certificación no respalde ningún aprendizaje efectivo."
+    ],
+    "criterios": [
+      "el acuerdo distingue aprendizajes esenciales de formatos y plazos ajustables;",
+      "la información sobre cuidado se pide en privado y con uso declarado;"
+    ],
+    "preguntas": [
+      "¿Cuántas horas reales de estudio tiene hoy tu estudiante más recargado?",
+      "¿Qué entrega podría resolverse en clase sin perder evidencia?",
+      "¿Quién cuida en la casa de quienes llegan siempre tarde?"
+    ],
+    "lecturas": [
+      [
+        "Staff, J., Schulenberg, J. & Bachman, J. (2010). *Adolescent Work Intensity, School Performance, and Academic Engagement*. Sociology of Education, 83(3).",
+        "por qué la asociación entre trabajo intenso y desempeño incluye selección previa."
+      ],
+      [
+        "Monahan, K., Lee, J. & Steinberg, L. (2011). *Revisiting the Impact of Part-Time Work on Adolescent Adjustment*. Child Development, 82(1).",
+        "un diseño que separa mejor selección y efecto del trabajo adolescente."
+      ],
+      [
+        "Joseph, S., Sempik, J., Leu, A. & Becker, S. (2020). *Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions*. Adolescent Research Review, 5.",
+        "panorama crítico sobre jóvenes cuidadores y las debilidades de su evidencia."
+      ]
+    ],
+    "inclusion": "El cuidado recae con frecuencia en mujeres jóvenes y en hogares sin acceso a servicios. Un ajuste que solo contempla el empleo formal, con certificado del empleador, excluye a quien trabaja informalmente o cuida, justamente quienes tienen menos cómo acreditar su carga.",
+    "reto": "Levanta tres mapas de tiempos, redacta un acuerdo para cada uno y revisa a las cuatro semanas qué se cumplió.",
+    "conexion": "Prolonga las clases 302 y 303 y condiciona la planificación modular de la clase 308."
+  },
+  {
+    "n": 305,
+    "evidencia": "EMERGENTE",
+    "foco": "cómo enseñar a leer y escribir a un adulto sin tratarlo como un niño de primero básico",
+    "proposito": "Diagnosticar por componentes y diseñar una enseñanza de lectura y escritura anclada en usos reales de la persona adulta.",
+    "decision": "determinar qué componente de la lectura enseñar primero y en qué textos practicarlo",
+    "entregable": "un perfil de lectura y escritura por componentes con una secuencia de ocho sesiones",
+    "conceptos": [
+      [
+        "Alfabetización funcional",
+        "capacidad de usar la lectura y la escritura para resolver propósitos de la vida propia"
+      ],
+      [
+        "Práctica letrada",
+        "actividad social concreta en que se lee o escribe con un fin y con otros"
+      ],
+      [
+        "Perfil desigual de componentes",
+        "combinación en un mismo adulto de fortalezas y rezagos en decodificación, fluidez, vocabulario y comprensión"
+      ],
+      [
+        "Texto de uso real",
+        "documento que la persona necesita manejar, como una liquidación, una receta o un mensaje"
+      ]
+    ],
+    "desarrollo": "El adulto que lee con dificultad no es un lector infantil agrandado: suele tener vocabulario oral y conocimiento del mundo amplios junto con una decodificación frágil, y estrategias para disimular. El informe del Consejo Nacional de Investigación de Estados Unidos advierte que la investigación rigurosa con adultos es escasa y propone aplicar, con adaptaciones, principios respaldados en otras poblaciones, como la instrucción explícita y la práctica abundante. Dehaene y colaboradores observaron que aprender a leer en la adultez también modifica redes cerebrales. Kalman muestra con mujeres de Mixquic que apropiarse de la cultura escrita depende de participar en usos sociales, no solo del código.",
+    "practica": "El diagnóstico se hace en privado y por componentes: reconocimiento de letras y sílabas, lectura de palabras, fluidez en un texto breve, vocabulario, comprensión oral comparada con comprensión escrita y escritura de un mensaje propio. La secuencia combina cada sesión enseñanza explícita del componente prioritario, práctica con corrección inmediata y un texto de uso real elegido por la persona. Los avances se muestran con la misma tarea al inicio y a las ocho sesiones. En Chile, el plan Contigo Aprendo ofrece grupos pequeños con monitores para mayores de 15 años y examen de primer nivel básico; sus condiciones se verifican cada año.",
+    "limites": "La evidencia con adultos es limitada y buena parte de las recomendaciones se extrapola de la investigación con niños. La asistencia irregular impide acumular la práctica que la decodificación requiere, y los progresos son lentos. Algunas personas presentan dificultades específicas, visuales o auditivas no detectadas que ninguna secuencia general resuelve. Aprobar un examen de primer nivel no equivale a leer con autonomía en el trabajo o ante un trámite. Los hallazgos de imagen cerebral muestran que el cambio es posible y no indican qué método enseñar ni cuánto tiempo tomará.",
+    "errores": [
+      "Usar materiales infantiles que confirman la vergüenza y precipitan el abandono.",
+      "Trabajar solo textos auténticos esperando que la decodificación aparezca por exposición."
+    ],
+    "criterios": [
+      "el perfil informa cada componente por separado y con una tarea observable;",
+      "cada sesión une enseñanza explícita, práctica corregida y un uso real;"
+    ],
+    "preguntas": [
+      "¿Quién en tu curso evita leer en voz alta y cómo lo resuelve?",
+      "¿Qué texto necesita manejar esa persona antes de fin de mes?",
+      "¿Cómo sabrás en ocho sesiones si el componente mejoró?"
+    ],
+    "lecturas": [
+      [
+        "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+        "la síntesis más amplia sobre instrucción lectora de adultos y sus vacíos."
+      ],
+      [
+        "Dehaene, S. et al. (2010). *How Learning to Read Changes the Cortical Networks for Vision and Language*. Science, 330(6009).",
+        "evidencia de plasticidad en quienes aprendieron a leer siendo adultos."
+      ],
+      [
+        "Kalman, J. (2004). *Saber lo que es la letra: una experiencia de lectoescritura con mujeres de Mixquic*. Siglo XXI.",
+        "la cultura escrita como participación social en un caso latinoamericano."
+      ]
+    ],
+    "inclusion": "Incluye a hablantes de otras lenguas, personas con discapacidad sensorial o intelectual y mayores con problemas de visión. Distinguir falta de oportunidad, aprendizaje de una segunda lengua y dificultad específica evita etiquetar y exige ofrecer lentes, formatos ampliados o derivación según corresponda.",
+    "reto": "Realiza el perfil de una persona con consentimiento, ejecuta cuatro sesiones y registra qué cambió y qué no.",
+    "conexion": "Retoma la ciencia de la lectura de la parte 18 para población adulta y complementa la clase 306."
+  },
+  {
+    "n": 306,
+    "evidencia": "EMERGENTE",
+    "foco": "por qué una persona resuelve cuentas en su trabajo y se paraliza frente a la misma operación escrita",
+    "proposito": "Enseñar matemática a adultos partiendo de sus estrategias efectivas y llevándolas hacia representaciones que permitan generalizar.",
+    "decision": "determinar qué demanda cuantitativa real organizará la enseñanza y qué formalización agregar",
+    "entregable": "tres sesiones que van de una situación real a su representación general y su transferencia",
+    "conceptos": [
+      [
+        "Numeracidad adulta",
+        "disposición y capacidad de usar, interpretar y comunicar información matemática en situaciones de la vida"
+      ],
+      [
+        "Matemática situada",
+        "procedimientos de cálculo construidos en una actividad concreta y ligados a sus objetos y fines"
+      ],
+      [
+        "Estrategia propia de cálculo",
+        "procedimiento oral o aproximado que la persona usa con éxito sin haberlo aprendido en la escuela"
+      ],
+      [
+        "Puente de representación",
+        "paso explícito desde la situación conocida hacia tablas, símbolos y relaciones que sirven en otras"
+      ]
+    ],
+    "desarrollo": "Nunes, Schliemann y Carraher observaron en Brasil a niños y adultos que calculaban con acierto en ventas y oficios y fallaban en problemas escolares equivalentes. Lave mostró con compradores que la aritmética cotidiana se organiza según la situación. No significa que la calle enseñe todo: los procedimientos situados cuidan el significado y a veces no se extienden a cantidades o relaciones nuevas. El estudio PIAAC de la OCDE ubica a más de la mitad de las personas adultas de Chile en el nivel 1 o inferior de numeracidad, de modo que la dificultad no es una rareza del aula de adultos sino un problema extendido.",
+    "practica": "La primera sesión recoge demandas reales: descuentos, cuotas, turnos, dosis, medidas o consumo de servicios. Cada persona resuelve una a su manera y la explica en voz alta; el docente registra la estrategia antes de corregirla. La segunda sesión pone las estrategias en paralelo con una tabla, una recta numérica o una expresión, y pregunta qué ocurre al cambiar los números. La tercera plantea una situación de contexto distinto para comprobar transferencia, con calculadora disponible y estimación previa del resultado. La evaluación mira la decisión tomada y su justificación, no solo la cifra final.",
+    "limites": "La investigación sobre enseñanza de numeracidad en adultos es reducida y Gal y colaboradores la describen como un campo descuidado. Los estudios sobre matemática situada describen cómo se calcula, no qué secuencia produce transferencia. PIAAC mide una muestra nacional y no diagnostica a nadie en particular. Las situaciones cotidianas elegidas por el docente pueden resultar ajenas o exponer deudas y apuros económicos. Y la certificación exige contenidos como álgebra que no siempre nacen de un problema doméstico, por lo que el anclaje contextual no puede ser la única ruta de enseñanza.",
+    "errores": [
+      "Reemplazar de inmediato la estrategia que funciona por el algoritmo escolar sin conectarlos.",
+      "Quedarse en el problema cotidiano y nunca llegar a una representación que generalice."
+    ],
+    "criterios": [
+      "la secuencia registra la estrategia inicial antes de introducir la formal;",
+      "existe una tarea de transferencia en un contexto no practicado;"
+    ],
+    "preguntas": [
+      "¿Qué cálculo hace bien tu estudiante fuera de la sala?",
+      "¿En qué número deja de servirle su estrategia habitual?",
+      "¿Qué situación elegida por ti podría exponer una deuda privada?"
+    ],
+    "lecturas": [
+      [
+        "Nunes, T., Schliemann, A. & Carraher, D. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press.",
+        "el contraste documentado entre cálculo en la actividad y en la escuela."
+      ],
+      [
+        "Gal, I., Grotlüschen, A., Tout, D. & Kaiser, G. (2020). *Numeracy, Adult Education, and Vulnerable Adults: A Critical View of a Neglected Field*. ZDM Mathematics Education, 52.",
+        "estado del campo, vulnerabilidad adulta y dominios de numeracidad."
+      ],
+      [
+        "OCDE (2024). *Survey of Adults Skills 2023: Chile*.",
+        "situación comparada de las competencias adultas en Chile y sus límites."
+      ]
+    ],
+    "inclusion": "La ansiedad matemática y la historia de fracaso pesan distinto según género, edad y escolaridad. Ofrecer material concreto, respuesta oral, calculadora y tiempo suficiente permite demostrar razonamiento a quien lee poco, tiene discapacidad visual o aprendió otros algoritmos en su país de origen.",
+    "reto": "Documenta dos estrategias reales de tus estudiantes, constrúyeles un puente y prueba si resuelven un caso nuevo.",
+    "conexion": "Complementa la clase 305, dialoga con la clase 86 y entrega evidencia para la clase 307."
+  },
+  {
+    "n": 307,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "qué parte de lo que alguien sabe por la vida puede acreditarse y con qué evidencia",
+    "proposito": "Diseñar un procedimiento justo para identificar, documentar y valorar aprendizajes previos sin confundir experiencia con competencia.",
+    "decision": "determinar qué aprendizajes previos pueden reconocerse y cuáles requieren enseñanza",
+    "entregable": "un expediente de aprendizajes previos con evidencias, juicio por objetivo y plan para la brecha",
+    "conceptos": [
+      [
+        "Validación de saberes previos",
+        "proceso que identifica y valora lo aprendido fuera o antes del programa frente a un referente"
+      ],
+      [
+        "Saber de oficio",
+        "conocimiento construido trabajando, cuidando o participando en la comunidad, sin programa formal de estudios"
+      ],
+      [
+        "Equivalencia curricular",
+        "juicio fundado de que una evidencia cubre un objetivo de aprendizaje determinado y no otro"
+      ],
+      [
+        "Brecha residual",
+        "porción del objetivo que la evidencia no demuestra y que debe enseñarse o practicarse"
+      ]
+    ],
+    "desarrollo": "Tener veinte años de oficio no demuestra por sí solo un objetivo curricular, y no tener un certificado no demuestra ignorancia. El reconocimiento resuelve esa doble confusión comparando evidencias con referentes explícitos. Cedefop describe la validación en fases de identificación, documentación, evaluación y certificación, que pueden detenerse según el propósito de la persona. Werquin subraya que reconocer no crea capital humano: lo hace visible y utilizable. En Chile, los certificados formales se revisan por las vías de la norma escolar, y la Ley 20.267 certifica competencias laborales, un sistema distinto cuyo certificado no sustituye por sí mismo los estudios escolares.",
+    "practica": "El expediente se organiza por objetivos de aprendizaje y no por biografía. Para cada uno se registra la fuente de evidencia posible: desempeño observado, producto de trabajo, entrevista sobre decisiones, prueba breve o documento. Dos evaluadores juzgan con una rúbrica acordada si la evidencia es auténtica, suficiente, actual y pertinente. El resultado se expresa como logrado, parcial o no demostrado, con la brecha escrita y su plan. Antes de prometer nada se verifica qué efectos permite la normativa vigente, porque ajustar la enseñanza es decisión pedagógica, mientras que eximir o certificar requiere facultad legal.",
+    "limites": "La evidencia sobre resultados del reconocimiento es desigual y los procedimientos varían mucho entre países. El volumen de Andersson y Harris reexamina el reconocimiento desde distintos marcos teóricos. Un riesgo conocido es que traducir experiencia a lenguaje académico favorezca a quien ya lo domina y devalúe saberes que no calzan con el currículo. El portafolio exige escritura y tiempo, y puede ser más costoso que cursar el módulo. En la escuela chilena de adultos, las facultades para eximir o convalidar son acotadas, de modo que el expediente muchas veces sirve para planificar y no para acortar legalmente el recorrido.",
+    "errores": [
+      "Acreditar por antigüedad o relato sin una evidencia contrastable con el objetivo.",
+      "Prometer que lo reconocido reducirá el plan sin haber verificado la facultad normativa."
+    ],
+    "criterios": [
+      "cada juicio vincula una evidencia con un objetivo y declara la brecha;",
+      "el expediente separa ajustes pedagógicos de efectos legales verificados;"
+    ],
+    "preguntas": [
+      "¿Qué sabe hacer tu estudiante que tu diagnóstico escrito no detecta?",
+      "¿Dos evaluadores juzgarían igual esa evidencia?",
+      "¿Qué norma permite el efecto que estás ofreciendo?"
+    ],
+    "lecturas": [
+      [
+        "Andersson, P. & Harris, J. (eds.) (2006). *Re-theorising the Recognition of Prior Learning*. NIACE.",
+        "distintos marcos teóricos para discutir qué se reconoce y cómo."
+      ],
+      [
+        "Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing.",
+        "comparación internacional de beneficios, costos y obstáculos del reconocimiento."
+      ],
+      [
+        "Cedefop (2023). *European Guidelines for Validating Non-Formal and Informal Learning*. Publications Office of the European Union.",
+        "fases y resguardos de un proceso de validación con evidencia."
+      ]
+    ],
+    "inclusion": "Migrantes sin documentos, mujeres con experiencia en cuidados y trabajadores informales acumulan saberes difíciles de acreditar. Admitir demostraciones orales y prácticas, apoyo lingüístico y varias fuentes evita que el procedimiento premie solo a quien escribe bien sobre su experiencia.",
+    "reto": "Arma el expediente de un objetivo para una persona, pide un segundo juicio independiente y discute los desacuerdos.",
+    "conexion": "Se apoya en la clase 86 y las clases 305 y 306, y prepara la planificación de la clase 308."
+  },
+  {
+    "n": 308,
+    "evidencia": "EN-DEBATE",
+    "foco": "cuándo dividir el currículo en módulos facilita la continuidad y cuándo fragmenta el conocimiento",
+    "proposito": "Planificar módulos que toleren ingreso y asistencia irregular sin perder progresión ni conocimiento disciplinar.",
+    "decision": "determinar qué aprendizajes nucleares y qué conexiones debe asegurar cada módulo",
+    "entregable": "un mapa anual de módulos con núcleos, evidencias, puntos de reenganche y relaciones entre ellos",
+    "conceptos": [
+      [
+        "Módulo de aprendizaje",
+        "unidad acotada con propósito, contenidos y evidencia propios dentro de una secuencia anual"
+      ],
+      [
+        "Aprendizaje nuclear",
+        "idea o habilidad sin la cual los módulos siguientes no pueden comprenderse"
+      ],
+      [
+        "Punto de reenganche",
+        "momento y tarea previstos para incorporarse tras una ausencia sin haber quedado fuera"
+      ],
+      [
+        "Hilo de progresión",
+        "concepto o práctica que reaparece con mayor exigencia de un módulo al siguiente"
+      ]
+    ],
+    "desarrollo": "Las bases curriculares de la EPJA proponen programas con cuatro módulos obligatorios y dos electivos, de los cuales se cursa al menos uno, de unas seis semanas cada uno dentro de 36 semanas lectivas. La unidad corta ofrece metas cercanas y ventanas de reingreso. El riesgo es que cada módulo se cierre sobre sí mismo y lo aprendido no se vuelva a usar. La crítica de Wheelahan a la formación por competencias advierte que descomponer en tareas puede privar a estudiantes trabajadores de las estructuras disciplinares. El diseño hacia atrás ayuda si el punto de partida es comprender, y no marcar actividades cumplidas.",
+    "practica": "Primero se formulan las comprensiones del año y la evidencia que las mostraría. Luego se asigna a cada módulo uno o dos aprendizajes nucleares, no una lista de temas, y se trazan los hilos que los conectan. Cada sesión comienza recuperando lo anterior y termina con un producto que permite saber dónde retomar. Para cada módulo se prepara una ficha de reenganche con la idea central, un ejemplo resuelto y una tarea de entrada. Los electivos se eligen según propósitos declarados por el grupo. A mitad de año se revisa qué núcleo falla en el módulo siguiente.",
+    "limites": "No hay evidencia sólida de que la modularidad mejore por sí sola la permanencia o el aprendizaje de adultos, y su efecto depende de cómo se diseñe y de la asistencia. Seis semanas con inasistencia pueden reducirse a pocas sesiones efectivas. Las fichas de reenganche sirven para repasar, no reemplazan la explicación ni la práctica perdidas. La crítica de Wheelahan se formuló sobre la formación técnica australiana y se discute si alcanza a la educación general de adultos, que parte de bases disciplinares y no de estándares de desempeño laboral.",
+    "errores": [
+      "Convertir cada módulo en un paquete de guías que se entregan y archivan sin conexión.",
+      "Repartir todos los temas del programa diurno entre módulos sin escoger lo nuclear."
+    ],
+    "criterios": [
+      "cada módulo declara su núcleo, su evidencia y su relación con otros;",
+      "existe un punto de reenganche utilizable por quien faltó dos semanas;"
+    ],
+    "preguntas": [
+      "¿Qué idea del primer módulo vuelve a usarse en el último?",
+      "¿Cómo se incorpora quien llega en la cuarta semana?",
+      "¿Qué conocimiento disciplinar desapareció al modularizar?"
+    ],
+    "lecturas": [
+      [
+        "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+        "la propuesta oficial de módulos, tiempos y ámbitos de formación."
+      ],
+      [
+        "Wiggins, G. & McTighe, J. (2005). *Understanding by Design*.",
+        "el diseño desde la comprensión esperada y su evidencia hacia las actividades."
+      ],
+      [
+        "Wheelahan, L. (2007). *How Competency-Based Training Locks the Working Class out of Powerful Knowledge*. British Journal of Sociology of Education, 28(5).",
+        "la objeción sobre acceso al conocimiento disciplinar en diseños por competencias."
+      ]
+    ],
+    "inclusion": "Quien tiene turnos rotativos, hijos a cargo o tratamientos médicos falta de forma previsible y no por azar. El módulo debe ofrecer materiales utilizables fuera del aula, también sin conexión, y evidencias alternativas que no obliguen a repetirlo completo por unas semanas.",
+    "reto": "Planifica dos módulos consecutivos, simula a un estudiante que falta dos semanas y corrige lo que no pueda recuperar.",
+    "conexion": "Usa las clases 304 y 307, aplica el currículo de la parte 09 y condiciona la evaluación de la clase 309."
+  },
+  {
+    "n": 309,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "cómo evaluar para aprender sin descuidar las exigencias legales que hacen válido el certificado",
+    "proposito": "Articular evaluación formativa y calificada con la norma de promoción propia de adultos, protegiendo la validez de la certificación.",
+    "decision": "determinar qué evidencia respalda cada nota y qué ocurre con quien no cumple la asistencia",
+    "entregable": "un plan de evaluación del nivel con evidencias, reglas de promoción verificadas y excepciones",
+    "conceptos": [
+      [
+        "Promoción en adultos",
+        "decisión de avance de nivel según rendimiento, asistencia y excepciones fijadas en la norma propia"
+      ],
+      [
+        "Certificación habilitante",
+        "documento que acredita un nivel y permite continuar estudios, a diferencia de usos solo laborales"
+      ],
+      [
+        "Excepción fundada",
+        "decisión registrada que autoriza apartarse de un requisito por causa justificada y facultad competente"
+      ],
+      [
+        "Evidencia acumulable",
+        "muestra fechada de desempeño que conserva valor aunque la asistencia se interrumpa"
+      ]
+    ],
+    "desarrollo": "La evaluación y promoción de la educación de adultos se rige por un reglamento propio, el Decreto Exento 2169 de 2007, que el Ministerio sigue informando como vigente. Fija nota mínima de aprobación 4,0 y asistencia de 80 por ciento, facultando a la dirección para promover con menos por causas justificadas, además de reglas sobre sectores reprobados y evaluación especial. Las bases curriculares son posteriores, por lo que conviene comprobar si el reglamento cambió. La validación de estudios mediante exámenes sigue otro procedimiento. Pedagógicamente, la retroalimentación sirve a quien aprende y el registro sirve a la certificación, y ambos deben coexistir.",
+    "practica": "Al inicio se entrega, en lenguaje claro y oral, qué se evaluará, cuándo y con qué reglas de promoción. Cada módulo reúne evidencias acumulables: una producción en clase, una tarea de aplicación y una breve verificación individual, con criterios conocidos. La retroalimentación se da dentro de la sesión, porque no hay garantía de una siguiente. Un tablero registra asistencia y logro por persona, para anticipar riesgos a mitad de semestre y no al cierre. Las excepciones se solicitan con causa documentada, se resuelven por quien tiene la facultad y quedan en acta.",
+    "limites": "El resumen normativo no sustituye la lectura del decreto ni del reglamento interno, que detallan casos que aquí no aparecen. La facultad de promover con baja asistencia puede aplicarse de forma desigual si no hay criterios escritos. La investigación sobre evaluación formativa específica con adultos es menor que la disponible para escolares, aunque los casos reunidos por Looney la muestran practicable en competencias básicas. Y un certificado válido no garantiza el aprendizaje: la presión por terminar rápido puede empujar a evidencias mínimas que luego fallan en estudios posteriores.",
+    "errores": [
+      "Concentrar la nota en una prueba final que castiga a quien tuvo turno ese día.",
+      "Aplicar excepciones de asistencia según simpatía y sin causa registrada."
+    ],
+    "criterios": [
+      "cada calificación se apoya en evidencia individual con criterio publicado;",
+      "las reglas de promoción citan la norma vigente y su fecha de revisión;"
+    ],
+    "preguntas": [
+      "¿Qué estudiante reprobará por asistencia y todavía no lo sabe?",
+      "¿Qué evidencia queda si alguien deja de venir en octubre?",
+      "¿Con qué criterio escrito se concede una excepción?"
+    ],
+    "lecturas": [
+      [
+        "Ministerio de Educación de Chile. *Decreto Exento 2169 de 2007, reglamento de evaluación y promoción de la educación básica y media de adultos* (edición vigente).",
+        "requisitos de promoción, asistencia y excepciones que se deben verificar."
+      ],
+      [
+        "Looney, J. (2008). *Teaching, Learning and Assessment for Adults: Improving Foundation Skills*. OECD Publishing.",
+        "casos internacionales de evaluación formativa en programas para adultos."
+      ]
+    ],
+    "inclusion": "Reglas uniformes de asistencia afectan más a trabajadores por turnos, cuidadoras, personas enfermas y privadas de libertad. La excepción debe ser conocida por todos, fácil de solicitar y acompañada de apoyo, para que no dependa de saber pedir ni de tener confianza con la dirección.",
+    "reto": "Revisa los casos de promoción del último año y detecta decisiones similares resueltas de manera distinta.",
+    "conexion": "Aplica la parte 11 a la modalidad, cierra la clase 308 y alimenta el proyecto de la clase 312."
+  },
+  {
+    "n": 310,
+    "evidencia": "CONSISTENTE",
+    "foco": "qué puede prometer la educación a una persona privada de libertad y qué condiciones la hacen posible",
+    "proposito": "Diseñar enseñanza en recintos cerrados como ejercicio de un derecho, compatible con la seguridad y continua al egreso.",
+    "decision": "determinar cómo sostener la continuidad de estudios frente a traslados, interrupciones y egreso",
+    "entregable": "un plan de aula en encierro con restricciones, contingencias, resguardos y ruta de egreso",
+    "conceptos": [
+      [
+        "Derecho a educarse en reclusión",
+        "garantía que la privación de libertad no suspende y que no se concede como premio"
+      ],
+      [
+        "Cultura de custodia",
+        "prioridades de seguridad que ordenan horarios, objetos, desplazamientos y relaciones dentro del recinto"
+      ],
+      [
+        "Continuidad al egreso",
+        "previsión de documentos, matrícula y apoyos para seguir estudiando fuera del recinto"
+      ],
+      [
+        "Reincidencia como indicador",
+        "medida de nuevo delito usada en estudios, parcial para juzgar lo que la educación produce"
+      ]
+    ],
+    "desarrollo": "Las Reglas Nelson Mandela establecen que debe haber instrucción para quienes puedan aprovecharla, obligatoria para analfabetos y jóvenes, y coordinada en lo posible con el sistema educativo del país. La evidencia sobre resultados viene sobre todo de Estados Unidos: un metaanálisis de Bozick y colaboradores halló menor reincidencia entre participantes, incluso en los diseños más fuertes, y no halló ventaja de empleo. Behan advierte que reducir la educación a rehabilitación empobrece su sentido, y que el clima del aula importa. En Chile hay centros educativos en recintos penitenciarios y la ley menciona adecuaciones curriculares para escuelas cárceles.",
+    "practica": "Antes de planificar se acuerdan con el recinto horarios, materiales permitidos, ingreso de recursos y qué hacer ante encierro del módulo, allanamiento o traslado. Cada sesión debe tener sentido completo, porque la siguiente puede no ocurrir. El trabajo escrito se archiva en la escuela y se entrega a quien se traslada junto con certificados parciales posibles. No se pregunta ni registra el delito, salvo exigencia fundada. Tres meses antes del egreso previsto se identifica establecimiento de destino, documentos y apoyo. La relación con el personal penitenciario se cuida como condición del aula, no como obstáculo.",
+    "limites": "Los metaanálisis reúnen programas heterogéneos y quienes participan pueden diferir en motivación de quienes no, incluso con controles. Sus resultados no describen a Chile ni a centros para adolescentes, que tienen otra normativa. La reincidencia depende también de empleo, vivienda, salud y vigilancia policial, y no mide dignidad ni aprendizaje. Dentro del recinto, la escuela controla muy poco de lo que condiciona su trabajo: sobrepoblación, violencia y cambios de régimen pueden suspender semanas de clases. Prometer reinserción por haber estudiado expone a la persona a una decepción que no le corresponde cargar.",
+    "errores": [
+      "Justificar la escuela solo por la reducción de delitos y abandonar a quien no la acredite.",
+      "Planificar secuencias largas que se pierden al primer traslado sin registro portable."
+    ],
+    "criterios": [
+      "el plan prevé interrupciones y conserva evidencia que acompaña a la persona;",
+      "los antecedentes penales no se registran ni exponen sin fundamento;"
+    ],
+    "preguntas": [
+      "¿Qué se lleva consigo quien es trasladado mañana?",
+      "¿Qué restricción de seguridad aceptas y cuál conviene discutir?",
+      "¿Dónde seguirá estudiando quien egresa en tres meses?"
+    ],
+    "lecturas": [
+      [
+        "Bozick, R., Steele, J., Davis, L. & Turner, S. (2018). *Does Providing Inmates with Education Improve Postrelease Outcomes? A Meta-Analysis of Correctional Education Programs in the United States*. Journal of Experimental Criminology, 14(3).",
+        "la estimación más cuidada de efectos sobre reincidencia y empleo, en un solo país."
+      ],
+      [
+        "Behan, C. (2014). *Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation*. Journal of Prison Education and Reentry, 1(1).",
+        "una defensa de la educación en prisión que no se agota en la rehabilitación."
+      ],
+      [
+        "Naciones Unidas (2015). *Reglas Mínimas de las Naciones Unidas para el Tratamiento de los Reclusos (Reglas Nelson Mandela)*.",
+        "el estándar internacional mínimo sobre instrucción de personas reclusas."
+      ]
+    ],
+    "inclusion": "Las mujeres privadas de libertad suelen tener oferta más reducida y cargan con el cuidado a distancia; extranjeros, personas indígenas y con discapacidad enfrentan barreras adicionales de lengua, documentos y acceso. El plan debe nombrarlas y no asumir un recluso varón promedio.",
+    "reto": "Redacta el plan de una unidad que resista dos suspensiones y un traslado, y valídalo con alguien del recinto o con experiencia en él.",
+    "conexion": "Aplica las clases 305 a 309 en condiciones restringidas y contrasta con la clase 311."
+  },
+  {
+    "n": 311,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "cómo mantener la trayectoria escolar cuando la salud decide los horarios",
+    "proposito": "Coordinar enseñanza hospitalaria o domiciliaria con la escuela de origen, cuidando la salud, la matrícula y la promoción.",
+    "decision": "determinar qué aprendizajes priorizar y cómo articular el trabajo con la escuela de origen",
+    "entregable": "un plan según estadía con prioridades, enlace, evidencias transferibles y protocolo de retorno",
+    "conceptos": [
+      [
+        "Pedagogía hospitalaria",
+        "enseñanza para estudiantes enfermos que adapta currículo, tiempos y espacios en coordinación con salud"
+      ],
+      [
+        "Atención educativa domiciliaria",
+        "enseñanza en la casa cuando la condición de salud impide asistir, coordinada con la familia"
+      ],
+      [
+        "Escuela de origen",
+        "establecimiento donde el estudiante conserva su matrícula y al que se espera que regrese"
+      ],
+      [
+        "Docente enlace",
+        "persona designada para coordinar información, planificación, registros y retorno entre ambas escuelas"
+      ]
+    ],
+    "desarrollo": "La ley obliga a asegurar continuidad educativa a estudiantes hospitalizados o en tratamiento, y las orientaciones ministeriales describen atención en aula hospitalaria, sala cama y domicilio. Señalan que el estudiante mantiene la matrícula en su establecimiento de origen, que la asistencia se registra donde efectivamente se atiende y que el establecimiento donde termina el año informa evaluación y promoción. El Decreto 83 orienta las adecuaciones y el Decreto 67 la evaluación escolar. Las revisiones sobre enfermedad crónica muestran experiencias y resultados escolares variados y a menudo peores, donde pesan ausencias, fatiga, tratamientos y también la respuesta de la escuela y los pares.",
+    "practica": "El plan se gradúa según estadía y estado de salud. En estadías cortas basta sostener vínculo y rutina; en las largas se priorizan aprendizajes esenciales, se formaliza el plan de adecuación si corresponde y se acuerdan evidencias que la escuela de origen reconocerá. Cada sesión es autocontenida, respeta indicaciones clínicas y puede suspenderse sin penalización. El docente enlace envía informes de avance y conserva solo la información médica necesaria. El retorno se prepara con horario gradual, apoyos, acuerdo sobre qué se contará al curso y una persona de referencia, siempre con la opinión del estudiante y su familia.",
+    "limites": "El marco descrito se refiere a niñez y juventud en edad escolar y no resuelve por sí mismo la situación de adultos de la EPJA, que debe consultarse caso a caso. La cobertura de escuelas hospitalarias y de visitas domiciliarias varía según territorio y las horas disponibles son pocas. La evidencia sobre qué intervenciones educativas mejoran los resultados es limitada y heterogénea. La enseñanza remota complementa y no siempre es posible por energía, aislamiento o conectividad. Y en salud mental, reanudar exigencias sin coordinación clínica puede empeorar el cuadro.",
+    "errores": [
+      "Dejar de contactar al estudiante hasta el alta porque la enfermedad es lo primero.",
+      "Enviar guías del curso completo sin priorizar y calificar lo que no pudo hacerse."
+    ],
+    "criterios": [
+      "el plan nombra enlace, prioridades y evidencias aceptadas por la escuela de origen;",
+      "el retorno tiene gradualidad, apoyos y consentimiento sobre lo que se informa;"
+    ],
+    "preguntas": [
+      "¿Quién en tu escuela responde por quien está en tratamiento?",
+      "¿Qué aprendizaje no puede quedar fuera este semestre?",
+      "¿Qué quiere el estudiante que sus compañeros sepan?"
+    ],
+    "lecturas": [
+      [
+        "Ministerio de Educación de Chile. *Orientaciones pedagógicas y curriculares: Escuelas hospitalarias* (edición vigente).",
+        "modalidades de atención, articulación entre escuelas y gestión de matrícula."
+      ],
+      [
+        "Lum, A. et al. (2017). *Understanding the School Experiences of Children and Adolescents with Serious Chronic Illness: A Systematic Meta-Review*. Child: Care, Health and Development.",
+        "meta-revisión de experiencias y resultados escolares con enfermedad crónica grave."
+      ],
+      [
+        "Capurso, M. & Dennis, J. (2017). *Key Educational Factors in the Education of Students with a Medical Condition*. Support for Learning, 32(2).",
+        "factores educativos que sostienen el aprendizaje cuando hay una condición médica."
+      ]
+    ],
+    "inclusion": "Las familias lejos del hospital, con menos recursos o sin un adulto disponible durante el día acceden peor a la atención domiciliaria. Enfermedades de salud mental y condiciones poco visibles generan además sospecha y estigma, y requieren reserva y apoyos equivalentes.",
+    "reto": "Simula la ausencia de tres meses de un estudiante y prueba si tu escuela puede entregar prioridades y enlace en una semana.",
+    "conexion": "Comparte con la clase 310 el diseño ante interrupciones y remite a la parte 08 en adecuaciones."
+  },
+  {
+    "n": 312,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cómo se convierte un conjunto de apoyos dispersos en una jornada de adultos que la gente puede terminar",
+    "proposito": "Integrar la parte en un plan de modalidad ejecutable, verificable en su norma y revisable con datos de permanencia y logro.",
+    "decision": "determinar qué cambios de la jornada se implementan primero y con qué señales se corregirán",
+    "entregable": "un plan de jornada con diagnóstico, módulos, apoyos, reglas, indicadores y responsables",
+    "conceptos": [
+      [
+        "Plan de jornada de adultos",
+        "documento que une oferta, enseñanza, apoyos, evaluación y responsables de la modalidad en un centro"
+      ],
+      [
+        "Ruta individual",
+        "recorrido acordado con cada persona según su meta, su punto de partida y sus condiciones"
+      ],
+      [
+        "Permanencia desagregada",
+        "proporción que sigue asistiendo, analizada por grupo, mes de ingreso y motivo de salida"
+      ],
+      [
+        "Compromiso de revisión",
+        "fecha, dato y responsable fijados de antemano para mantener, ajustar o detener una medida"
+      ]
+    ],
+    "desarrollo": "Los apoyos de las once clases anteriores fracasan si cada uno depende de una persona distinta que no conversa con las demás. La integración sigue el recorrido de quien llega: orientación sobre la vía, entrevista de trayectoria, diagnóstico de lectura y numeracidad, reconocimiento de lo que sabe, acuerdo de continuidad, módulos con reenganche, evaluación con reglas conocidas y salida hacia otro estudio o trabajo. Los casos de encierro u hospitalización ponen a prueba si la jornada resiste interrupciones. El plan distingue lo exigido por norma, lo respaldado por investigación y lo que es apuesta del equipo, porque cada afirmación se revisa de manera distinta.",
+    "practica": "El equipo elige tres cambios con mayor efecto probable sobre la permanencia y la calidad, no una lista de treinta. Cada uno tiene problema observado, acción, responsable, horas disponibles, costo y fecha. Se construye una línea base con matrícula, asistencia por mes, salidas con motivo y logro por módulo. A las seis y a las doce semanas se revisa el tablero con representantes del estudiantado. El plan se somete a una prueba de recorrido: un colega simula ingresar en la quinta semana, con turno rotativo y lectura frágil, y registra dónde queda detenido.",
+    "limites": "No existe una receta probada que garantice la permanencia en la educación de adultos, y los componentes del plan tienen respaldos de distinta fuerza. Con grupos pequeños, las proporciones cambian mucho con pocas personas y no permiten atribuir causas sin comparación. Quien se va deja menos datos que quien permanece, lo que sesga el diagnóstico. El financiamiento asociado a asistencia puede empujar a retener matrícula formal sin aprendizaje. Además, la carga de acompañar, planificar y registrar exige horas contratadas; sin ellas el plan descansa en trabajo no remunerado y se pierde con la rotación.",
+    "errores": [
+      "Sumar iniciativas sin horas ni responsables y atribuir el incumplimiento al compromiso docente.",
+      "Celebrar la certificación sin revisar quiénes salieron antes ni por qué."
+    ],
+    "criterios": [
+      "cada medida declara problema, responsable, recursos y condición de ajuste;",
+      "el plan separa obligación normativa, evidencia y apuesta del equipo;"
+    ],
+    "preguntas": [
+      "¿Qué tres cambios sostendrías si tuvieras la mitad de las horas?",
+      "¿Dónde se detiene quien ingresa en la quinta semana?",
+      "¿Qué dato te haría abandonar una medida que te gusta?"
+    ],
+    "lecturas": [
+      [
+        "Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2).",
+        "condiciones de permanencia útiles como hipótesis para el plan local."
+      ],
+      [
+        "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+        "recomendaciones sobre instrucción y apoyos a la persistencia en adultos."
+      ],
+      [
+        "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+        "los límites y márgenes curriculares dentro de los que se diseña la jornada."
+      ]
+    ],
+    "inclusion": "El indicador global puede mejorar mientras empeora para cuidadoras, migrantes, personas mayores o quienes leen con dificultad. El plan debe desagregar con resguardo de identidad, incluir sus voces en la revisión y no mejorar cifras restringiendo quién se matricula.",
+    "reto": "Entrega el plan, haz la prueba de recorrido con otra persona y presenta al equipo directivo las tres decisiones que requieren recursos.",
+    "conexion": "Cierra la parte 25 integrando las clases 301 a 311, y se articula con las partes 07, 15 y 21."
+  }
+]

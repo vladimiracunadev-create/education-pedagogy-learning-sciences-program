@@ -35,17 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    V["Variabilidad esperada<br/>del grupo"] --> BA{{"Barreras<br/>acceso · participacion · aprendizaje"}}
-    BA --> DUA["Diseno Universal<br/>representacion · accion · implicacion"]
-    DUA --> U["Apoyo universal<br/>para todo el curso"]
-    U --> F["Apoyo focalizado<br/>para un grupo"]
-    F --> I["Apoyo individualizado<br/>plan de apoyo"]
-    I --> EQ["Equipo de aula<br/>y coordinacion PIE"]
-    EQ --> NOR["Marco normativo<br/>decretos y leyes vigentes"]
-    NOR --> PY["Aula accesible<br/>proyecto integrador"]
-```
+![Mapa de la parte 08: Inclusión y educación especial](mapa.svg)
 
 ## 🧠 Marco de referencia
 

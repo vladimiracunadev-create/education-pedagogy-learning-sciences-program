@@ -35,20 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PB["Problema profesional"] --> PR{{"Pregunta investigable<br/>delimitada y con consecuencia"}}
-    PR --> RL["Revision de literatura<br/>que se sabe ya"]
-    RL --> MT["Marco teorico"]
-    MT --> DI["Diseno<br/>cuantitativo · cualitativo · mixto"]
-    DI --> MU["Muestreo y acceso al campo"]
-    MU --> DA["Recoleccion de datos"]
-    DA --> AN["Analisis"]
-    AN --> LI["Limitaciones declaradas"]
-    ET["Etica y reproducibilidad"] --> DA
-    ET --> AN
-    LI --> PY["Investigacion de nivel magister<br/>proyecto integrador"]
-```
+![Mapa de la parte 16: Investigación educativa](mapa.svg)
 
 ## 🧠 Marco de referencia
 

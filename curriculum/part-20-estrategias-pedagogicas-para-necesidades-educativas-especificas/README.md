@@ -36,18 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    DX["Diagnostico o antecedente"] --> BAR["Barrera concreta<br/>que impide participar"]
-    BAR --> ACC["Acceso<br/>como llega la informacion"]
-    BAR --> ORG["Organizacion<br/>tiempo y tarea"]
-    BAR --> EVA["Evaluacion<br/>sin bajar exigencia"]
-    ACC --> REG["Registro del efecto"]
-    ORG --> REG
-    EVA --> REG
-    REG --> AJU["Mantener · ajustar · retirar"]
-    COD["Codocencia y coordinacion"] --> REG
-```
+![Mapa de la parte 20: Estrategias pedagógicas para necesidades educativas específicas](mapa.svg)
 
 ## 🧠 Marco de referencia
 

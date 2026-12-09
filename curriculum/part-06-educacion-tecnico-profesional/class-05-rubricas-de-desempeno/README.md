@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Descriptor"]
-    C --> A2["Nivel de desempeño"]
-    C --> A3["Acuerdo entre<br/>evaluadores"]
-    C --> A4["Criterio crítico"]
-    A1 & A2 & A3 & A4 --> D{{"determinar los<br/>descriptores de cada<br/>nivel de desempeño para<br/>que la evaluación no<br/>dependa del…"}}
-    D --> E["Evidencia de aprendizaje<br/>una rúbrica de desempeño<br/>calibrada con evidencia<br/>de acuerdo entre dos<br/>evaluadores sobre…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Descriptor, Nivel de desempeño, Acuerdo entre evaluadores, Criterio crítico](flujo.svg)
 
 ## 📖 Desarrollo
 

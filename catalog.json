@@ -1,9 +1,9 @@
 {
  "programa": "Programa Integral de Pedagogía, Docencia y Ciencias del Aprendizaje",
- "version": "2.2.0",
+ "version": "3.0.0",
  "idioma": "es",
- "partes": 25,
- "clases": 300,
+ "partes": 28,
+ "clases": 336,
  "etapas": [
   {
    "id": "A",
@@ -63,7 +63,10 @@
     21,
     22,
     23,
-    24
+    24,
+    25,
+    26,
+    27
    ]
   }
  ],
@@ -226,7 +229,8 @@
    ],
    "lecturas": [
     "Naciones Unidas (1989). *Convención sobre los Derechos del Niño*, arts. 28 y 29.",
-    "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente)."
+    "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente).",
+    "McCowan, T. (2013). *Education as a Human Right: Principles for a Universal Entitlement to Learning*. Bloomsbury."
    ]
   },
   {
@@ -6988,6 +6992,868 @@
    "lecturas": [
     "Bryk, A. et al. (2015). *Learning to Improve*.",
     "Crehan, L. (2016). *Cleverlands*."
+   ]
+  },
+  {
+   "n": 301,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 1,
+   "titulo": "La EPJA como modalidad: norma, vías y población",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué vía de la modalidad corresponde a cada persona que consulta y con qué efectos",
+   "entregable": "una ficha de orientación con vía recomendada, efectos de la certificación y norma verificada",
+   "conceptos": [
+    "Modalidad educativa",
+    "Vía regular de adultos",
+    "Vía flexible",
+    "Validación de estudios"
+   ],
+   "lecturas": [
+    "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente).",
+    "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+    "Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40."
+   ]
+  },
+  {
+   "n": 302,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 2,
+   "titulo": "Trayectorias interrumpidas y reingreso",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar qué condición que produjo la salida sigue activa y qué respuesta de reingreso exige",
+   "entregable": "una cronología de trayectoria con condiciones activas y un plan de las primeras seis semanas",
+   "conceptos": [
+    "Escolaridad discontinua",
+    "Desvinculación progresiva",
+    "Factor de expulsión",
+    "Recompromiso educativo"
+   ],
+   "lecturas": [
+    "Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press.",
+    "Espinoza, O., Castillo, D., González, L. E., Loyola, J. & Santa Cruz, E. (2014). *Deserción escolar en Chile: un estudio de caso en relación con factores intraescolares*. Educación y Educadores, 17(1).",
+    "Ministerio de Educación de Chile. *Decreto 50, crea la modalidad educativa de reingreso* (edición vigente)."
+   ]
+  },
+  {
+   "n": 303,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 3,
+   "titulo": "Vínculo, pertenencia y bienestar en la EPJA",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar qué acompañamiento mínimo recibe cada persona y qué situaciones se derivan",
+   "entregable": "un protocolo de acompañamiento con contactos acordados, derivaciones y registro de resultados",
+   "conceptos": [
+    "Trato entre adultos",
+    "Sentido de pertenencia recuperada",
+    "Contacto acordado",
+    "Límite del acompañamiento"
+   ],
+   "lecturas": [
+    "Roorda, D., Koomen, H., Spilt, J. & Oort, F. (2011). *The Influence of Affective Teacher-Student Relationships on Students' School Engagement and Achievement*. Review of Educational Research, 81(4).",
+    "Noddings, N. (2005). *The Challenge to Care in Schools: An Alternative Approach to Education*. Teachers College Press.",
+    "Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2)."
+   ]
+  },
+  {
+   "n": 304,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 4,
+   "titulo": "Jóvenes que trabajan o cuidan",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar qué ajuste de tiempos y evidencias requiere quien trabaja o cuida",
+   "entregable": "un acuerdo de continuidad con mapa de tiempos, ajustes, entregas mínimas y fecha de revisión",
+   "conceptos": [
+    "Intensidad laboral",
+    "Estudiante cuidador",
+    "Efecto de selección",
+    "Acuerdo de continuidad"
+   ],
+   "lecturas": [
+    "Staff, J., Schulenberg, J. & Bachman, J. (2010). *Adolescent Work Intensity, School Performance, and Academic Engagement*. Sociology of Education, 83(3).",
+    "Monahan, K., Lee, J. & Steinberg, L. (2011). *Revisiting the Impact of Part-Time Work on Adolescent Adjustment*. Child Development, 82(1).",
+    "Joseph, S., Sempik, J., Leu, A. & Becker, S. (2020). *Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions*. Adolescent Research Review, 5."
+   ]
+  },
+  {
+   "n": 305,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 5,
+   "titulo": "Alfabetización de personas adultas",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md",
+   "estado_evidencia": "EMERGENTE",
+   "decision": "determinar qué componente de la lectura enseñar primero y en qué textos practicarlo",
+   "entregable": "un perfil de lectura y escritura por componentes con una secuencia de ocho sesiones",
+   "conceptos": [
+    "Alfabetización funcional",
+    "Práctica letrada",
+    "Perfil desigual de componentes",
+    "Texto de uso real"
+   ],
+   "lecturas": [
+    "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+    "Dehaene, S. et al. (2010). *How Learning to Read Changes the Cortical Networks for Vision and Language*. Science, 330(6009).",
+    "Kalman, J. (2004). *Saber lo que es la letra: una experiencia de lectoescritura con mujeres de Mixquic*. Siglo XXI."
+   ]
+  },
+  {
+   "n": 306,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 6,
+   "titulo": "Numeracidad adulta",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md",
+   "estado_evidencia": "EMERGENTE",
+   "decision": "determinar qué demanda cuantitativa real organizará la enseñanza y qué formalización agregar",
+   "entregable": "tres sesiones que van de una situación real a su representación general y su transferencia",
+   "conceptos": [
+    "Numeracidad adulta",
+    "Matemática situada",
+    "Estrategia propia de cálculo",
+    "Puente de representación"
+   ],
+   "lecturas": [
+    "Nunes, T., Schliemann, A. & Carraher, D. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press.",
+    "Gal, I., Grotlüschen, A., Tout, D. & Kaiser, G. (2020). *Numeracy, Adult Education, and Vulnerable Adults: A Critical View of a Neglected Field*. ZDM Mathematics Education, 52.",
+    "OCDE (2024). *Survey of Adults Skills 2023: Chile*."
+   ]
+  },
+  {
+   "n": 307,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 7,
+   "titulo": "Reconocimiento de aprendizajes previos",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "determinar qué aprendizajes previos pueden reconocerse y cuáles requieren enseñanza",
+   "entregable": "un expediente de aprendizajes previos con evidencias, juicio por objetivo y plan para la brecha",
+   "conceptos": [
+    "Validación de saberes previos",
+    "Saber de oficio",
+    "Equivalencia curricular",
+    "Brecha residual"
+   ],
+   "lecturas": [
+    "Andersson, P. & Harris, J. (eds.) (2006). *Re-theorising the Recognition of Prior Learning*. NIACE.",
+    "Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing.",
+    "Cedefop (2023). *European Guidelines for Validating Non-Formal and Informal Learning*. Publications Office of the European Union."
+   ]
+  },
+  {
+   "n": 308,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 8,
+   "titulo": "Planificación modular en EPJA",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "determinar qué aprendizajes nucleares y qué conexiones debe asegurar cada módulo",
+   "entregable": "un mapa anual de módulos con núcleos, evidencias, puntos de reenganche y relaciones entre ellos",
+   "conceptos": [
+    "Módulo de aprendizaje",
+    "Aprendizaje nuclear",
+    "Punto de reenganche",
+    "Hilo de progresión"
+   ],
+   "lecturas": [
+    "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente).",
+    "Wiggins, G. & McTighe, J. (2005). *Understanding by Design*.",
+    "Wheelahan, L. (2007). *How Competency-Based Training Locks the Working Class out of Powerful Knowledge*. British Journal of Sociology of Education, 28(5)."
+   ]
+  },
+  {
+   "n": 309,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 9,
+   "titulo": "Evaluación, promoción y certificación en EPJA",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué evidencia respalda cada nota y qué ocurre con quien no cumple la asistencia",
+   "entregable": "un plan de evaluación del nivel con evidencias, reglas de promoción verificadas y excepciones",
+   "conceptos": [
+    "Promoción en adultos",
+    "Certificación habilitante",
+    "Excepción fundada",
+    "Evidencia acumulable"
+   ],
+   "lecturas": [
+    "Ministerio de Educación de Chile. *Decreto Exento 2169 de 2007, reglamento de evaluación y promoción de la educación básica y media de adultos* (edición vigente).",
+    "Looney, J. (2008). *Teaching, Learning and Assessment for Adults: Improving Foundation Skills*. OECD Publishing."
+   ]
+  },
+  {
+   "n": 310,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 10,
+   "titulo": "Educación en contextos de encierro",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar cómo sostener la continuidad de estudios frente a traslados, interrupciones y egreso",
+   "entregable": "un plan de aula en encierro con restricciones, contingencias, resguardos y ruta de egreso",
+   "conceptos": [
+    "Derecho a educarse en reclusión",
+    "Cultura de custodia",
+    "Continuidad al egreso",
+    "Reincidencia como indicador"
+   ],
+   "lecturas": [
+    "Bozick, R., Steele, J., Davis, L. & Turner, S. (2018). *Does Providing Inmates with Education Improve Postrelease Outcomes? A Meta-Analysis of Correctional Education Programs in the United States*. Journal of Experimental Criminology, 14(3).",
+    "Behan, C. (2014). *Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation*. Journal of Prison Education and Reentry, 1(1).",
+    "Naciones Unidas (2015). *Reglas Mínimas de las Naciones Unidas para el Tratamiento de los Reclusos (Reglas Nelson Mandela)*."
+   ]
+  },
+  {
+   "n": 311,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 11,
+   "titulo": "Aulas hospitalarias y atención domiciliaria",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué aprendizajes priorizar y cómo articular el trabajo con la escuela de origen",
+   "entregable": "un plan según estadía con prioridades, enlace, evidencias transferibles y protocolo de retorno",
+   "conceptos": [
+    "Pedagogía hospitalaria",
+    "Atención educativa domiciliaria",
+    "Escuela de origen",
+    "Docente enlace"
+   ],
+   "lecturas": [
+    "Ministerio de Educación de Chile. *Orientaciones pedagógicas y curriculares: Escuelas hospitalarias* (edición vigente).",
+    "Lum, A. et al. (2017). *Understanding the School Experiences of Children and Adolescents with Serious Chronic Illness: A Systematic Meta-Review*. Child: Care, Health and Development.",
+    "Capurso, M. & Dennis, J. (2017). *Key Educational Factors in the Education of Students with a Medical Condition*. Support for Learning, 32(2)."
+   ]
+  },
+  {
+   "n": 312,
+   "parte": 25,
+   "parte_titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 12,
+   "titulo": "Proyecto integrador: plan de una jornada EPJA que sostiene trayectorias",
+   "ruta": "curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "determinar qué cambios de la jornada se implementan primero y con qué señales se corregirán",
+   "entregable": "un plan de jornada con diagnóstico, módulos, apoyos, reglas, indicadores y responsables",
+   "conceptos": [
+    "Plan de jornada de adultos",
+    "Ruta individual",
+    "Permanencia desagregada",
+    "Compromiso de revisión"
+   ],
+   "lecturas": [
+    "Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2).",
+    "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+    "Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente)."
+   ]
+  },
+  {
+   "n": 313,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 1,
+   "titulo": "Reproducción, capital cultural y trayectorias",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar sobre qué mecanismo de desigualdad puede actuar tu establecimiento y cuál excede su alcance",
+   "entregable": "un análisis de trayectorias de una cohorte que separa diferencias de desempeño de diferencias de decisión",
+   "conceptos": [
+    "Violencia simbólica",
+    "Habitus",
+    "Efecto secundario del origen",
+    "Trayectoria educativa"
+   ],
+   "lecturas": [
+    "Bourdieu, P. & Passeron, J.-C. (1970). *La reproducción*.",
+    "Lareau, A. (2003). *Unequal Childhoods: Class, Race, and Family Life*. University of California Press.",
+    "Boudon, R. (1974). *Education, Opportunity, and Social Inequality*. Wiley."
+   ]
+  },
+  {
+   "n": 314,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 2,
+   "titulo": "Ciclo de las políticas educativas e implementación",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar en qué punto del recorrido entre la norma y el aula se está transformando una política concreta",
+   "entregable": "un mapa de implementación de una política vigente con actores, interpretaciones, recursos y puntos de desvío",
+   "conceptos": [
+    "Ventana de política",
+    "Burocracia de ventanilla",
+    "Construcción de sentido",
+    "Diseño de la medida"
+   ],
+   "lecturas": [
+    "Kingdon, J. (1984). *Agendas, Alternatives, and Public Policies*. Little, Brown.",
+    "Lipsky, M. (1980). *Street-Level Bureaucracy*. Russell Sage Foundation.",
+    "Spillane, J., Reiser, B. & Reimer, T. (2002). *Policy Implementation and Cognition: Reframing and Refocusing Implementation Research*. Review of Educational Research."
+   ]
+  },
+  {
+   "n": 315,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 3,
+   "titulo": "Gobernanza y aseguramiento de la calidad en Chile",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué organismo o nivel tiene atribución sobre un problema concreto de tu establecimiento",
+   "entregable": "una matriz de atribuciones con organismo, fundamento legal, plazo y vía de reclamo para situaciones reales",
+   "conceptos": [
+    "Atribución legal",
+    "Servicio Local de Educación Pública",
+    "Fiscalización normativa",
+    "Ordenación de establecimientos"
+   ],
+   "lecturas": [
+    "Ley 20.529 (2011). *Sistema Nacional de Aseguramiento de la Calidad de la Educación, Chile* (edición vigente).",
+    "Ley 21.040 (2017). *Sistema de Educación Pública, Chile* (edición vigente).",
+    "Falabella, A. (2015). *El mercado escolar en Chile y el surgimiento de la Nueva Gestión Pública*. Educação & Sociedade."
+   ]
+  },
+  {
+   "n": 316,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 4,
+   "titulo": "Financiamiento del sistema: fórmulas e incentivos",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "determinar qué incentivo crea la fórmula de financiamiento sobre una decisión de tu establecimiento",
+   "entregable": "un análisis de sensibilidad del ingreso escolar ante cambios de asistencia y matrícula, con sus efectos probables",
+   "conceptos": [
+    "Subvención por asistencia",
+    "Financiamiento basal",
+    "Equidad vertical",
+    "Función de producción educativa"
+   ],
+   "lecturas": [
+    "Ministerio de Educación de Chile (1998). *Decreto con Fuerza de Ley 2 sobre subvención del Estado a establecimientos educacionales* (edición vigente).",
+    "Hanushek, E. (2003). *The Failure of Input-Based Schooling Policies*. The Economic Journal.",
+    "Jackson, C. K., Johnson, R. & Persico, C. (2016). *The Effects of School Spending on Educational and Economic Outcomes*. The Quarterly Journal of Economics."
+   ]
+  },
+  {
+   "n": 317,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 5,
+   "titulo": "Capital humano y señalización: cuánto vale estudiar",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "determinar qué se puede prometer a un estudiante sobre el retorno de una opción formativa",
+   "entregable": "una ficha de orientación que separa retorno esperado, incertidumbre, costos y fines no económicos",
+   "conceptos": [
+    "Capital humano",
+    "Señal de mercado",
+    "Efecto diploma",
+    "Retorno social"
+   ],
+   "lecturas": [
+    "Schultz, T. (1961). *Investment in Human Capital*. American Economic Review.",
+    "Becker, G. (1964). *Human Capital*. National Bureau of Economic Research y Columbia University Press.",
+    "Spence, M. (1973). *Job Market Signaling*. The Quarterly Journal of Economics."
+   ]
+  },
+  {
+   "n": 318,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 6,
+   "titulo": "Mercado, elección escolar y segregación",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "determinar qué reglas de elección y admisión defenderías y qué efecto indeseado vigilarías",
+   "entregable": "un informe de dos posiciones sobre admisión escolar, con sus supuestos, evidencia y condiciones de revisión",
+   "conceptos": [
+    "Cuasimercado escolar",
+    "Subsidio a la demanda",
+    "Descreme",
+    "Elección efectiva"
+   ],
+   "lecturas": [
+    "Friedman, M. (1955). *The Role of Government in Education*. En R. Solo (ed.), Economics and the Public Interest. Rutgers University Press.",
+    "Hsieh, C.-T. & Urquiola, M. (2006). *The Effects of Generalized School Choice on Achievement and Stratification: Evidence from Chile's Voucher Program*. Journal of Public Economics.",
+    "Valenzuela, J. P., Bellei, C. & de los Ríos, D. (2014). *Socioeconomic School Segregation in a Market-Oriented Educational System: The Case of Chile*. Journal of Education Policy."
+   ]
+  },
+  {
+   "n": 319,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 7,
+   "titulo": "Rendición de cuentas y sus efectos",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "decidir qué consecuencias asociar a un indicador y qué resguardos exigir contra su distorsión",
+   "entregable": "un registro de efectos previstos e indeseados de un indicador con señales de alerta verificables",
+   "conceptos": [
+    "Consecuencias asociadas",
+    "Principio de Campbell",
+    "Inflación de puntajes",
+    "Responsabilidad recíproca"
+   ],
+   "lecturas": [
+    "Campbell, D. (1979). *Assessing the Impact of Planned Social Change*. Evaluation and Program Planning.",
+    "Koretz, D. (2017). *The Testing Charade*. University of Chicago Press.",
+    "Dee, T. & Jacob, B. (2011). *The Impact of No Child Left Behind on Student Achievement*. Journal of Policy Analysis and Management."
+   ]
+  },
+  {
+   "n": 320,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 8,
+   "titulo": "Carrera y desarrollo profesional docente",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué apoyo concreto necesita cada docente según su momento de carrera y quién lo provee",
+   "entregable": "un plan de desarrollo profesional por momento de carrera, con apoyos, tiempo protegido y fuente normativa",
+   "conceptos": [
+    "Tramo profesional",
+    "Inducción con mentoría",
+    "Portafolio docente",
+    "Capital profesional colectivo"
+   ],
+   "lecturas": [
+    "Ley 20.903 (2016). *Sistema de Desarrollo Profesional Docente, Chile* (edición vigente).",
+    "Ruffinelli, A. (2016). *Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización*. Estudios Pedagógicos.",
+    "Mizala, A. & Schneider, B. R. (2014). *Negotiating Education Reform: Teacher Evaluations and Incentives in Chile (1990-2010)*. Governance."
+   ]
+  },
+  {
+   "n": 321,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 9,
+   "titulo": "Derechos y deberes laborales docentes",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué norma rige una situación laboral docente y por qué vía corresponde plantearla",
+   "entregable": "una ficha de caso laboral con régimen aplicable, fuentes vigentes, plazos, vías e interrogantes para asesoría",
+   "conceptos": [
+    "Régimen laboral aplicable",
+    "Horas no lectivas",
+    "Titularidad y contrata",
+    "Reglamento interno"
+   ],
+   "lecturas": [
+    "Ley 19.070 (1991). *Estatuto de los Profesionales de la Educación, Chile* (edición vigente).",
+    "Biblioteca del Congreso Nacional de Chile. *Código del Trabajo* (edición vigente).",
+    "Cornejo Chávez, R. (2009). *Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile*. Educação & Sociedade."
+   ]
+  },
+  {
+   "n": 322,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 10,
+   "titulo": "Participación y actores de la política escolar",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "determinar quién participa en una decisión, con qué poder y cómo sabrá qué pasó con su aporte",
+   "entregable": "un diseño de consulta con mapa de actores, grado de influencia, representación y devolución escrita",
+   "conceptos": [
+    "Consejo escolar",
+    "Participación auténtica",
+    "Voz estudiantil",
+    "Organización gremial docente"
+   ],
+   "lecturas": [
+    "Anderson, G. (1998). *Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education*. American Educational Research Journal.",
+    "Moe, T. (2011). *Special Interest: Teachers Unions and America's Public Schools*. Brookings Institution Press.",
+    "Bascia, N. (ed.) (2015). *Teacher Unions in Public Education*. Palgrave Macmillan."
+   ]
+  },
+  {
+   "n": 323,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 11,
+   "titulo": "Evidencia y costo-efectividad en la política",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "determinar qué alternativa ofrece más efecto esperado por los recursos disponibles y con qué incertidumbre",
+   "entregable": "una comparación de dos alternativas con costos por ingredientes, evidencia de efecto y factores de apoyo",
+   "conceptos": [
+    "Uso instrumental y simbólico",
+    "Método de los ingredientes",
+    "Razón costo-efectividad",
+    "Factores de apoyo"
+   ],
+   "lecturas": [
+    "Weiss, C. (1979). *The Many Meanings of Research Utilization*. Public Administration Review.",
+    "Levin, H., McEwan, P., Belfield, C., Bowden, A. B. & Shand, R. (2018). *Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis*. SAGE.",
+    "Kraft, M. (2020). *Interpreting Effect Sizes of Education Interventions*. Educational Researcher."
+   ]
+  },
+  {
+   "n": 324,
+   "parte": 26,
+   "parte_titulo": "Política, sociología y economía de la educación",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 12,
+   "titulo": "Proyecto integrador: informe de decisión de política",
+   "ruta": "curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "determinar qué alternativa recomendar, a qué nivel de decisión y bajo qué condiciones revisarla",
+   "entregable": "un informe de decisión de política con diagnóstico, mapa de actores, alternativas comparadas y plan de seguimiento",
+   "conceptos": [
+    "Nota de política",
+    "Matriz de alternativas",
+    "Viabilidad política",
+    "Cláusula de revisión"
+   ],
+   "lecturas": [
+    "Bardach, E. & Patashnik, E. (2020). *A Practical Guide for Policy Analysis*. CQ Press.",
+    "Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change."
+   ]
+  },
+  {
+   "n": 325,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 1,
+   "titulo": "Formación ciudadana y su marco chileno",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué aprendizajes ciudadanos asumirá cada nivel y asignatura, y cómo se comprobará que ocurrieron",
+   "entregable": "una matriz anual de formación ciudadana con objetivos, asignaturas responsables, acciones y evidencia de logro",
+   "conceptos": [
+    "Plan de Formación Ciudadana",
+    "Concepción de ciudadano",
+    "Cultura democrática escolar",
+    "Efeméride sustitutiva"
+   ],
+   "lecturas": [
+    "Ley 20.911 (2016). *Crea el Plan de Formación Ciudadana, Chile*.",
+    "Cox, C. & Castillo, J. C. (eds.) (2015). *Aprendizaje de la ciudadanía: contextos, experiencias y resultados*. Ediciones UC.",
+    "Westheimer, J. & Kahne, J. (2004). *What Kind of Citizen? The Politics of Educating for Democracy*. American Educational Research Journal."
+   ]
+  },
+  {
+   "n": 326,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 2,
+   "titulo": "Discusión de temas controversiales",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "determinar si la cuestión se enseñará como abierta o como zanjada y qué harás con tu postura personal",
+   "entregable": "una secuencia de discusión con clasificación fundamentada de la cuestión, materiales equilibrados, normas y registro de participación",
+   "conceptos": [
+    "Criterio epistémico",
+    "Criterio conductual",
+    "Reserva docente",
+    "Cuestión zanjada"
+   ],
+   "lecturas": [
+    "Hess, D. & McAvoy, P. (2015). *The Political Classroom*.",
+    "Hand, M. (2008). *What Should We Teach as Controversial? A Defense of the Epistemic Criterion*. Educational Theory.",
+    "Toledo, M., Magendzo, A., Gutiérrez, V. & Iglesias, R. (2015). *Enseñanza de «temas controversiales» en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores*. Estudios Pedagógicos."
+   ]
+  },
+  {
+   "n": 327,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 3,
+   "titulo": "Participación y democracia escolar",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md",
+   "estado_evidencia": "EMERGENTE",
+   "decision": "definir sobre qué materias decidirán, serán consultados o solo serán informados los estudiantes",
+   "entregable": "un mapa de participación con materias, grado de influencia, representación, plazos de respuesta y registro de acuerdos",
+   "conceptos": [
+    "Participación simbólica",
+    "Influencia declarada",
+    "Audiencia responsable",
+    "Representación estrecha"
+   ],
+   "lecturas": [
+    "Lundy, L. (2007). *'Voice' is not enough: Conceptualising Article 12 of the United Nations Convention on the Rights of the Child*. British Educational Research Journal.",
+    "Mager, U. & Nowak, P. (2012). *Effects of Student Participation in Decision Making at School*. Educational Research Review.",
+    "Hart, R. (1992). *Children's Participation: From Tokenism to Citizenship*. UNICEF."
+   ]
+  },
+  {
+   "n": 328,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 4,
+   "titulo": "Educación para el desarrollo sostenible",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "escoger un problema de sostenibilidad local y las competencias que el estudiante deberá demostrar al analizarlo",
+   "entregable": "una unidad interdisciplinaria sobre un problema local con mapa de actores, tensiones, alternativas y criterios de evaluación",
+   "conceptos": [
+    "Pensamiento sistémico",
+    "Pensamiento anticipatorio",
+    "Tensión de sostenibilidad",
+    "Ambientalismo de gesto"
+   ],
+   "lecturas": [
+    "UNESCO (2020). *Education for Sustainable Development: A Roadmap*.",
+    "Wiek, A., Withycombe, L. & Redman, C. (2011). *Key Competencies in Sustainability: A Reference Framework for Academic Program Development*. Sustainability Science.",
+    "Jickling, B. & Wals, A. (2008). *Globalization and Environmental Education: Looking Beyond Sustainable Development*. Journal of Curriculum Studies."
+   ]
+  },
+  {
+   "n": 329,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 5,
+   "titulo": "Cambio climático y ecoansiedad",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md",
+   "estado_evidencia": "EMERGENTE",
+   "decision": "determinar qué contenidos, acciones y resguardos emocionales tendrá tu secuencia sobre cambio climático",
+   "entregable": "una secuencia climática con evidencia graduada por certeza, espacio para emociones, acciones posibles y criterios de derivación",
+   "conceptos": [
+    "Mitigación y adaptación",
+    "Ecoansiedad",
+    "Esperanza constructiva",
+    "Alarmismo paralizante"
+   ],
+   "lecturas": [
+    "Monroe, M., Plate, R., Oxarart, A., Bowers, A. & Chaves, W. (2019). *Identifying Effective Climate Change Education Strategies: A Systematic Review of the Research*. Environmental Education Research.",
+    "Ojala, M. (2012). *Hope and Climate Change: The Importance of Hope for Environmental Engagement among Young People*. Environmental Education Research.",
+    "Pihkala, P. (2020). *Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety*. Sustainability."
+   ]
+  },
+  {
+   "n": 330,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 6,
+   "titulo": "Alfabetización mediática e informacional",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "escoger qué preguntas de análisis y qué producción mediática practicará tu curso y con qué evidencia",
+   "entregable": "una secuencia de análisis y producción de mensajes con preguntas clave, rúbrica y comparación entre desempeño inicial y final",
+   "conceptos": [
+    "Representación mediática",
+    "Intención del emisor",
+    "Economía de la atención",
+    "Cinismo mediático"
+   ],
+   "lecturas": [
+    "Buckingham, D. (2003). *Media Education: Literacy, Learning and Contemporary Culture*. Polity.",
+    "Jeong, S.-H., Cho, H. & Hwang, Y. (2012). *Media Literacy Interventions: A Meta-Analytic Review*. Journal of Communication.",
+    "UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely*."
+   ]
+  },
+  {
+   "n": 331,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 7,
+   "titulo": "Desinformación y verificación",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md",
+   "estado_evidencia": "EMERGENTE",
+   "decision": "establecer qué rutina de verificación aplicarán los estudiantes y cómo responderá la escuela ante un rumor propio",
+   "entregable": "un protocolo de verificación con bitácora de búsqueda, escala de conclusiones y respuesta institucional ante rumores",
+   "conceptos": [
+    "Información errónea",
+    "Desinformación deliberada",
+    "Inoculación psicológica",
+    "Corrección sin amplificación"
+   ],
+   "lecturas": [
+    "Wineburg, S., Breakstone, J., McGrew, S., Smith, M. & Ortega, T. (2022). *Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes*. Journal of Educational Psychology.",
+    "Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S. & Lewandowsky, S. (2022). *Psychological Inoculation Improves Resilience against Misinformation on Social Media*. Science Advances.",
+    "Wardle, C. & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe."
+   ]
+  },
+  {
+   "n": 332,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 8,
+   "titulo": "Educación financiera",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md",
+   "estado_evidencia": "EN-DEBATE",
+   "decision": "priorizar qué decisiones financieras enseñar, en qué momento de la trayectoria y con qué medida de logro",
+   "entregable": "una secuencia sobre una decisión financiera cercana con cálculo, comparación de alternativas, derechos del consumidor y evaluación",
+   "conceptos": [
+    "Alfabetización financiera",
+    "Enseñanza oportuna",
+    "Interés compuesto",
+    "Responsabilización individual"
+   ],
+   "lecturas": [
+    "Kaiser, T., Lusardi, A., Menkhoff, L. & Urban, C. (2022). *Financial Education Affects Financial Knowledge and Downstream Behaviors*. Journal of Financial Economics.",
+    "Fernandes, D., Lynch, J. & Netemeyer, R. (2014). *Financial Literacy, Financial Education, and Downstream Financial Behaviors*. Management Science.",
+    "Willis, L. (2011). *The Financial Education Fallacy*. American Economic Review."
+   ]
+  },
+  {
+   "n": 333,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 9,
+   "titulo": "Género y equidad en el aula",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md",
+   "estado_evidencia": "CONSISTENTE",
+   "decision": "determinar qué práctica de interacción, asignación de roles o material modificarás a partir de lo observado",
+   "entregable": "un registro de observación de interacciones con análisis por grupo, cambio acordado y segunda medición comparable",
+   "conceptos": [
+    "Expectativa diferenciada",
+    "Distribución de la palabra",
+    "Estereotipo de brillantez",
+    "Segregación de roles"
+   ],
+   "lecturas": [
+    "Robinson-Cimpian, J., Lubienski, S., Ganley, C. & Copur-Gencturk, Y. (2014). *Teachers' Perceptions of Students' Mathematics Proficiency May Exacerbate Early Gender Gaps in Achievement*. Developmental Psychology.",
+    "Bian, L., Leslie, S.-J. & Cimpian, A. (2017). *Gender Stereotypes about Intellectual Ability Emerge Early and Influence Children's Interests*. Science.",
+    "Sadker, M. & Sadker, D. (1994). *Failing at Fairness: How America's Schools Cheat Girls*. Scribner."
+   ]
+  },
+  {
+   "n": 334,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 10,
+   "titulo": "Derechos humanos y memoria",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md",
+   "estado_evidencia": "MARCO-NORMATIVO",
+   "decision": "determinar qué se presentará como hecho documentado, qué como interpretación en debate y qué resguardos acompañarán la actividad",
+   "entregable": "una secuencia de memoria con corpus de fuentes identificadas, distinción de planos, resguardos y evaluación del razonamiento histórico",
+   "conceptos": [
+    "Universalidad de derechos",
+    "Memoria en disputa",
+    "Hecho documentado",
+    "Garantía de no repetición"
+   ],
+   "lecturas": [
+    "Jelin, E. (2002). *Los trabajos de la memoria*. Siglo XXI de España Editores.",
+    "Magendzo, A. (2006). *Educación en derechos humanos: un desafío para los docentes de hoy*. LOM Ediciones.",
+    "Comisión Nacional de Verdad y Reconciliación (1991). *Informe de la Comisión Nacional de Verdad y Reconciliación*."
+   ]
+  },
+  {
+   "n": 335,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 11,
+   "titulo": "Acción comunitaria con estudiantes",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "definir qué problema, aliados y formas de acción son pertinentes, seguros y no partidistas para tu curso",
+   "entregable": "un plan de acción comunitaria con diagnóstico de recursos, pregunta investigada, acción, resguardos y devolución a la comunidad",
+   "conceptos": [
+    "Investigación acción juvenil",
+    "Mapa de activos",
+    "Incidencia legítima",
+    "Instrumentalización estudiantil"
+   ],
+   "lecturas": [
+    "Mirra, N., Garcia, A. & Morrell, E. (2016). *Doing Youth Participatory Action Research: Transforming Inquiry with Researchers, Educators, and Students*. Routledge.",
+    "Ozer, E. (2017). *Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development*. Child Development Perspectives.",
+    "Kretzmann, J. & McKnight, J. (1993). *Building Communities from the Inside Out: A Path Toward Finding and Mobilizing a Community's Assets*. ACTA Publications."
+   ]
+  },
+  {
+   "n": 336,
+   "parte": 27,
+   "parte_titulo": "Ciudadanía, sostenibilidad y medios",
+   "etapa": "F",
+   "etapa_nombre": "Etapa F — Especialización y desafíos contemporáneos",
+   "clase": 12,
+   "titulo": "Proyecto integrador: plan anual de ciudadanía, sostenibilidad y medios",
+   "ruta": "curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md",
+   "estado_evidencia": "PRACTICA-PROFESIONAL",
+   "decision": "priorizar tres aprendizajes del año y decidir qué actividades se mantienen, se transforman o se abandonan",
+   "entregable": "un plan anual integrado con prioridades, calendario, responsables, protocolos, evidencia de logro y criterios de revisión",
+   "conceptos": [
+    "Priorización curricular ciudadana",
+    "Cadena de resultados",
+    "Línea de base ciudadana",
+    "Abandono planificado"
+   ],
+   "lecturas": [
+    "Bryk, A. et al. (2015). *Learning to Improve*.",
+    "Geboers, E., Geijsel, F., Admiraal, W. & ten Dam, G. (2013). *Review of the Effects of Citizenship Education*. Educational Research Review.",
+    "Schulz, W. et al. (2025). *Education for Citizenship in Times of Global Challenge: IEA International Civic and Citizenship Education Study 2022 International Report*. Springer."
    ]
   }
  ]

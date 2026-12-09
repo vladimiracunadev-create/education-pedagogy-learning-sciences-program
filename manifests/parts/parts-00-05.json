@@ -17,7 +17,7 @@
       "Identificar el marco de derechos y deberes que enmarca cualquier decisión docente en Chile",
       "Argumentar qué entiende por calidad y por equidad un sistema educativo concreto, y con qué indicadores lo mide"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    F[\"Para que educamos<br/>fines y valores\"] --> H[\"Historia<br/>de donde viene la practica\"]\n    F --> FIL[\"Filosofia<br/>que justifica la decision\"]\n    H --> S[\"Sistema educativo<br/>estructura y gobierno\"]\n    FIL --> E[\"Etica profesional<br/>limites del rol docente\"]\n    S --> D[\"Derecho a la educacion<br/>garantias exigibles\"]\n    E --> D\n    D --> C{{\"Calidad y equidad<br/>que se mide y que se omite\"}}\n    S --> C\n    C --> P[\"Mapa del sistema<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    F[\"Para qué educamos<br/>fines y valores\"] --> H[\"Historia<br/>de dónde viene la práctica\"]\n    F --> FIL[\"Filosofía<br/>que justifica la decisión\"]\n    H --> S[\"Sistema educativo<br/>estructura y gobierno\"]\n    FIL --> E[\"Ética profesional<br/>límites del rol docente\"]\n    S --> D[\"Derecho a la educación<br/>garantias exigibles\"]\n    E --> D\n    D --> C{{\"Calidad y equidad<br/>qué se mide y qué se omite\"}}\n    S --> C\n    C --> P[\"Mapa del sistema<br/>proyecto integrador\"]\n```",
     "marco": [
       "tradición pedagógica occidental y latinoamericana: de Comenio a Freire",
       "filosofía de la educación: fines, autoridad, autonomía y formación del juicio",
@@ -100,7 +100,7 @@
       "Programar práctica de recuperación y espaciado en un plan real de asignatura",
       "Refutar con evidencia los neuromitos más extendidos, incluidos los que usan tus colegas"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    A[\"Atencion<br/>recurso escaso y selectivo\"] --> MT[\"Memoria de trabajo<br/>capacidad limitada\"]\n    MT --> CC{{\"Carga cognitiva<br/>intrinseca · pertinente · inutil\"}}\n    CC --> MLP[\"Memoria de largo plazo<br/>esquemas organizados\"]\n    MLP --> R[\"Practica de recuperacion<br/>y espaciado\"]\n    R --> MLP\n    MLP --> T[\"Transferencia<br/>uso en contexto nuevo\"]\n    MET[\"Metacognicion<br/>y autorregulacion\"] --> R\n    MOT[\"Motivacion<br/>autonomia · competencia · vinculo\"] --> A\n    T --> D[\"Diseno basado en evidencia<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    A[\"Atención<br/>recurso escaso y selectivo\"] --> MT[\"Memoria de trabajo<br/>capacidad limitada\"]\n    MT --> CC{{\"Carga cognitiva<br/>intrínseca · pertinente · inútil\"}}\n    CC --> MLP[\"Memoria de largo plazo<br/>esquemas organizados\"]\n    MLP --> R[\"Práctica de recuperación<br/>y espaciado\"]\n    R --> MLP\n    MLP --> T[\"Transferencia<br/>uso en contexto nuevo\"]\n    MET[\"Metacognición<br/>y autorregulación\"] --> R\n    MOT[\"Motivación<br/>autonomía · competencia · vínculo\"] --> A\n    T --> D[\"Diseño basado en evidencia<br/>proyecto integrador\"]\n```",
     "marco": [
       "arquitectura cognitiva: memoria de trabajo, memoria de largo plazo y esquemas",
       "teoría de la carga cognitiva y sus efectos instruccionales",
@@ -183,7 +183,7 @@
       "Distinguir una variación esperable de una señal que amerita derivación profesional",
       "Identificar afirmaciones sobre el cerebro en desarrollo que la evidencia no sostiene"
     ],
-    "mapa": "```mermaid\nflowchart LR\n    P[\"Prenatal y<br/>primera infancia\"] --> N[\"Ninez media\"]\n    N --> AD[\"Adolescencia\"]\n    AD --> AE[\"Adultez emergente<br/>y adultez\"]\n    AE --> EN[\"Envejecimiento y<br/>aprendizaje permanente\"]\n    subgraph Dominios que avanzan a la vez\n      M[\"Motor y sensorial\"]\n      L[\"Lenguaje\"]\n      C[\"Cognitivo\"]\n      S[\"Socioemocional y apego\"]\n    end\n    P --- M\n    P --- L\n    N --- C\n    AD --- S\n    EN --> V{{\"Diferencias individuales<br/>rango normal vs senal de alerta\"}}\n    V --> TR[\"Trayectoria de desarrollo<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart LR\n    P[\"Prenatal y<br/>primera infancia\"] --> N[\"Niñez media\"]\n    N --> AD[\"Adolescencia\"]\n    AD --> AE[\"Adultez emergente<br/>y adultez\"]\n    AE --> EN[\"Envejecimiento y<br/>aprendizaje permanente\"]\n    subgraph Dominios que avanzan a la vez\n      M[\"Motor y sensorial\"]\n      L[\"Lenguaje\"]\n      C[\"Cognitivo\"]\n      S[\"Socioemocional y apego\"]\n    end\n    P --- M\n    P --- L\n    N --- C\n    AD --- S\n    EN --> V{{\"Diferencias individuales<br/>rango normal vs señal de alerta\"}}\n    V --> TR[\"Trayectoria de desarrollo<br/>proyecto integrador\"]\n```",
     "marco": [
       "modelos clásicos del desarrollo cognitivo y sociocultural, con sus límites reconocidos",
       "teoría del apego y evidencia sobre interacción sensible temprana",
@@ -266,7 +266,7 @@
       "Documentar aprendizaje mediante observación sistemática en vez de pruebas",
       "Construir alianza con la familia como parte del diseño y no como comunicación posterior"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PR[\"Principios del nivel<br/>bienestar · juego · singularidad\"] --> AM[\"Ambiente<br/>espacio · materiales · tiempo\"]\n    PR --> IN[\"Interaccion sensible<br/>lenguaje que amplia\"]\n    AM --> EX[\"Experiencias intencionadas\"]\n    IN --> EX\n    EX --> NUC[\"Nucleos<br/>lenguaje · matematica · corporalidad · arte · entorno\"]\n    NUC --> OB[\"Observacion y<br/>documentacion pedagogica\"]\n    OB --> FA[\"Familia y comunidad\"]\n    FA --> EX\n    OB --> PY[\"Experiencia parvularia<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PR[\"Principios del nivel<br/>bienestar · juego · singularidad\"] --> AM[\"Ambiente<br/>espacio · materiales · tiempo\"]\n    PR --> IN[\"Interacción sensible<br/>lenguaje que amplía\"]\n    AM --> EX[\"Experiencias intencionadas\"]\n    IN --> EX\n    EX --> NUC[\"Núcleos<br/>lenguaje · matemática · corporalidad · arte · entorno\"]\n    NUC --> OB[\"Observación y<br/>documentación pedagógica\"]\n    OB --> FA[\"Familia y comunidad\"]\n    FA --> EX\n    OB --> PY[\"Experiencia parvularia<br/>proyecto integrador\"]\n```",
     "marco": [
       "Bases Curriculares de la Educación Parvularia (Mineduc, Chile) y sus ámbitos y núcleos",
       "prácticas apropiadas al desarrollo y evidencia sobre calidad de programas iniciales",
@@ -349,7 +349,7 @@
       "Planificar una unidad completa con alineamiento entre objetivos, actividades y evaluación",
       "Recoger evidencia formativa en clase y ajustar la enseñanza con ella dentro de la misma semana"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    L[\"Lectura<br/>decodificacion + vocabulario + comprension\"] --> ES[\"Escritura<br/>proceso y revision\"]\n    M[\"Matematica<br/>fluidez + sentido numerico + problemas\"] --> CI[\"Ciencias<br/>indagacion con explicacion\"]\n    L --> HI[\"Historia y ciudadania\"]\n    CI --> HI\n    ES --> HI\n    HI --> PL[\"Planificacion de unidades\"]\n    M --> PL\n    PL --> EV{{\"Evaluacion formativa<br/>evidencia en clase\"}}\n    EV --> AJ[\"Ajuste de la ensenanza\"]\n    AJ --> PL\n    EV --> PY[\"Unidad interdisciplinaria<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    L[\"Lectura<br/>decodificación + vocabulario + comprensión\"] --> ES[\"Escritura<br/>proceso y revisión\"]\n    M[\"Matemática<br/>fluidez + sentido numérico + problemas\"] --> CI[\"Ciencias<br/>indagación con explicación\"]\n    L --> HI[\"Historia y ciudadanía\"]\n    CI --> HI\n    ES --> HI\n    HI --> PL[\"Planificación de unidades\"]\n    M --> PL\n    PL --> EV{{\"Evaluación formativa<br/>evidencia en clase\"}}\n    EV --> AJ[\"Ajuste de la enseñanza\"]\n    AJ --> PL\n    EV --> PY[\"Unidad interdisciplinaria<br/>proyecto integrador\"]\n```",
     "marco": [
       "ciencia de la lectura: conciencia fonológica, decodificación, fluidez, vocabulario y comprensión",
       "trayectorias de aprendizaje en matemática temprana y resolución de problemas",
@@ -432,7 +432,7 @@
       "Conectar el contenido con identidad, pertinencia y proyección del estudiante",
       "Evaluar de forma auténtica sin perder validez ni comparabilidad"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    AD[\"Adolescencia<br/>identidad · pertenencia · justicia\"] --> AU[\"Autoridad pedagogica<br/>consistencia y competencia\"]\n    AD --> MO[\"Motivacion<br/>autonomia · relevancia · pertenencia\"]\n    AU --> GA[\"Gestion de aula\"]\n    MO --> ME[\"Metodologias activas<br/>proyectos · problemas · debate\"]\n    GA --> ME\n    ME --> EA{{\"Evaluacion autentica<br/>desempeno real con rubrica\"}}\n    MO --> OV[\"Orientacion vocacional<br/>y ciudadania digital\"]\n    EA --> PY[\"Desafio de educacion media<br/>proyecto integrador\"]\n    OV --> PY\n```",
+    "mapa": "```mermaid\nflowchart TB\n    AD[\"Adolescencia<br/>identidad · pertenencia · justicia\"] --> AU[\"Autoridad pedagógica<br/>consistencia y competencia\"]\n    AD --> MO[\"Motivación<br/>autonomía · relevancia · pertenencia\"]\n    AU --> GA[\"Gestión de aula\"]\n    MO --> ME[\"Metodologías activas<br/>proyectos · problemas · debate\"]\n    GA --> ME\n    ME --> EA{{\"Evaluación auténtica<br/>desempeño real con rúbrica\"}}\n    MO --> OV[\"Orientación vocacional<br/>y ciudadanía digital\"]\n    EA --> PY[\"Desafío de educación media<br/>proyecto integrador\"]\n    OV --> PY\n```",
     "marco": [
       "desarrollo adolescente: sensibilidad social, búsqueda de autonomía y toma de decisiones",
       "ajuste entre etapa evolutiva y ambiente escolar como explicación del desenganche",

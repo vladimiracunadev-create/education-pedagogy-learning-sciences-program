@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Tarea de desempeño"]
-    C --> A2["Amenaza a la validez"]
-    C --> A3["Varianza irrelevante"]
-    C --> A4["Control"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué amenaza a<br/>la validez introduce tu<br/>tarea auténtica y cómo<br/>la controlarás"}}
-    D --> E["Evidencia de aprendizaje<br/>una tarea de desempeño<br/>auténtico con análisis<br/>de amenazas a la validez<br/>y sus controles"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Tarea de desempeño, Amenaza a la validez, Varianza irrelevante, Control](flujo.svg)
 
 ## 📖 Desarrollo
 

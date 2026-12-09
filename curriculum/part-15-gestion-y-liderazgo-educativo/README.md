@@ -35,19 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    DI["Diagnostico institucional<br/>datos y evidencia"] --> FO["Foco de mejora<br/>acotado y verificable"]
-    FO --> LP["Liderazgo pedagogico<br/>participar del aprendizaje docente"]
-    LP --> OB["Observacion de clases"]
-    OB --> RF["Retroalimentacion<br/>sobre la practica"]
-    RF --> CPA["Comunidad profesional<br/>de aprendizaje"]
-    CPA --> CI{{"Ciclo de mejora<br/>probar · medir · ajustar"}}
-    CI --> IND["Indicadores<br/>que informan decisiones"]
-    IND --> DI
-    CONF["Confianza relacional"] --> CPA
-    CI --> PY["Plan de mejora institucional<br/>proyecto integrador"]
-```
+![Mapa de la parte 15: Gestión y liderazgo educativo](mapa.svg)
 
 ## 🧠 Marco de referencia
 

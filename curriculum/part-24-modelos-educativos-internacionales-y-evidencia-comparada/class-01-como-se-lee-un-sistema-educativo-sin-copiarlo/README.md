@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Mecanismo"]
-    C --> A2["Equivalencia funcional"]
-    C --> A3["Condición de<br/>transferencia"]
-    C --> A4["Efecto de fachada"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué mecanismo<br/>explica el resultado del<br/>sistema que te interesa<br/>y qué condición lo…"}}
-    D --> E["Evidencia de aprendizaje<br/>una ficha de sistema con<br/>mecanismo, contexto,<br/>evidencia disponible y<br/>condición de<br/>transferencia"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Mecanismo, Equivalencia funcional, Condición de transferencia, Efecto de fachada](flujo.svg)
 
 ## 📖 Desarrollo
 

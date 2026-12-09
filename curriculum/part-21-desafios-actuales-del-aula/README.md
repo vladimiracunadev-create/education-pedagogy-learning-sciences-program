@@ -36,19 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    SEN["Perdida de sentido<br/>y desenganche"] --> AUS["Ausentismo cronico"]
-    CONF["Conflicto entre pares"] --> ACO["Acoso sostenido"]
-    ACO --> CIB["Ciberacoso"]
-    DES["Desregulacion emocional"] --> AGR["Conducta agresiva"]
-    AGR --> PROT["Protocolo institucional"]
-    ACO --> PROT
-    AUS --> PROT
-    PROT --> MED["Mediacion y reparacion"]
-    PROT --> DER["Derivacion a red externa"]
-    MED --> IND["Indicadores de convivencia"]
-```
+![Mapa de la parte 21: Desafíos actuales del aula](mapa.svg)
 
 ## 🧠 Marco de referencia
 

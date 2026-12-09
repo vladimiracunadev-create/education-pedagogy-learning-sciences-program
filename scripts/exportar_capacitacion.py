@@ -27,6 +27,7 @@ import csv
 import html
 import io
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -59,7 +60,7 @@ blockquote{margin:1rem 0;padding:.7rem 1rem;background:#f5f7fa;border-left:3px s
 blockquote p{margin:0}
 code{background:var(--codigo);padding:.13em .38em;border-radius:5px;font:.87em ui-monospace,Consolas,monospace}
 pre{background:var(--codigo);border:1px solid var(--borde);border-radius:10px;padding:.9rem 1rem;overflow-x:auto}
-pre.mermaid{color:var(--tenue);font-size:.85em}
+svg{max-width:100%;height:auto}
 li.tarea{list-style:none;margin-left:-1.2rem}
 hr{border:none;border-top:1px solid var(--borde);margin:2rem 0}
 .pie{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--borde);color:var(--tenue);font-size:.85rem}
@@ -87,7 +88,10 @@ def fragmento(clase: dict) -> str:
     # La tabla de navegación final y el separador previo no tienen sentido en un LMS,
     # que construye su propia navegación entre lecciones.
     texto = texto.rsplit("\n---\n", 1)[0].rstrip() + "\n"
-    return markdown_a_html(texto, origen.parent)
+    cuerpo = markdown_a_html(texto, origen.parent)
+    # El paquete viaja sin el repositorio: el diagrama va incrustado en la lección.
+    return re.sub(r'<img src="([^"]+\.svg)" alt="[^"]*">',
+                  lambda m: (origen.parent / m.group(1)).read_text(encoding="utf-8").strip(), cuerpo)
 
 
 def pagina(clase: dict, cuerpo: str, anterior: dict | None, siguiente: dict | None) -> str:
@@ -253,8 +257,8 @@ Generado con `python scripts/exportar_capacitacion.py`. **No se edita a mano**: 
 ## Decisiones del formato
 
 - Los fragmentos no incluyen `<html>`, `<head>` ni navegación: la plataforma aporta lo suyo.
-- Los diagramas se exportan como bloques `pre.mermaid`. Si la plataforma no renderiza
-  mermaid, el bloque queda como texto legible y la lección sigue siendo completa.
+- Los diagramas van incrustados como SVG dentro de cada lección: no dependen de
+  JavaScript ni de recursos externos.
 - La tabla de navegación entre clases se elimina del fragmento porque la plataforma
   construye su propia secuencia.
 - Las horas son una estimación declarada, no una medición. Ajusta el supuesto en

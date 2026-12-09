@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Prueba internacional<br/>de rendimiento"]
-    C --> A2["Comparabilidad"]
-    C --> A3["Margen de error"]
-    C --> A4["Inferencia excedida"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué<br/>afirmación sobre tu<br/>sistema está respaldada<br/>por el resultado y cuál<br/>lo excede"}}
-    D --> E["Evidencia de aprendizaje<br/>una lectura crítica de<br/>un resultado<br/>internacional con sus<br/>límites y sus<br/>inferencias válidas…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Prueba internacional de rendimiento, Comparabilidad, Margen de error, Inferencia excedida](flujo.svg)
 
 ## 📖 Desarrollo
 

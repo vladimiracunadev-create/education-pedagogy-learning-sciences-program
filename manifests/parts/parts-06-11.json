@@ -17,7 +17,7 @@
       "Construir un portafolio de evidencias que soporte una certificación defendible",
       "Articular la formación con empresa y práctica profesional respetando el marco vigente"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>competencias del oficio\"] --> ES[\"Estandar de desempeno<br/>criterio observable\"]\n    ES --> TA[\"Taller<br/>modelamiento · practica · correccion\"]\n    SEG[\"Seguridad y cultura preventiva\"] --> TA\n    TA --> RU[\"Rubrica de desempeno\"]\n    RU --> PO[\"Portafolio de evidencias\"]\n    TA --> DU[\"Formacion dual<br/>y vinculo con empresa\"]\n    DU --> PR[\"Practica profesional<br/>supervisada\"]\n    PO --> EM{{\"Empleabilidad<br/>y transicion al trabajo\"}}\n    PR --> EM\n    EM --> PY[\"Modulo TP completo<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>competencias del oficio\"] --> ES[\"Estándar de desempeño<br/>criterio observable\"]\n    ES --> TA[\"Taller<br/>modelamiento · práctica · corrección\"]\n    SEG[\"Seguridad y cultura preventiva\"] --> TA\n    TA --> RU[\"Rúbrica de desempeño\"]\n    RU --> PO[\"Portafolio de evidencias\"]\n    TA --> DU[\"Formación dual<br/>y vínculo con empresa\"]\n    DU --> PR[\"Práctica profesional<br/>supervisada\"]\n    PO --> EM{{\"Empleabilidad<br/>y transición al trabajo\"}}\n    PR --> EM\n    EM --> PY[\"Módulo TP completo<br/>proyecto integrador\"]\n```",
     "marco": [
       "formación basada en competencias y estándares de desempeño observables",
       "aprendizaje situado y participación periférica legítima en comunidades de práctica",
@@ -100,7 +100,7 @@
       "Planificar la transferencia al puesto de trabajo desde el diseño, no después del curso",
       "Evaluar un programa de capacitación más allá de la satisfacción del participante"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    NE[\"Necesidad real<br/>problema del participante\"] --> DI[\"Diseno orientado a tarea\"]\n    EX[\"Experiencia previa<br/>recurso y a veces obstaculo\"] --> DI\n    DI --> MO[\"Modalidad<br/>presencial · microlearning · mentoria\"]\n    MO --> PR[\"Practica con retroalimentacion\"]\n    PR --> TR{{\"Transferencia al puesto<br/>oportunidad · apoyo · tiempo\"}}\n    TR --> EV[\"Evaluacion<br/>reaccion · aprendizaje · conducta · resultado\"]\n    EV --> RE[\"Rediseno del programa\"]\n    RE --> DI\n    EV --> PY[\"Programa de capacitacion<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    NE[\"Necesidad real<br/>problema del participante\"] --> DI[\"Diseño orientado a tarea\"]\n    EX[\"Experiencia previa<br/>recurso y a veces obstaculo\"] --> DI\n    DI --> MO[\"Modalidad<br/>presencial · microlearning · mentoría\"]\n    MO --> PR[\"Práctica con retroalimentación\"]\n    PR --> TR{{\"Transferencia al puesto<br/>oportunidad · apoyo · tiempo\"}}\n    TR --> EV[\"Evaluación<br/>reacción · aprendizaje · conducta · resultado\"]\n    EV --> RE[\"Rediseño del programa\"]\n    RE --> DI\n    EV --> PY[\"Programa de capacitación<br/>proyecto integrador\"]\n```",
     "marco": [
       "supuestos andragógicos y sus límites reconocidos",
       "aprendizaje experiencial y reflexión sobre la práctica",
@@ -183,7 +183,7 @@
       "Diferenciar apoyo universal, focalizado e individualizado y decidir cuál corresponde",
       "Aplicar el marco normativo chileno de inclusión sin reducirlo a papeleo"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    V[\"Variabilidad esperada<br/>del grupo\"] --> BA{{\"Barreras<br/>acceso · participacion · aprendizaje\"}}\n    BA --> DUA[\"Diseno Universal<br/>representacion · accion · implicacion\"]\n    DUA --> U[\"Apoyo universal<br/>para todo el curso\"]\n    U --> F[\"Apoyo focalizado<br/>para un grupo\"]\n    F --> I[\"Apoyo individualizado<br/>plan de apoyo\"]\n    I --> EQ[\"Equipo de aula<br/>y coordinacion PIE\"]\n    EQ --> NOR[\"Marco normativo<br/>decretos y leyes vigentes\"]\n    NOR --> PY[\"Aula accesible<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    V[\"Variabilidad esperada<br/>del grupo\"] --> BA{{\"Barreras<br/>acceso · participación · aprendizaje\"}}\n    BA --> DUA[\"Diseño Universal<br/>representación · acción · implicación\"]\n    DUA --> U[\"Apoyo universal<br/>para todo el curso\"]\n    U --> F[\"Apoyo focalizado<br/>para un grupo\"]\n    F --> I[\"Apoyo individualizado<br/>plan de apoyo\"]\n    I --> EQ[\"Equipo de aula<br/>y coordinación PIE\"]\n    EQ --> NOR[\"Marco normativo<br/>decretos y leyes vigentes\"]\n    NOR --> PY[\"Aula accesible<br/>proyecto integrador\"]\n```",
     "marco": [
       "modelo social y biopsicosocial de la discapacidad frente al modelo del déficit",
       "Diseño Universal para el Aprendizaje y diversificación de la enseñanza",
@@ -266,7 +266,7 @@
       "Diseñar con lógica inversa desde la evidencia de logro hasta la actividad",
       "Auditar el alineamiento entre objetivos, enseñanza y evaluación de un programa existente"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>que debe poder hacer\"] --> RA[\"Resultados de aprendizaje<br/>verificables\"]\n    RA --> EV[\"Evidencia aceptable<br/>que probaria el logro\"]\n    EV --> AC[\"Actividades de ensenanza\"]\n    AC --> SE[\"Secuenciacion<br/>y progresion\"]\n    SE --> MC[\"Mapa curricular\"]\n    MC --> SY[\"Syllabus y planificacion\"]\n    SY --> AL{{\"Alineamiento constructivo<br/>objetivo = ensenanza = evaluacion\"}}\n    AL --> RA\n    AL --> PY[\"Curriculo completo<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PE[\"Perfil de egreso<br/>que debe poder hacer\"] --> RA[\"Resultados de aprendizaje<br/>verificables\"]\n    RA --> EV[\"Evidencia aceptable<br/>que probaria el logro\"]\n    EV --> AC[\"Actividades de enseñanza\"]\n    AC --> SE[\"Secuenciación<br/>y progresion\"]\n    SE --> MC[\"Mapa curricular\"]\n    MC --> SY[\"Syllabus y planificación\"]\n    SY --> AL{{\"Alineamiento constructivo<br/>objetivo = enseñanza = evaluación\"}}\n    AL --> RA\n    AL --> PY[\"Currículo completo<br/>proyecto integrador\"]\n```",
     "marco": [
       "niveles del currículum: prescrito, planificado, enseñado, evaluado y aprendido",
       "diseño inverso y alineamiento constructivo",
@@ -349,7 +349,7 @@
       "Formular preguntas que verifiquen comprensión del curso completo",
       "Implementar una metodología activa cumpliendo sus condiciones de funcionamiento"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    PCK[\"Conocimiento pedagogico<br/>del contenido\"] --> EXP[\"Explicacion<br/>ejemplo · contraejemplo · error tipico\"]\n    EXP --> MOD[\"Modelamiento<br/>pensar en voz alta\"]\n    MOD --> PG[\"Practica guiada<br/>con correccion inmediata\"]\n    PG --> AN[\"Andamiaje que se retira\"]\n    AN --> PI[\"Practica independiente\"]\n    PRE[\"Preguntas de verificacion<br/>a todo el curso\"] --> PG\n    PI --> RET{{\"Retroalimentacion<br/>sobre la tarea, no la persona\"}}\n    RET --> MET[\"Metodologias activas<br/>con sus condiciones\"]\n    MET --> PY[\"Secuencia didactica<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    PCK[\"Conocimiento pedagógico<br/>del contenido\"] --> EXP[\"Explicación<br/>ejemplo · contraejemplo · error típico\"]\n    EXP --> MOD[\"Modelamiento<br/>pensar en voz alta\"]\n    MOD --> PG[\"Práctica guiada<br/>con corrección inmediata\"]\n    PG --> AN[\"Andamiaje que se retira\"]\n    AN --> PI[\"Práctica independiente\"]\n    PRE[\"Preguntas de verificación<br/>a todo el curso\"] --> PG\n    PI --> RET{{\"Retroalimentación<br/>sobre la tarea, no la persona\"}}\n    RET --> MET[\"Metodologías activas<br/>con sus condiciones\"]\n    MET --> PY[\"Secuencia didáctica<br/>proyecto integrador\"]\n```",
     "marco": [
       "conocimiento pedagógico del contenido y su desarrollo profesional",
       "principios de instrucción derivados de la investigación sobre docentes eficaces",
@@ -432,7 +432,7 @@
       "Diseñar retroalimentación que produzca cambio en el trabajo del estudiante",
       "Leer críticamente resultados de evaluaciones estandarizadas nacionales o internacionales"
     ],
-    "mapa": "```mermaid\nflowchart TB\n    OB[\"Objetivo de aprendizaje\"] --> PR[\"Proposito de la evaluacion<br/>diagnostica · formativa · sumativa\"]\n    PR --> IN[\"Instrumento<br/>items · rubrica · desempeno\"]\n    IN --> AP[\"Aplicacion\"]\n    AP --> AN[\"Analisis tecnico<br/>dificultad · discriminacion · consistencia\"]\n    AN --> VAL{{\"Validez de la interpretacion<br/>y del uso\"}}\n    VAL --> DEC[\"Decision<br/>calificar · promover · reensenar\"]\n    AP --> RETRO[\"Retroalimentacion<br/>sobre la tarea\"]\n    RETRO --> OB\n    DEC --> PY[\"Sistema de evaluacion<br/>proyecto integrador\"]\n```",
+    "mapa": "```mermaid\nflowchart TB\n    OB[\"Objetivo de aprendizaje\"] --> PR[\"Propósito de la evaluación<br/>diagnóstica · formativa · sumativa\"]\n    PR --> IN[\"Instrumento<br/>ítems · rúbrica · desempeño\"]\n    IN --> AP[\"Aplicación\"]\n    AP --> AN[\"Análisis técnico<br/>dificultad · discriminacion · consistencia\"]\n    AN --> VAL{{\"Validez de la interpretación<br/>y del uso\"}}\n    VAL --> DEC[\"Decisión<br/>calificar · promover · reenseñar\"]\n    AP --> RETRO[\"Retroalimentación<br/>sobre la tarea\"]\n    RETRO --> OB\n    DEC --> PY[\"Sistema de evaluación<br/>proyecto integrador\"]\n```",
     "marco": [
       "validez como argumento sobre la interpretación y el uso de los puntajes",
       "confiabilidad, error de medida y sus consecuencias en decisiones individuales",

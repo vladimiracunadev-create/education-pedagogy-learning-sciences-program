@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Conciencia fonológica"]
-    C --> A2["Conciencia fonémica"]
-    C --> A3["Principio alfabético"]
-    C --> A4["Criterio de dominio"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué nivel de<br/>conciencia fonológica<br/>tiene tu grupo y qué se<br/>enseña en los próximos…"}}
-    D --> E["Evidencia de aprendizaje<br/>una secuencia de doce<br/>sesiones breves de<br/>conciencia fonológica<br/>con criterio de dominio<br/>y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Conciencia fonológica, Conciencia fonémica, Principio alfabético, Criterio de dominio](flujo.svg)
 
 ## 📖 Desarrollo
 

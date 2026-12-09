@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Mapa curricular"]
-    C --> A2["Nivel de desarrollo"]
-    C --> A3["Vacío curricular"]
-    C --> A4["Redundancia"]
-    A1 & A2 & A3 & A4 --> D{{"determinar dónde se<br/>desarrolla y dónde se<br/>evalúa cada elemento del<br/>perfil a lo largo del<br/>plan"}}
-    D --> E["Evidencia de aprendizaje<br/>un mapa curricular<br/>completo con niveles de<br/>desarrollo por<br/>asignatura y análisis de<br/>vacíos y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Mapa curricular, Nivel de desarrollo, Vacío curricular, Redundancia](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Barrera observable"]
-    C --> A2["Apoyo mínimo<br/>suficiente"]
-    C --> A3["Criterio de retirada"]
-    C --> A4["Sobregeneralización<br/>diagnóstica"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué barrera<br/>concreta enfrenta este<br/>estudiante en esta clase<br/>y qué apoyo la remueve"}}
-    D --> E["Evidencia de aprendizaje<br/>una ficha de barrera y<br/>apoyo con evidencia de<br/>observación, apoyo<br/>elegido y criterio de<br/>retirada"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Barrera observable, Apoyo mínimo suficiente, Criterio de retirada, Sobregeneralización diagnóstica](flujo.svg)
 
 ## 📖 Desarrollo
 

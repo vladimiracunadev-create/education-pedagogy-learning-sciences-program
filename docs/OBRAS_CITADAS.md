@@ -1,6 +1,6 @@
 # Obras citadas, clase por clase
 
-Las **489 obras** que el programa cita en sus clases y en sus partes: **373 libros y artículos** y **116 fuentes institucionales o normativas**, con **622 citas** en total.
+Las **594 obras** que el programa cita en sus clases y en sus partes: **459 libros y artículos** y **135 fuentes institucionales o normativas**, con **729 citas** en total.
 
 Se genera con `python scripts/generar_indice.py` a partir de los manifiestos, de modo que **ninguna obra citada puede quedar fuera de este índice**. Cada entrada declara el lente que aporta la obra y enlaza a las clases que la usan. La [bibliografía comentada](BIBLIOGRAFIA.md) organiza las mismas obras por área y explica el criterio de selección; las [fuentes oficiales](FUENTES.md) explican cómo leer las normativas.
 
@@ -34,6 +34,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* el análisis que muestra la débil relación entre niveles y desmonta su lectura jerárquica.
 - *Citada en:* [095](../curriculum/part-07-educacion-de-adultos-y-andragogia/class-11-evaluacion-en-formacion-de-adultos/README.md)
 
+### Anderson, G. (1998). *Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education*. American Educational Research Journal
+
+- *Aporta:* ofrece preguntas para distinguir participación auténtica de legitimación formal.
+- *Citada en:* [322](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md)
+
 ### Anderson, L. & Krathwohl, D. (2001). *A Taxonomy for Learning, Teaching, and Assessing*
 
 - *Aporta:* ordena verbos y niveles cognitivos; base para elegir el verbo por el desempeño real.
@@ -45,6 +50,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* balance crítico de sus logros y de sus debilidades.
 - *Citada en:* [210](../curriculum/part-17-investigacion-doctoral-y-formacion-de-formadores/class-06-investigacion-basada-en-diseno/README.md)
+
+### Andersson, P. & Harris, J. (eds.) (2006). *Re-theorising the Recognition of Prior Learning*. NIACE
+
+- *Aporta:* distintos marcos teóricos para discutir qué se reconoce y cómo.
+- *Citada en:* [307](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md)
 
 ### Angrist, J. & Pischke, J.-S. (2009). *Mostly Harmless Econometrics*
 
@@ -122,10 +132,25 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* desarrolla el concepto con precisión y con evidencia en el caso de la matemática escolar.
 - *Citada en:* [121](../curriculum/part-10-didactica-avanzada/class-01-conocimiento-pedagogico-del-contenido/README.md)
 
+### Ball, S., Maguire, M. & Braun, A. (2012). *How Schools Do Policy: Policy Enactments in Secondary Schools*. Routledge
+
+- *Aporta:* muestra que las escuelas interpretan y traducen la política en lugar de solo ejecutarla.
+- *Citada en:* lectura de parte, no de clase individual
+
 ### Baltes, P. & Baltes, M. (1990). *Successful Aging: Perspectives from the Behavioral Sciences*
 
 - *Aporta:* modelo de selección, optimización y compensación; muy útil para diseñar formación.
 - *Citada en:* [034](../curriculum/part-02-desarrollo-humano/class-10-envejecimiento-y-aprendizaje-permanente/README.md)
+
+### Banks, J. A. (2017). *Failed Citizenship and Transformative Civic Education*. Educational Researcher
+
+- *Aporta:* recuerda que la formación ciudadana no llega igual a quienes se sienten excluidos de la comunidad política.
+- *Citada en:* lectura de parte, no de clase individual
+
+### Bardach, E. & Patashnik, E. (2020). *A Practical Guide for Policy Analysis*. CQ Press
+
+- *Aporta:* un método paso a paso para construir y comparar alternativas de política.
+- *Citada en:* [324](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md)
 
 ### Barkley, R. (2015). *Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment*
 
@@ -150,10 +175,36 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* revisión de los formatos basados en indagación con sus condiciones de eficacia.
 - *Citada en:* [065](../curriculum/part-05-educacion-media-y-adolescencia/class-05-aprendizaje-basado-en-proyectos/README.md), [072](../curriculum/part-05-educacion-media-y-adolescencia/class-12-proyecto-integrador-desafio-de-educacion-media/README.md), [236](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-08-familias-del-aprendizaje-basado-en-algo/README.md)
 
+### Barton, K. & Levstik, L. (2004). *Teaching History for the Common Good*. Lawrence Erlbaum Associates
+
+- *Aporta:* vincula el estudio del pasado con la deliberación democrática y sus distintos propósitos.
+- *Citada en:* lectura de parte, no de clase individual
+
+### Bascia, N. (ed.) (2015). *Teacher Unions in Public Education*. Palgrave Macmillan
+
+- *Aporta:* reúne miradas sobre el aporte profesional y democrático de las organizaciones docentes.
+- *Citada en:* [322](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md)
+
 ### Beane, J. (1997). *Curriculum Integration*
 
 - *Aporta:* la formulación más consistente de la integración curricular y sus condiciones.
 - *Citada en:* [060](../curriculum/part-04-educacion-basica/class-12-proyecto-integrador-unidad-interdisciplinaria/README.md)
+
+### Becker, G. (1964). *Human Capital*. National Bureau of Economic Research y Columbia University Press
+
+- *Aporta:* desarrolla la teoría del capital humano y distingue formación general y específica.
+- *Citada en:* [317](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md)
+
+### Behan, C. (2014). *Learning to Escape: Prison Education, Rehabilitation and the Potential for Transformation*. Journal of Prison Education and Reentry, 1(1)
+
+- *Aporta:* una defensa de la educación en prisión que no se agota en la rehabilitación.
+- *Citada en:* [310](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md)
+
+### Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change
+
+- *Aporta:* sitúa las decisiones actuales en la trayectoria larga de regulación escolar chilena.
+- *Aporta:* ofrece el hilo histórico para entender cómo se superponen las reformas chilenas.
+- *Citada en:* [324](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-12-proyecto-integrador/README.md)
 
 ### Bellei, C. (2013). *El estudio de la segregación socioeconómica y académica de la educación chilena*
 
@@ -173,6 +224,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* el manual de referencia sobre sistemas aumentativos y sus condiciones de implementación.
 - *Citada en:* [248](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/class-08-discapacidad-motora-y-comunicacion-aumentativa/README.md)
+
+### Bian, L., Leslie, S.-J. & Cimpian, A. (2017). *Gender Stereotypes about Intellectual Ability Emerge Early and Influence Children's Interests*. Science
+
+- *Aporta:* experimentos sobre la aparición temprana del estereotipo de brillantez.
+- *Citada en:* [333](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md)
 
 ### Biemans, H., Nieuwenhuis, L., Poell, R., Mulder, M. & Wesselink, R. (2004). *Competence-Based VET in the Netherlands: Backgrounds and Pitfalls*
 
@@ -317,11 +373,17 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* propone retroalimentación como proceso que el estudiante debe poder usar, no como comentario entregado.
 - *Citada en:* lectura de parte, no de clase individual
 
+### Boudon, R. (1974). *Education, Opportunity, and Social Inequality*. Wiley
+
+- *Aporta:* separa el efecto del origen sobre el rendimiento de su efecto sobre las decisiones.
+- *Citada en:* [313](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md)
+
 ### Bourdieu, P. & Passeron, J.-C. (1970). *La reproducción*
 
 - *Aporta:* la formulación clásica de la escuela como reproductora; léelo como hipótesis potente y discutida, no como conclusión.
 - *Aporta:* explica el mecanismo por el cual la escuela premia un capital cultural que no distribuye.
-- *Citada en:* [008](../curriculum/part-00-fundamentos-de-la-educacion/class-08-rol-social-de-la-escuela/README.md), [265](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-01-lo-que-la-escuela-da-por-supuesto/README.md)
+- *Aporta:* la tesis clásica sobre cómo la escuela convierte la herencia cultural en mérito legítimo.
+- *Citada en:* [008](../curriculum/part-00-fundamentos-de-la-educacion/class-08-rol-social-de-la-escuela/README.md), [265](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-01-lo-que-la-escuela-da-por-supuesto/README.md), [313](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md)
 
 ### Bowlby, J. (1988). *A Secure Base*
 
@@ -332,6 +394,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* fundamenta la docencia como objeto legítimo de indagación académica sistemática.
 - *Citada en:* [180](../curriculum/part-14-docencia-universitaria/class-12-proyecto-integrador-asignatura-universitaria/README.md)
+
+### Bozick, R., Steele, J., Davis, L. & Turner, S. (2018). *Does Providing Inmates with Education Improve Postrelease Outcomes? A Meta-Analysis of Correctional Education Programs in the United States*. Journal of Experimental Criminology, 14(3)
+
+- *Aporta:* la estimación más cuidada de efectos sobre reincidencia y empleo, en un solo país.
+- *Citada en:* [310](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md)
 
 ### Braun, V. & Clarke, V. (2006). *Using Thematic Analysis in Psychology*
 
@@ -409,19 +476,30 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* método para conectar una acción con el resultado esperado y verificarlo en ciclos cortos.
 - *Aporta:* método de mejora que prueba en pequeño antes de escalar, complementario a este enfoque.
 - *Aporta:* el método de probar en ciclos cortos antes de escalar, aplicable a cualquier adopción.
+- *Aporta:* método para probar cambios pequeños, medir y ajustar antes de escalar.
 - *Aporta:* traslada la mejora continua a la escuela: problemas específicos, ciclos cortos y redes de aprendizaje.
-- *Citada en:* [185](../curriculum/part-15-gestion-y-liderazgo-educativo/class-05-comunidades-profesionales-de-aprendizaje/README.md), [189](../curriculum/part-15-gestion-y-liderazgo-educativo/class-09-mejora-escolar/README.md), [192](../curriculum/part-15-gestion-y-liderazgo-educativo/class-12-proyecto-integrador-plan-de-mejora-institucional/README.md), [240](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-12-proyecto-integrador/README.md), [275](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-11-financiamiento-recursos-y-decisiones-pedagogicas/README.md), [296](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-08-ontario-mejora-sistemica-sostenida/README.md), [300](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-12-proyecto-integrador/README.md)
+- *Citada en:* [185](../curriculum/part-15-gestion-y-liderazgo-educativo/class-05-comunidades-profesionales-de-aprendizaje/README.md), [189](../curriculum/part-15-gestion-y-liderazgo-educativo/class-09-mejora-escolar/README.md), [192](../curriculum/part-15-gestion-y-liderazgo-educativo/class-12-proyecto-integrador-plan-de-mejora-institucional/README.md), [240](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-12-proyecto-integrador/README.md), [275](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-11-financiamiento-recursos-y-decisiones-pedagogicas/README.md), [296](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-08-ontario-mejora-sistemica-sostenida/README.md), [300](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-12-proyecto-integrador/README.md), [336](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md)
 
 ### Bryman, A. (2007). *Barriers to Integrating Quantitative and Qualitative Research*
 
 - *Aporta:* documenta por qué la integración falla en la práctica y cómo evitarlo.
 - *Citada en:* [199](../curriculum/part-16-investigacion-educativa/class-07-metodos-mixtos/README.md)
 
+### Buckingham, D. (2003). *Media Education: Literacy, Learning and Contemporary Culture*. Polity
+
+- *Aporta:* estructura conceptual para enlazar análisis y producción de medios.
+- *Citada en:* [330](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md)
+
 ### Buckley, S. & Bird, G. *Educación de estudiantes con síndrome de Down* (edición vigente)
 
 - *Aporta:* el perfil de aprendizaje descrito con implicancias operativas de aula.
 - *Aporta:* perfil de aprendizaje específico —fortaleza visual, memoria verbal a corto plazo más frágil— y qué hacer con él.
 - *Citada en:* [243](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/class-03-sindrome-de-down-aprendizaje-lenguaje-y-participacion/README.md)
+
+### Campbell, D. (1979). *Assessing the Impact of Planned Social Change*. Evaluation and Program Planning
+
+- *Aporta:* formula la advertencia general sobre indicadores usados para tomar decisiones.
+- *Citada en:* [319](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md)
 
 ### Campbell, E. (2003). *The Ethical Teacher*
 
@@ -432,6 +510,16 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* revisa la evidencia disponible y sus limitaciones metodológicas.
 - *Citada en:* [099](../curriculum/part-08-inclusion-y-educacion-especial/class-03-diseno-universal-para-el-aprendizaje/README.md)
+
+### Capurso, M. & Dennis, J. (2017). *Key Educational Factors in the Education of Students with a Medical Condition*. Support for Learning, 32(2)
+
+- *Aporta:* factores educativos que sostienen el aprendizaje cuando hay una condición médica.
+- *Citada en:* [311](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md)
+
+### Cartwright, N. & Hardie, J. (2012). *Evidence-Based Policy: A Practical Guide to Doing It Better*. Oxford University Press
+
+- *Aporta:* enseña a preguntar si lo que funcionó en otro lugar puede funcionar aquí.
+- *Citada en:* lectura de parte, no de clase individual
 
 ### Castles, A., Rastle, K. & Nation, K. (2018). *Ending the Reading Wars*
 
@@ -532,10 +620,20 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* argumenta con evidencia por qué la escolarización temprana no mejora resultados y qué sí lo hace.
 - *Citada en:* [037](../curriculum/part-03-educacion-parvularia/class-01-principios-de-educacion-parvularia/README.md)
 
+### Cornejo Chávez, R. (2009). *Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile*. Educação & Sociedade
+
+- *Aporta:* investiga la relación entre condiciones de trabajo y malestar docente en Santiago.
+- *Citada en:* [321](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md)
+
 ### Covington, M. (1992). *Making the Grade: A Self-Worth Perspective on Motivation and School Reform*
 
 - *Aporta:* explica la evitación del esfuerzo como protección del valor propio.
 - *Citada en:* [151](../curriculum/part-12-gestion-del-aula-y-convivencia/class-07-desmotivacion-y-resistencia/README.md)
+
+### Cox, C. & Castillo, J. C. (eds.) (2015). *Aprendizaje de la ciudadanía: contextos, experiencias y resultados*. Ediciones UC
+
+- *Aporta:* investigación chilena sobre currículum, prácticas de aula y resultados de aprendizaje ciudadano.
+- *Citada en:* [325](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md)
 
 ### Crehan, L. (2016). *Cleverlands*
 
@@ -619,6 +717,16 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* documenta los riesgos del refuerzo externo sobre la motivación intrínseca.
 - *Aporta:* fundamenta el riesgo de sustituir interés propio por recompensa externa.
 - *Citada en:* [148](../curriculum/part-12-gestion-del-aula-y-convivencia/class-04-refuerzo-y-consecuencias/README.md), [160](../curriculum/part-13-tecnologia-e-ia-educativa/class-04-gamificacion/README.md)
+
+### Dee, T. & Jacob, B. (2011). *The Impact of No Child Left Behind on Student Achievement*. Journal of Policy Analysis and Management
+
+- *Aporta:* estima efectos de una reforma de rendición de cuentas, con ganancias y vacíos.
+- *Citada en:* [319](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md)
+
+### Dehaene, S. et al. (2010). *How Learning to Read Changes the Cortical Networks for Vision and Language*. Science, 330(6009)
+
+- *Aporta:* evidencia de plasticidad en quienes aprendieron a leer siendo adultos.
+- *Citada en:* [305](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md)
 
 ### Delamont, S., Atkinson, P. & Parry, O. (2004). *Supervising the Doctorate*
 
@@ -770,6 +878,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* manual operativo específico para enseñanza media, con escalas y procedimientos.
 - *Citada en:* [064](../curriculum/part-05-educacion-media-y-adolescencia/class-04-gestion-de-aula-adolescente/README.md)
 
+### Epple, D., Romano, R. & Urquiola, M. (2017). *School Vouchers: A Survey of the Economics Literature*. Journal of Economic Literature
+
+- *Aporta:* revisión amplia de la literatura sobre vouchers que obliga a matizar ambas posiciones.
+- *Citada en:* lectura de parte, no de clase individual
+
 ### Epstein, J. (2011). *School, Family, and Community Partnerships*
 
 - *Aporta:* marco operativo de tipos de participación; útil para diseñar y auditar un plan.
@@ -780,6 +893,23 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* fundamenta la práctica deliberada con retroalimentación como mecanismo de dominio técnico.
 - *Citada en:* [075](../curriculum/part-06-educacion-tecnico-profesional/class-03-talleres-y-laboratorios/README.md)
+
+### Espinoza, O., Castillo, D., González, L. E., Loyola, J. & Santa Cruz, E. (2014). *Deserción escolar en Chile: un estudio de caso en relación con factores intraescolares*. Educación y Educadores, 17(1)
+
+- *Aporta:* factores intraescolares observados en un territorio chileno concreto.
+- *Citada en:* [302](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md)
+
+### Espinoza, O., González, L. E., Castillo, D. & Neut, S. (2019). *Condicionantes de la retención estudiantil en «escuelas de segunda oportunidad» en Chile*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 17(2)
+
+- *Aporta:* qué identifican estudiantes y equipos chilenos como condición de permanencia.
+- *Aporta:* condiciones de permanencia útiles como hipótesis para el plan local.
+- *Citada en:* [303](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md), [312](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md)
+
+### Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40
+
+- *Aporta:* qué buscan y qué sostiene a estudiantes chilenos de la modalidad regular.
+- *Aporta:* la voz de estudiantes chilenos sobre por qué vuelven y qué los mantiene.
+- *Citada en:* [301](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md)
 
 ### Evertson, C. & Emmer, E. *Classroom Management for Elementary Teachers* (edición vigente)
 
@@ -796,6 +926,16 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* modelo completo de planificación de la gestión desde el comienzo del año.
 - *Citada en:* [156](../curriculum/part-12-gestion-del-aula-y-convivencia/class-12-proyecto-integrador-plan-de-gestion-de-aula/README.md)
+
+### Falabella, A. (2015). *El mercado escolar en Chile y el surgimiento de la Nueva Gestión Pública*. Educação & Sociedade
+
+- *Aporta:* reconstruye cómo se tejió el modelo de mercado y regulación por desempeño en Chile.
+- *Citada en:* [315](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md)
+
+### Fernandes, D., Lynch, J. & Netemeyer, R. (2014). *Financial Literacy, Financial Education, and Downstream Financial Behaviors*. Management Science
+
+- *Aporta:* la posición escéptica sobre magnitud y permanencia de los efectos.
+- *Citada en:* [332](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md)
 
 ### Flavell, J. (1979). *Metacognition and Cognitive Monitoring*. American Psychologist, 34(10)
 
@@ -833,6 +973,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* la crítica más influyente en América Latina a la enseñanza como depósito de contenidos; contrástalo con la evidencia sobre instrucción explícita.
 - *Aporta:* obliga a preguntar para qué y para quién se enseña, algo que ningún método técnico responde.
 - *Citada en:* [235](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-07-pedagogia-critica-y-educacion-popular/README.md)
+
+### Friedman, M. (1955). *The Role of Government in Education*. En R. Solo (ed.), Economics and the Public Interest. Rutgers University Press
+
+- *Aporta:* la formulación original del argumento a favor del subsidio a la demanda.
+- *Citada en:* [318](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md)
 
 ### Friend, M. & Cook, L. *Interactions: Collaboration Skills for School Professionals* (edición vigente)
 
@@ -877,10 +1022,20 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* metaanálisis que muestra el papel decisivo del grado de guía en la indagación.
 - *Citada en:* [052](../curriculum/part-04-educacion-basica/class-04-didactica-de-las-ciencias/README.md)
 
+### Gal, I., Grotlüschen, A., Tout, D. & Kaiser, G. (2020). *Numeracy, Adult Education, and Vulnerable Adults: A Critical View of a Neglected Field*. ZDM Mathematics Education, 52
+
+- *Aporta:* estado del campo, vulnerabilidad adulta y dominios de numeracidad.
+- *Citada en:* [306](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md)
+
 ### Garrison, D., Anderson, T. & Archer, W. (2000). *Critical Inquiry in a Text-Based Environment*
 
 - *Aporta:* modelo de presencia docente, social y cognitiva; sigue siendo el marco más usado.
 - *Citada en:* [158](../curriculum/part-13-tecnologia-e-ia-educativa/class-02-lms-y-aulas-virtuales/README.md)
+
+### Geboers, E., Geijsel, F., Admiraal, W. & ten Dam, G. (2013). *Review of the Effects of Citizenship Education*. Educational Research Review
+
+- *Aporta:* qué tipos de intervención ciudadana muestran resultados y con qué reservas.
+- *Citada en:* [336](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md)
 
 ### Gibbons, P. *Scaffolding Language, Scaffolding Learning* (edición vigente)
 
@@ -966,10 +1121,20 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* revisión que muestra la heterogeneidad de resultados y la debilidad de muchos diseños.
 - *Citada en:* [238](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-10-gamificacion-y-juego-serio/README.md)
 
+### Hand, M. (2008). *What Should We Teach as Controversial? A Defense of the Epistemic Criterion*. Educational Theory
+
+- *Aporta:* defiende el criterio epistémico y permite someterlo a objeciones.
+- *Citada en:* [326](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md)
+
 ### Hanushek, E. & Woessmann, L. (2006). *Does Educational Tracking Affect Performance and Inequality?*
 
 - *Aporta:* la evidencia comparada sobre el efecto de separar tempranamente a los estudiantes.
 - *Citada en:* [297](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-09-portugal-y-polonia-reformas-que-movieron-resultados/README.md)
+
+### Hanushek, E. (2003). *The Failure of Input-Based Schooling Policies*. The Economic Journal
+
+- *Aporta:* sostiene que ampliar insumos sin cambiar incentivos produce mejoras limitadas.
+- *Citada en:* [316](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md)
 
 ### Hargreaves, A. & O'Connor, M. (2018). *Collaborative Professionalism*
 
@@ -987,6 +1152,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* instrumento estandarizado de evaluación de ambientes; útil como lista de verificación crítica.
 - *Citada en:* [039](../curriculum/part-03-educacion-parvularia/class-03-ambientes-de-aprendizaje/README.md)
 
+### Hart, R. (1992). *Children's Participation: From Tokenism to Citizenship*. UNICEF
+
+- *Aporta:* ofrece la escalera para reconocer formas de manipulación y adorno.
+- *Citada en:* [327](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md)
+
 ### Hattie, J. & Timperley, H. (2007). *The Power of Feedback*
 
 - *Aporta:* modelo por niveles de retroalimentación y evidencia sobre cuáles funcionan.
@@ -1001,7 +1171,9 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* evidencia y criterios para conducir deliberación sobre asuntos controversiales en la escuela.
 - *Aporta:* criterios y evidencia para conducir deliberación sobre temas controversiales en la escuela.
-- *Citada en:* [053](../curriculum/part-04-educacion-basica/class-05-historia-geografia-y-ciudadania/README.md), [067](../curriculum/part-05-educacion-media-y-adolescencia/class-07-debate-y-argumentacion/README.md)
+- *Aporta:* casos de aula sobre deliberación, clasificación de preguntas y revelación de la postura docente.
+- *Aporta:* el juicio profesional sobre qué discutir, cómo hacerlo y cuándo callar la propia postura.
+- *Citada en:* [053](../curriculum/part-04-educacion-basica/class-05-historia-geografia-y-ciudadania/README.md), [067](../curriculum/part-05-educacion-media-y-adolescencia/class-07-debate-y-argumentacion/README.md), [326](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md)
 
 ### Hmelo-Silver, C. (2004). *Problem-Based Learning: What and How Do Students Learn?*
 
@@ -1030,6 +1202,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* cuestiona la orientación centrada solo en la elección individual y muestra su dimensión social.
 - *Citada en:* [069](../curriculum/part-05-educacion-media-y-adolescencia/class-09-orientacion-vocacional/README.md)
 
+### Hsieh, C.-T. & Urquiola, M. (2006). *The Effects of Generalized School Choice on Achievement and Stratification: Evidence from Chile's Voucher Program*. Journal of Public Economics
+
+- *Aporta:* evalúa los efectos de la elección generalizada en Chile sobre logro y estratificación.
+- *Citada en:* [318](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md)
+
 ### Hug, T. (ed.) (2007). *Didactics of Microlearning*
 
 - *Aporta:* revisa el campo, sus definiciones y sus límites conceptuales.
@@ -1055,6 +1232,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* obliga a leer la literatura publicada con criterio y no como verdad establecida.
 - *Citada en:* [213](../curriculum/part-17-investigacion-doctoral-y-formacion-de-formadores/class-09-publicacion-y-peer-review/README.md)
 
+### Jackson, C. K., Johnson, R. & Persico, C. (2016). *The Effects of School Spending on Educational and Economic Outcomes*. The Quarterly Journal of Economics
+
+- *Aporta:* aporta evidencia cuasiexperimental de efectos de largo plazo del gasto escolar.
+- *Citada en:* [316](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md)
+
 ### Jackson, P. (1968). *Life in Classrooms*
 
 - *Aporta:* introduce el currículo oculto con observación etnográfica; sigue siendo la mejor descripción del fenómeno.
@@ -1069,6 +1251,21 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* metodología de mapeo curricular con base en lo efectivamente enseñado.
 - *Citada en:* [115](../curriculum/part-09-diseno-curricular/class-07-mapas-curriculares/README.md)
+
+### Jelin, E. (2002). *Los trabajos de la memoria*. Siglo XXI de España Editores
+
+- *Aporta:* conceptos para entender memorias plurales y sus disputas en el presente.
+- *Citada en:* [334](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md)
+
+### Jeong, S.-H., Cho, H. & Hwang, Y. (2012). *Media Literacy Interventions: A Meta-Analytic Review*. Journal of Communication
+
+- *Aporta:* efectos promedio de las intervenciones y alcance de lo que miden.
+- *Citada en:* [330](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md)
+
+### Jickling, B. & Wals, A. (2008). *Globalization and Environmental Education: Looking Beyond Sustainable Development*. Journal of Curriculum Studies
+
+- *Aporta:* la objeción más seria a educar hacia un fin definido de antemano.
+- *Citada en:* [328](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md)
 
 ### Johnson, D. & Johnson, R. (2009). *An Educational Psychology Success Story*
 
@@ -1091,10 +1288,30 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* evidencia sobre cuándo las rúbricas mejoran la consistencia y cuándo no.
 - *Citada en:* [071](../curriculum/part-05-educacion-media-y-adolescencia/class-11-evaluacion-autentica/README.md)
 
+### Joseph, S., Sempik, J., Leu, A. & Becker, S. (2020). *Young Carers Research, Practice and Policy: An Overview and Critical Perspective on Possible Future Directions*. Adolescent Research Review, 5
+
+- *Aporta:* panorama crítico sobre jóvenes cuidadores y las debilidades de su evidencia.
+- *Citada en:* [304](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md)
+
+### Kaiser, T., Lusardi, A., Menkhoff, L. & Urban, C. (2022). *Financial Education Affects Financial Knowledge and Downstream Behaviors*. Journal of Financial Economics
+
+- *Aporta:* síntesis de experimentos que sostiene efectos positivos en conocimiento y conducta.
+- *Citada en:* [332](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md)
+
+### Kalman, J. (2004). *Saber lo que es la letra: una experiencia de lectoescritura con mujeres de Mixquic*. Siglo XXI
+
+- *Aporta:* la cultura escrita como participación social en un caso latinoamericano.
+- *Citada en:* [305](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md)
+
 ### Kane, M. (2013). *Validating the Interpretations and Uses of Test Scores*. Journal of Educational Measurement, 50(1)
 
 - *Aporta:* desarrolla el enfoque de argumento de validez, directamente aplicable a evaluaciones propias.
 - *Citada en:* [140](../curriculum/part-11-evaluacion-y-psicometria/class-08-validez/README.md)
+
+### Kingdon, J. (1984). *Agendas, Alternatives, and Public Policies*. Little, Brown
+
+- *Aporta:* explica por qué unos problemas llegan a la agenda y otros esperan durante años.
+- *Citada en:* [314](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md)
 
 ### Kirkpatrick, D. & Kirkpatrick, J. (2006). *Evaluating Training Programs*
 
@@ -1153,6 +1370,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* modelo del ciclo experiencial; su valor está en el diseño de la reflexión, no en los tipos de estilo que se le derivaron.
 - *Citada en:* [094](../curriculum/part-07-educacion-de-adultos-y-andragogia/class-10-aprendizaje-experiencial/README.md)
 
+### Koretz, D. (2017). *The Testing Charade*. University of Chicago Press
+
+- *Aporta:* documenta mecanismos de inflación y estrechamiento en pruebas con altas consecuencias.
+- *Citada en:* [319](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-07-rendicion-de-cuentas-y-sus-efectos/README.md)
+
 ### Kounin, J. (1970). *Discipline and Group Management in Classrooms*
 
 - *Aporta:* origen del hallazgo sobre prevención y percepción simultánea; sigue siendo la mejor descripción del mecanismo.
@@ -1166,6 +1388,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* lo que se sabe sobre dinámicas digitales de agresión y sobre la debilidad de las respuestas.
 - *Citada en:* [258](../curriculum/part-21-desafios-actuales-del-aula/class-06-ciberacoso-y-conflictos-que-entran-desde-fuera/README.md), [284](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/class-08-convivencia-digital-imagen-y-exposicion/README.md)
 
+### Kraft, M. (2020). *Interpreting Effect Sizes of Education Interventions*. Educational Researcher
+
+- *Aporta:* propone criterios para interpretar tamaños de efecto junto con costos y escala.
+- *Citada en:* [323](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md)
+
 ### Kraft, M., Blazar, D. & Hogan, D. (2018). *The Effect of Teacher Coaching on Instruction and Achievement*. Review of Educational Research, 88(4)
 
 - *Aporta:* metaanálisis con efectos y con la caída observada al escalar los programas.
@@ -1175,6 +1402,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* evidencia de efecto y advertencia sobre la caída al escalar los programas.
 - *Citada en:* [184](../curriculum/part-15-gestion-y-liderazgo-educativo/class-04-feedback-a-docentes/README.md)
+
+### Kretzmann, J. & McKnight, J. (1993). *Building Communities from the Inside Out: A Path Toward Finding and Mobilizing a Community's Assets*. ACTA Publications
+
+- *Aporta:* método de mapeo de capacidades para no mirar solo carencias.
+- *Citada en:* [335](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md)
 
 ### Labov, W. (1972). *The Logic of Nonstandard English*
 
@@ -1187,6 +1419,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* los criterios que permiten juzgar si una propuesta es pertinente o solo bienintencionada.
 - *Aporta:* define qué significa enseñar con pertinencia cultural sin bajar la exigencia académica.
 - *Citada en:* [266](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-02-educacion-intercultural-del-folclor-al-dialogo-de-saberes/README.md), [276](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-12-proyecto-integrador/README.md)
+
+### Lareau, A. (2003). *Unequal Childhoods: Class, Race, and Family Life*. University of California Press
+
+- *Aporta:* evidencia etnográfica sobre estrategias de crianza y trato desigual con las instituciones.
+- *Citada en:* [313](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-01-reproduccion-capital-cultural-y-trayectorias/README.md)
 
 ### Lave, J. & Wenger, E. (1991). *Situated Learning*
 
@@ -1218,6 +1455,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* actualiza qué se sabe con evidencia sobre liderazgo escolar y qué sigue siendo suposición.
 - *Citada en:* lectura de parte, no de clase individual
 
+### Levin, H., McEwan, P., Belfield, C., Bowden, A. B. & Shand, R. (2018). *Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis*. SAGE
+
+- *Aporta:* el procedimiento para costear ingredientes y comparar alternativas educativas.
+- *Citada en:* [323](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md)
+
 ### Lewis, C. (2002). *Lesson Study: A Handbook of Teacher-Led Instructional Change*
 
 - *Aporta:* el dispositivo descrito con detalle suficiente para juzgar su transferibilidad.
@@ -1244,17 +1486,47 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* propone credibilidad, transferibilidad, dependibilidad y confirmabilidad como criterios de rigor.
 - *Citada en:* [198](../curriculum/part-16-investigacion-educativa/class-06-disenos-cualitativos/README.md)
 
+### Lipsky, M. (1980). *Street-Level Bureaucracy*. Russell Sage Foundation
+
+- *Aporta:* muestra cómo la discreción cotidiana de quienes atienden público redefine una política.
+- *Citada en:* [314](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md)
+
 ### Livingstone, S. & Third, A. (2017). *Children and Young People's Rights in the Digital Age*
 
 - *Aporta:* aporta el enfoque de derechos que evita reducir la ciudadanía digital a la protección.
 - *Aporta:* enfoque de derechos aplicado al entorno digital, que evita reducir todo a protección.
 - *Citada en:* [070](../curriculum/part-05-educacion-media-y-adolescencia/class-10-ciudadania-digital/README.md), [284](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/class-08-convivencia-digital-imagen-y-exposicion/README.md)
 
+### Looney, J. (2008). *Teaching, Learning and Assessment for Adults: Improving Foundation Skills*. OECD Publishing
+
+- *Aporta:* casos internacionales de evaluación formativa en programas para adultos.
+- *Citada en:* [309](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md)
+
 ### Lord, C., Elsabbagh, M., Baird, G. & Veenstra-Vanderweele, J. (2018). *Autism Spectrum Disorder*, The Lancet
 
 - *Aporta:* revisión que ordena lo que se sabe sobre el espectro y advierte sobre intervenciones sin respaldo.
 - *Aporta:* distingue qué intervenciones tienen respaldo empírico y con qué tamaño de efecto.
 - *Citada en:* [102](../curriculum/part-08-inclusion-y-educacion-especial/class-06-autismo-y-apoyos-educativos/README.md), [244](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/class-04-autismo-estructura-anticipacion-y-comunicacion/README.md)
+
+### Lum, A. et al. (2017). *Understanding the School Experiences of Children and Adolescents with Serious Chronic Illness: A Systematic Meta-Review*. Child: Care, Health and Development
+
+- *Aporta:* meta-revisión de experiencias y resultados escolares con enfermedad crónica grave.
+- *Citada en:* [311](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md)
+
+### Lundy, L. (2007). *'Voice' is not enough: Conceptualising Article 12 of the United Nations Convention on the Rights of the Child*. British Educational Research Journal
+
+- *Aporta:* modelo de espacio, voz, audiencia e influencia aplicable a la escuela.
+- *Citada en:* [327](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md)
+
+### Magendzo, A. (2006). *Educación en derechos humanos: un desafío para los docentes de hoy*. LOM Ediciones
+
+- *Aporta:* perspectiva chilena sobre la tarea docente en derechos humanos.
+- *Citada en:* [334](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md)
+
+### Mager, U. & Nowak, P. (2012). *Effects of Student Participation in Decision Making at School*. Educational Research Review
+
+- *Aporta:* revisión sistemática que separa efectos con apoyo moderado de los que siguen sin demostrarse.
+- *Citada en:* [327](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-03-participacion-y-democracia-escolar/README.md)
 
 ### Marsh, H. & Craven, R. (2006). *Reciprocal Effects of Self-Concept and Performance*
 
@@ -1327,6 +1599,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* el método de instrucción entre pares con su implementación paso a paso.
 - *Citada en:* [172](../curriculum/part-14-docencia-universitaria/class-04-clase-magistral-efectiva/README.md)
 
+### McCowan, T. (2013). *Education as a Human Right: Principles for a Universal Entitlement to Learning*. Bloomsbury
+
+- *Aporta:* discute qué cubre el derecho más allá del acceso: la distancia entre estar matriculado y aprender
+- *Citada en:* [007](../curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md)
+
 ### McNeish, D. (2018). *Thanks Coefficient Alpha, We'll Take It From Here*. Psychological Methods, 23(3)
 
 - *Aporta:* expone los problemas del alfa y las alternativas disponibles.
@@ -1391,6 +1668,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* el punto de partida histórico sobre límites de procesamiento; léelo por el concepto de agrupamiento en unidades.
 - *Citada en:* [017](../curriculum/part-01-ciencias-del-aprendizaje/class-05-memoria-de-trabajo-y-memoria-de-largo-plazo/README.md)
 
+### Mirra, N., Garcia, A. & Morrell, E. (2016). *Doing Youth Participatory Action Research: Transforming Inquiry with Researchers, Educators, and Students*. Routledge
+
+- *Aporta:* procedimientos y dilemas de investigar junto a estudiantes.
+- *Citada en:* [335](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md)
+
 ### Mishra, P. & Koehler, M. (2006). *Technological Pedagogical Content Knowledge*
 
 - *Aporta:* el marco que impide separar la competencia digital del contenido y de la didáctica.
@@ -1401,12 +1683,32 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* el marco que evita la pregunta equivocada («¿qué herramienta uso?») y plantea la correcta.
 - *Citada en:* lectura de parte, no de clase individual
 
+### Mizala, A. & Schneider, B. R. (2014). *Negotiating Education Reform: Teacher Evaluations and Incentives in Chile (1990-2010)*. Governance
+
+- *Aporta:* explica la negociación política de evaluaciones e incentivos docentes en Chile.
+- *Citada en:* [320](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md)
+
+### Moe, T. (2011). *Special Interest: Teachers Unions and America's Public Schools*. Brookings Institution Press
+
+- *Aporta:* la crítica más desarrollada al poder de los sindicatos docentes estadounidenses.
+- *Citada en:* [322](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-10-participacion-y-actores-de-la-politica-escolar/README.md)
+
 ### Moll, L. et al. (1992). *Funds of Knowledge for Teaching*
 
 - *Aporta:* convierte el saber familiar en recurso de enseñanza en vez de en obstáculo.
 - *Aporta:* el marco que convierte el saber local en recurso curricular con estatus.
 - *Aporta:* convierte el saber de la familia en material de enseñanza en vez de en obstáculo.
 - *Citada en:* [265](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-01-lo-que-la-escuela-da-por-supuesto/README.md), [272](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-08-educacion-rural-territorio-y-pertinencia/README.md)
+
+### Monahan, K., Lee, J. & Steinberg, L. (2011). *Revisiting the Impact of Part-Time Work on Adolescent Adjustment*. Child Development, 82(1)
+
+- *Aporta:* un diseño que separa mejor selección y efecto del trabajo adolescente.
+- *Citada en:* [304](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md)
+
+### Monroe, M., Plate, R., Oxarart, A., Bowers, A. & Chaves, W. (2019). *Identifying Effective Climate Change Education Strategies: A Systematic Review of the Research*. Environmental Education Research
+
+- *Aporta:* rasgos de programas evaluados y vacíos que la revisión reconoce.
+- *Citada en:* [329](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md)
 
 ### Muller, J. (2018). *The Tyranny of Metrics*
 
@@ -1417,11 +1719,6 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* aplica estos diseños específicamente a preguntas de investigación educativa.
 - *Citada en:* [207](../curriculum/part-17-investigacion-doctoral-y-formacion-de-formadores/class-03-disenos-avanzados-de-investigacion/README.md)
-
-### Naciones Unidas (1989). *Convención sobre los Derechos del Niño*, arts. 28 y 29
-
-- *Aporta:* fija el contenido del derecho a la educación y el criterio de interés superior; es derecho vigente en Chile.
-- *Citada en:* [007](../curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md)
 
 ### National Academy of Engineering & NRC (2014). *STEM Integration in K-12 Education*
 
@@ -1444,10 +1741,27 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* síntesis fundacional y todavía vigente sobre conocimiento previo, comprensión profunda y metacognición.
 - *Citada en:* lectura de parte, no de clase individual
 
+### National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press
+
+- *Aporta:* la síntesis más amplia sobre instrucción lectora de adultos y sus vacíos.
+- *Aporta:* recomendaciones sobre instrucción y apoyos a la persistencia en adultos.
+- *Aporta:* qué se sabe y qué no sobre enseñar a leer a personas adultas.
+- *Citada en:* [305](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-05-alfabetizacion-de-personas-adultas/README.md), [312](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md)
+
 ### Nicol, D. & Macfarlane-Dick (2006). *Formative Assessment and Self-Regulated Learning*
 
 - *Aporta:* principios de evaluación que fortalecen la autorregulación en educación superior.
 - *Citada en:* [176](../curriculum/part-14-docencia-universitaria/class-08-evaluacion-universitaria/README.md)
+
+### Noddings, N. (2005). *The Challenge to Care in Schools: An Alternative Approach to Education*. Teachers College Press
+
+- *Aporta:* una concepción del cuidado como relación atenta y no como indulgencia.
+- *Citada en:* [303](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md)
+
+### Nunes, T., Schliemann, A. & Carraher, D. (1993). *Street Mathematics and School Mathematics*. Cambridge University Press
+
+- *Aporta:* el contraste documentado entre cálculo en la actividad y en la escuela.
+- *Citada en:* [306](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md)
 
 ### Nussbaum, M. (2010). *Sin fines de lucro: por qué la democracia necesita de las humanidades*
 
@@ -1458,6 +1772,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* muestra cómo un sistema automatizado reproduce y amplifica desigualdades sin proponérselo.
 - *Citada en:* [167](../curriculum/part-13-tecnologia-e-ia-educativa/class-11-etica-privacidad-y-sesgos/README.md)
+
+### Ojala, M. (2012). *Hope and Climate Change: The Importance of Hope for Environmental Engagement among Young People*. Environmental Education Research
+
+- *Aporta:* distingue formas de esperanza asociadas de modo opuesto con el compromiso.
+- *Citada en:* [329](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md)
 
 ### Olweus, D. (1993). *Bullying at School*
 
@@ -1484,6 +1803,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* el análisis que redimensionó los tamaños de efecto reportados en la literatura previa.
 - *Citada en:* [255](../curriculum/part-21-desafios-actuales-del-aula/class-03-atencion-pantallas-y-fragmentacion-cognitiva/README.md)
+
+### Ozer, E. (2017). *Youth-Led Participatory Action Research: Overview and Potential for Enhancing Adolescent Development*. Child Development Perspectives
+
+- *Aporta:* síntesis de su potencial para el desarrollo adolescente y la equidad.
+- *Citada en:* [335](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-11-accion-comunitaria-con-estudiantes/README.md)
 
 ### Page, M. et al. (2021). *The PRISMA 2020 Statement*
 
@@ -1522,6 +1846,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* instrumento observacional que operacionaliza el clima en interacciones concretas.
 - *Citada en:* [145](../curriculum/part-12-gestion-del-aula-y-convivencia/class-01-clima-de-aula/README.md)
+
+### Pihkala, P. (2020). *Anxiety and the Ecological Crisis: An Analysis of Eco-Anxiety and Climate Anxiety*. Sustainability
+
+- *Aporta:* análisis conceptual que evita reducir experiencias diversas a una etiqueta clínica.
+- *Citada en:* [329](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-05-cambio-climatico-y-ecoansiedad/README.md)
 
 ### Ramsden, P. (2003). *Learning to Teach in Higher Education*
 
@@ -1566,6 +1895,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* identifica y ordena por efecto las prácticas de liderazgo con impacto en el aprendizaje.
 - *Citada en:* [181](../curriculum/part-15-gestion-y-liderazgo-educativo/class-01-liderazgo-pedagogico/README.md), [187](../curriculum/part-15-gestion-y-liderazgo-educativo/class-07-gestion-de-equipos/README.md)
 
+### Robinson-Cimpian, J., Lubienski, S., Ganley, C. & Copur-Gencturk, Y. (2014). *Teachers' Perceptions of Students' Mathematics Proficiency May Exacerbate Early Gender Gaps in Achievement*. Developmental Psychology
+
+- *Aporta:* relación entre juicios docentes y brechas tempranas en matemática.
+- *Citada en:* [333](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md)
+
 ### Roediger, H. & Karpicke, J. (2006). *Test-Enhanced Learning*. Psychological Science, 17(3)
 
 - *Aporta:* el experimento que instaló el efecto de recuperación y mostró la discrepancia entre sensación y retención.
@@ -1580,6 +1914,16 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* muestra que los turnos conversacionales, y no el número de palabras, explican la asociación con el desarrollo.
 - *Citada en:* [027](../curriculum/part-02-desarrollo-humano/class-03-desarrollo-del-lenguaje/README.md)
+
+### Roorda, D., Koomen, H., Spilt, J. & Oort, F. (2011). *The Influence of Affective Teacher-Student Relationships on Students' School Engagement and Achievement*. Review of Educational Research, 81(4)
+
+- *Aporta:* la síntesis sobre relación afectiva, compromiso y logro, con sus límites de edad.
+- *Citada en:* [303](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-03-vinculo-pertenencia-y-bienestar-en-la-epja/README.md)
+
+### Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S. & Lewandowsky, S. (2022). *Psychological Inoculation Improves Resilience against Misinformation on Social Media*. Science Advances
+
+- *Aporta:* experimentos sobre reconocimiento de técnicas de manipulación mediante videos.
+- *Citada en:* [331](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md)
 
 ### Rosenshine, B. (2012). *Principles of Instruction*
 
@@ -1602,6 +1946,17 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* el estudio clásico sobre tiempo de espera y sus efectos en la participación.
 - *Citada en:* [124](../curriculum/part-10-didactica-avanzada/class-04-preguntas-de-alto-nivel/README.md)
 
+### Ruffinelli, A. (2016). *Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización*. Estudios Pedagógicos
+
+- *Aporta:* analiza logros y desafíos pendientes de la ley para la profesionalización.
+- *Citada en:* [320](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md)
+
+### Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press
+
+- *Aporta:* el abandono como proceso acumulativo con causas personales e institucionales.
+- *Aporta:* el marco más completo para leer una salida como proceso y no como evento.
+- *Citada en:* [302](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md)
+
 ### Russell, S. & Norvig, P. *Artificial Intelligence: A Modern Approach* (edición vigente)
 
 - *Aporta:* referencia estándar; útil para los fundamentos conceptuales sin depender de una tecnología concreta.
@@ -1611,6 +1966,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* el marco de autonomía, competencia y vínculo, con su evidencia y sus condiciones.
 - *Citada en:* [022](../curriculum/part-01-ciencias-del-aprendizaje/class-10-motivacion-y-autodeterminacion/README.md)
+
+### Sadker, M. & Sadker, D. (1994). *Failing at Fairness: How America's Schools Cheat Girls*. Scribner
+
+- *Aporta:* observación de aula que inspira los instrumentos de registro de interacciones.
+- *Citada en:* [333](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-09-genero-y-equidad-en-el-aula/README.md)
 
 ### Sadler, D. R. (1989). *Formative Assessment and the Design of Instructional Systems*
 
@@ -1662,6 +2022,16 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* el contrapunto al artículo de guía mínima; útil para entender el debate completo.
 - *Citada en:* [066](../curriculum/part-05-educacion-media-y-adolescencia/class-06-aprendizaje-basado-en-problemas/README.md)
+
+### Schultz, T. (1961). *Investment in Human Capital*. American Economic Review
+
+- *Aporta:* el planteamiento que instala la educación como inversión y no solo como consumo.
+- *Citada en:* [317](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md)
+
+### Schulz, W. et al. (2025). *Education for Citizenship in Times of Global Challenge: IEA International Civic and Citizenship Education Study 2022 International Report*. Springer
+
+- *Aporta:* referencia comparada sobre conocimientos y actitudes ciudadanas de estudiantes.
+- *Citada en:* [336](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-12-proyecto-integrador/README.md)
 
 ### Schön, D. (1983). *The Reflective Practitioner*
 
@@ -1792,11 +2162,26 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* distingue desempeño inmediato de aprendizaje duradero; clave para dosificar y distribuir.
 - *Citada en:* [128](../curriculum/part-10-didactica-avanzada/class-08-practica-guiada-e-independiente/README.md)
 
+### Spence, M. (1973). *Job Market Signaling*. The Quarterly Journal of Economics
+
+- *Aporta:* modela cómo una credencial informa atributos aun sin aumentar la productividad.
+- *Citada en:* [317](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-05-capital-humano-y-senalizacion-cuanto-vale-estudiar/README.md)
+
+### Spillane, J., Reiser, B. & Reimer, T. (2002). *Policy Implementation and Cognition: Reframing and Refocusing Implementation Research*. Review of Educational Research
+
+- *Aporta:* revisa cómo la comprensión de los ejecutores condiciona lo que efectivamente implementan.
+- *Citada en:* [314](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-02-ciclo-de-las-politicas-educativas-e-implementacion/README.md)
+
 ### Sroufe, A. et al. (2005). *The Development of the Person*
 
 - *Aporta:* estudio longitudinal de treinta años; documenta continuidad y cambio, y desmiente el determinismo.
 - *Aporta:* muestra cómo se documenta y se interpreta una trayectoria longitudinal sin caer en determinismo.
 - *Citada en:* [030](../curriculum/part-02-desarrollo-humano/class-06-apego-y-vinculos/README.md), [036](../curriculum/part-02-desarrollo-humano/class-12-proyecto-integrador-trayectoria-de-desarrollo/README.md)
+
+### Staff, J., Schulenberg, J. & Bachman, J. (2010). *Adolescent Work Intensity, School Performance, and Academic Engagement*. Sociology of Education, 83(3)
+
+- *Aporta:* por qué la asociación entre trabajo intenso y desempeño incluye selección previa.
+- *Citada en:* [304](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-04-jovenes-que-trabajan-o-cuidan/README.md)
 
 ### Starratt, R. (2004). *Ethical Leadership*
 
@@ -1821,6 +2206,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* por qué la circulación de modelos depende de factores que no son de evidencia.
 - *Aporta:* marco para analizar cómo y por qué se importan políticas educativas.
 - *Citada en:* [289](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-01-como-se-lee-un-sistema-educativo-sin-copiarlo/README.md), [293](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-05-estonia-equidad-y-digitalizacion/README.md), [298](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-10-escuela-nueva-de-colombia-y-modelos-de-bajo-costo/README.md), [299](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-11-chile-en-perspectiva-comparada/README.md)
+
+### Sterling, S. (2001). *Sustainable Education: Re-visioning Learning and Change*. Green Books
+
+- *Aporta:* plantea la sostenibilidad como revisión del modo de educar y no como un contenido añadido.
+- *Citada en:* lectura de parte, no de clase individual
 
 ### Subotnik, R., Olszewski-Kubilius, P. & Worrell, F. (2011). *Rethinking Giftedness and Gifted Education*
 
@@ -1864,6 +2254,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* la formulación latinoamericana con sus criterios de calidad y sus advertencias sobre asistencialismo.
 - *Citada en:* [237](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/class-09-aprendizaje-servicio-y-vinculo-comunitario/README.md)
 
+### Toledo, M., Magendzo, A., Gutiérrez, V. & Iglesias, R. (2015). *Enseñanza de «temas controversiales» en la asignatura de historia y ciencias sociales desde la perspectiva de los profesores*. Estudios Pedagógicos
+
+- *Aporta:* muestra cómo abordan estos temas profesores chilenos de enseñanza media.
+- *Citada en:* [326](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-02-discusion-de-temas-controversiales/README.md)
+
 ### Tomlinson, C. (2014). *The Differentiated Classroom*
 
 - *Aporta:* propuesta operativa de diferenciación; léela junto con la evidencia sobre su implementación real.
@@ -1889,6 +2284,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* explica por qué la «gramática de la escuela» sobrevive a casi todas las reformas; imprescindible antes de proponer un cambio grande.
 - *Citada en:* [002](../curriculum/part-00-fundamentos-de-la-educacion/class-02-historia-de-la-educacion/README.md)
+
+### Valenzuela, J. P., Bellei, C. & de los Ríos, D. (2014). *Socioeconomic School Segregation in a Market-Oriented Educational System: The Case of Chile*. Journal of Education Policy
+
+- *Aporta:* mide la magnitud de la segregación escolar chilena y los rasgos de mercado asociados.
+- *Citada en:* [318](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-06-mercado-eleccion-escolar-y-segregacion/README.md)
 
 ### van Alten, D. et al. (2019). *Effects of Flipping the Classroom on Learning: A Meta-Analysis*
 
@@ -1951,6 +2351,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* evidencia experimental sobre el costo atencional de la presencia del dispositivo.
 - *Citada en:* [153](../curriculum/part-12-gestion-del-aula-y-convivencia/class-09-uso-de-celulares-y-distracciones/README.md)
 
+### Wardle, C. & Derakhshan, H. (2017). *Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*. Council of Europe
+
+- *Aporta:* marco para distinguir tipos de contenido dañino y sus fases.
+- *Citada en:* [331](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md)
+
 ### Wasserstein, R. & Lazar, N. (2016). *The ASA Statement on p-Values*
 
 - *Aporta:* declaración oficial sobre qué indica y qué no indica un valor p.
@@ -1968,10 +2373,35 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* define el juego guiado y sintetiza la evidencia que lo distingue del juego libre y de la instrucción.
 - *Citada en:* [038](../curriculum/part-03-educacion-parvularia/class-02-juego-y-aprendizaje/README.md)
 
+### Weiss, C. (1979). *The Many Meanings of Research Utilization*. Public Administration Review
+
+- *Aporta:* clasifica los modos en que la investigación se usa en las decisiones públicas.
+- *Citada en:* [323](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-11-evidencia-y-costo-efectividad-en-la-politica/README.md)
+
+### Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing
+
+- *Aporta:* comparación internacional de beneficios, costos y obstáculos del reconocimiento.
+- *Citada en:* [307](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md)
+
+### Westheimer, J. & Kahne, J. (2004). *What Kind of Citizen? The Politics of Educating for Democracy*. American Educational Research Journal
+
+- *Aporta:* distingue tres concepciones de ciudadano que producen programas distintos.
+- *Citada en:* [325](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md)
+
+### Wheelahan, L. (2007). *How Competency-Based Training Locks the Working Class out of Powerful Knowledge*. British Journal of Sociology of Education, 28(5)
+
+- *Aporta:* la objeción sobre acceso al conocimiento disciplinar en diseños por competencias.
+- *Citada en:* [308](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md)
+
 ### Whetten, D. (1989). *What Constitutes a Theoretical Contribution?* Academy of Management Review, 14(4)
 
 - *Aporta:* criterios operativos para juzgar aportes teóricos, aplicables a educación.
 - *Citada en:* [206](../curriculum/part-17-investigacion-doctoral-y-formacion-de-formadores/class-02-contribucion-al-conocimiento/README.md)
+
+### Wiek, A., Withycombe, L. & Redman, C. (2011). *Key Competencies in Sustainability: A Reference Framework for Academic Program Development*. Sustainability Science
+
+- *Aporta:* ordena competencias que pueden convertirse en criterios observables.
+- *Citada en:* [328](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md)
 
 ### Wigfield, A. & Eccles, J. (2000). *Expectancy–Value Theory of Achievement Motivation*
 
@@ -1989,8 +2419,9 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* aporta el criterio de evidencia aceptable, que es lo que impide que la integración diluya objetivos.
 - *Aporta:* el planteamiento completo del diseño inverso con plantillas y ejemplos.
 - *Aporta:* aporta el criterio de distinguir lo esencial de lo deseable y de lo familiar.
+- *Aporta:* el diseño desde la comprensión esperada y su evidencia hacia las actividades.
 - *Aporta:* el manual del diseño inverso; su aporte central es exigir la evidencia de logro antes que la actividad.
-- *Citada en:* [057](../curriculum/part-04-educacion-basica/class-09-planificacion-de-unidades/README.md), [060](../curriculum/part-04-educacion-basica/class-12-proyecto-integrador-unidad-interdisciplinaria/README.md), [116](../curriculum/part-09-diseno-curricular/class-08-backward-design/README.md), [119](../curriculum/part-09-diseno-curricular/class-11-planificacion-anual-y-por-unidad/README.md)
+- *Citada en:* [057](../curriculum/part-04-educacion-basica/class-09-planificacion-de-unidades/README.md), [060](../curriculum/part-04-educacion-basica/class-12-proyecto-integrador-unidad-interdisciplinaria/README.md), [116](../curriculum/part-09-diseno-curricular/class-08-backward-design/README.md), [119](../curriculum/part-09-diseno-curricular/class-11-planificacion-anual-y-por-unidad/README.md), [308](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md)
 
 ### Wiggins, G. (1998). *Educative Assessment*
 
@@ -2015,6 +2446,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 - *Aporta:* traduce la arquitectura cognitiva a decisiones de aula con ejemplos concretos; excelente puente para equipos docentes.
 - *Citada en:* [014](../curriculum/part-01-ciencias-del-aprendizaje/class-02-cognitivismo-y-procesamiento-de-informacion/README.md)
 
+### Willis, L. (2011). *The Financial Education Fallacy*. American Economic Review
+
+- *Aporta:* crítica que desplaza la mirada hacia regulación y diseño de productos.
+- *Citada en:* [332](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-08-educacion-financiera/README.md)
+
 ### Wineburg, S. & McGrew, S. (2019). *Lateral Reading and the Nature of Expertise*. Teachers College Record
 
 - *Aporta:* muestra experimentalmente qué estrategia usan los verificadores profesionales y por qué la escuela enseña otra.
@@ -2024,6 +2460,11 @@ Obras de autor: libros, síntesis de evidencia y artículos de investigación.
 
 - *Aporta:* muestra experimentalmente en qué se diferencia leer como historiador de leer como estudiante.
 - *Citada en:* [053](../curriculum/part-04-educacion-basica/class-05-historia-geografia-y-ciudadania/README.md)
+
+### Wineburg, S., Breakstone, J., McGrew, S., Smith, M. & Ortega, T. (2022). *Lateral Reading on the Open Internet: A District-Wide Field Study in High School Government Classes*. Journal of Educational Psychology
+
+- *Aporta:* evaluación de campo de una enseñanza breve de lectura lateral.
+- *Citada en:* [331](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-07-desinformacion-y-verificacion/README.md)
 
 ### Winner, E., Goldstein, T. & Vincent-Lancrin, S. (2013). *Art for Art's Sake? Overview*. OCDE
 
@@ -2127,10 +2568,16 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* ejemplo institucional de ampliación de indicadores más allá del puntaje.
 - *Citada en:* [188](../curriculum/part-15-gestion-y-liderazgo-educativo/class-08-indicadores-educativos/README.md)
 
+### Biblioteca del Congreso Nacional de Chile. *Código del Trabajo* (edición vigente)
+
+- *Aporta:* norma supletoria y base del contrato en el sector particular.
+- *Citada en:* [321](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md)
+
 ### Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente)
 
 - *Aporta:* texto consolidado y vigente; consulta siempre la versión a la fecha en que aplicarás la medida.
-- *Citada en:* [007](../curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md)
+- *Aporta:* la definición de la modalidad, sus niveles y la posibilidad de planes flexibles.
+- *Citada en:* [007](../curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md), [301](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md)
 
 ### Biblioteca del Congreso Nacional de Chile. *LeyChile* (edición vigente)
 
@@ -2151,6 +2598,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* el marco operativo del DUA con sus tres principios y sus pautas; usa la versión vigente, no resúmenes de segunda mano.
 - *Citada en:* lectura de parte, no de clase individual
+
+### Cedefop (2023). *European Guidelines for Validating Non-Formal and Informal Learning*. Publications Office of the European Union
+
+- *Aporta:* fases y resguardos de un proceso de validación con evidencia.
+- *Citada en:* [307](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-07-reconocimiento-de-aprendizajes-previos/README.md)
 
 ### Center on the Developing Child, Harvard. *Working Papers* sobre estrés tóxico y funciones ejecutivas (edición vigente)
 
@@ -2181,6 +2633,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* define qué se espera del perfil de egreso y de su verificación en el sistema chileno.
 - *Citada en:* [110](../curriculum/part-09-diseno-curricular/class-02-perfil-de-egreso/README.md)
+
+### Comisión Nacional de Verdad y Reconciliación (1991). *Informe de la Comisión Nacional de Verdad y Reconciliación*
+
+- *Aporta:* fuente oficial primaria sobre hechos documentados, para usar en extractos seleccionados.
+- *Citada en:* [334](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-10-derechos-humanos-y-memoria/README.md)
 
 ### Committee on Publication Ethics (COPE). *Guidelines* (edición vigente)
 
@@ -2235,6 +2692,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* marco de referencia sobre valores y políticas institucionales.
 - *Citada en:* [152](../curriculum/part-12-gestion-del-aula-y-convivencia/class-08-copias-plagio-e-integridad/README.md)
 
+### Ley 19.070 (1991). *Estatuto de los Profesionales de la Educación, Chile* (edición vigente)
+
+- *Aporta:* fuente principal de funciones, jornada, derechos y deberes de los profesionales.
+- *Citada en:* [321](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md)
+
 ### Ley 19.253 (1993). *Ley Indígena, Chile*
 
 - *Aporta:* el marco de derechos que sustenta la educación intercultural bilingüe.
@@ -2260,6 +2722,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* marco de obligaciones y de ajustes razonables exigibles.
 - *Citada en:* [105](../curriculum/part-08-inclusion-y-educacion-especial/class-09-discapacidad-sensorial-y-motora/README.md)
 
+### Ley 20.529 (2011). *Sistema Nacional de Aseguramiento de la Calidad de la Educación, Chile* (edición vigente)
+
+- *Aporta:* define organismos, funciones, ordenación de establecimientos y consecuencias del sistema.
+- *Citada en:* [315](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md)
+
 ### Ley 20.536 sobre violencia escolar y su normativa asociada (edición vigente)
 
 - *Aporta:* define responsabilidades del establecimiento; verifica su versión consolidada antes de aplicarla.
@@ -2269,6 +2736,21 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* marco vigente que define obligaciones del sostenedor y derechos del estudiante.
 - *Citada en:* [097](../curriculum/part-08-inclusion-y-educacion-especial/class-01-educacion-inclusiva/README.md)
+
+### Ley 20.903 (2016). *Sistema de Desarrollo Profesional Docente, Chile* (edición vigente)
+
+- *Aporta:* establece tramos, inducción, formación y condiciones del sistema vigente.
+- *Citada en:* [320](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-08-carrera-y-desarrollo-profesional-docente/README.md)
+
+### Ley 20.911 (2016). *Crea el Plan de Formación Ciudadana, Chile*
+
+- *Aporta:* texto de los objetivos y de las acciones que el plan puede considerar.
+- *Citada en:* [325](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-01-formacion-ciudadana-y-su-marco-chileno/README.md)
+
+### Ley 21.040 (2017). *Sistema de Educación Pública, Chile* (edición vigente)
+
+- *Aporta:* regula los Servicios Locales, sus órganos de participación y la instalación gradual.
+- *Citada en:* [315](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md)
 
 ### Ley 21.545 (2023). *Ley de Autismo, Chile*
 
@@ -2428,6 +2910,28 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* define duración, requisitos y responsabilidades vigentes en Chile.
 - *Citada en:* [081](../curriculum/part-06-educacion-tecnico-profesional/class-09-practica-profesional/README.md)
 
+### Ministerio de Educación de Chile (1998). *Decreto con Fuerza de Ley 2 sobre subvención del Estado a establecimientos educacionales* (edición vigente)
+
+- *Aporta:* fija las reglas de cálculo y las condiciones de la subvención escolar.
+- *Citada en:* [316](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-04-financiamiento-del-sistema-formulas-e-incentivos/README.md)
+
+### Ministerio de Educación de Chile. *Bases Curriculares para la Educación de Personas Jóvenes y Adultas*, Decreto Supremo 10 (edición vigente)
+
+- *Aporta:* la estructura curricular propia, el tiempo escolar y la organización por niveles.
+- *Aporta:* la propuesta oficial de módulos, tiempos y ámbitos de formación.
+- *Aporta:* los límites y márgenes curriculares dentro de los que se diseña la jornada.
+- *Citada en:* [301](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-01-la-epja-como-modalidad-norma-vias-y-poblacion/README.md), [308](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-08-planificacion-modular-en-epja/README.md), [312](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-12-proyecto-integrador/README.md)
+
+### Ministerio de Educación de Chile. *Decreto 50, crea la modalidad educativa de reingreso* (edición vigente)
+
+- *Aporta:* población, programas y exigencias de la modalidad de reingreso.
+- *Citada en:* [302](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-02-trayectorias-interrumpidas-y-reingreso/README.md)
+
+### Ministerio de Educación de Chile. *Decreto Exento 2169 de 2007, reglamento de evaluación y promoción de la educación básica y media de adultos* (edición vigente)
+
+- *Aporta:* requisitos de promoción, asistencia y excepciones que se deben verificar.
+- *Citada en:* [309](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-09-evaluacion-promocion-y-certificacion-en-epja/README.md)
+
 ### Ministerio de Educación de Chile. *Orientaciones para la actuación ante situaciones de crisis* (edición vigente)
 
 - *Aporta:* el marco institucional de respuesta y sus obligaciones.
@@ -2442,6 +2946,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* derechos de matrícula, reconocimiento de estudios y obligaciones del establecimiento.
 - *Citada en:* [268](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/class-04-estudiantes-migrantes-acogida-trayectoria-y-derechos/README.md)
+
+### Ministerio de Educación de Chile. *Orientaciones pedagógicas y curriculares: Escuelas hospitalarias* (edición vigente)
+
+- *Aporta:* modalidades de atención, articulación entre escuelas y gestión de matrícula.
+- *Citada en:* [311](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-11-aulas-hospitalarias-y-atencion-domiciliaria/README.md)
 
 ### Ministerio de Educación de Chile. *Orientaciones sobre salud mental en la comunidad educativa* (edición vigente)
 
@@ -2458,6 +2967,16 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* el protocolo de referencia con sus pasos y obligaciones.
 - *Citada en:* [279](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/class-03-depresion-autolesion-y-riesgo-suicida/README.md)
 
+### Naciones Unidas (1989). *Convención sobre los Derechos del Niño*, arts. 28 y 29
+
+- *Aporta:* fija el contenido del derecho a la educación y el criterio de interés superior; es derecho vigente en Chile.
+- *Citada en:* [007](../curriculum/part-00-fundamentos-de-la-educacion/class-07-derecho-a-la-educacion/README.md)
+
+### Naciones Unidas (2015). *Reglas Mínimas de las Naciones Unidas para el Tratamiento de los Reclusos (Reglas Nelson Mandela)*
+
+- *Aporta:* el estándar internacional mínimo sobre instrucción de personas reclusas.
+- *Citada en:* [310](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-10-educacion-en-contextos-de-encierro/README.md)
+
 ### National Autism Center / National Clearinghouse. *Reportes sobre prácticas basadas en evidencia* (edición vigente)
 
 - *Aporta:* clasifican intervenciones por nivel de respaldo; útiles para descartar ofertas sin evidencia.
@@ -2472,6 +2991,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* identifica qué actividades de orientación se asocian con mejores resultados laborales posteriores.
 - *Citada en:* [069](../curriculum/part-05-educacion-media-y-adolescencia/class-09-orientacion-vocacional/README.md)
+
+### OCDE (2024). *Survey of Adults Skills 2023: Chile*
+
+- *Aporta:* situación comparada de las competencias adultas en Chile y sus límites.
+- *Citada en:* [306](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/class-06-numeracidad-adulta/README.md)
 
 ### OCDE. *Education at a Glance* (edición vigente)
 
@@ -2631,6 +3155,16 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* el marco que permite abordar afectividad con criterio profesional y no con improvisación.
 - *Citada en:* [283](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/class-07-afectividad-y-educacion-sexual-integral/README.md)
 
+### UNESCO (2020). *Education for Sustainable Development: A Roadmap*
+
+- *Aporta:* marco internacional de prioridades para integrar la sostenibilidad en todo el sistema.
+- *Citada en:* [328](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-04-educacion-para-el-desarrollo-sostenible/README.md)
+
+### UNESCO (2021). *Media and Information Literate Citizens: Think Critically, Click Wisely*
+
+- *Aporta:* currículo modelo con competencias y sugerencias para docentes.
+- *Citada en:* [330](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/class-06-alfabetizacion-mediatica-e-informacional/README.md)
+
 ### UNESCO (2021). *Recomendación sobre la ética de la inteligencia artificial*
 
 - *Aporta:* marco internacional de principios aplicables a decisiones institucionales.
@@ -2652,6 +3186,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* revisa la evidencia sobre uso de tecnología y políticas de dispositivos en escuelas.
 - *Citada en:* [153](../curriculum/part-12-gestion-del-aula-y-convivencia/class-09-uso-de-celulares-y-distracciones/README.md)
+
+### UNESCO Institute for Lifelong Learning (2021). *Education in Prison: A Literature Review*
+
+- *Aporta:* panorama internacional de la educación en prisión y sus condiciones.
+- *Citada en:* lectura de parte, no de clase individual
 
 ### UNESCO-UNEVOC / OCDE. *Estudios comparados sobre aprendizaje dual y transición al empleo* (edición vigente)
 

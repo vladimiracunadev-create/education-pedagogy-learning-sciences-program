@@ -43,7 +43,7 @@ INSTITUCIONALES = (
     "tuning", "aera", "who", "oit", "unevoc", "w3c", "aaidd", "comisión nacional",
     "comision nacional", "subsecretaría", "subsecretaria", "center on the developing",
     "international center for academic", "committee on publication",
-    "what works clearinghouse",
+    "what works clearinghouse", "cedefop", "naciones unidas",
 )
 
 # Pistas de artículo: una cita que nombra revista, volumen o número describe un

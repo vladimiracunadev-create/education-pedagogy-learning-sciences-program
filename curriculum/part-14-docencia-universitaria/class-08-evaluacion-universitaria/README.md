@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Evaluación distribuida"]
-    C --> A2["Carga de corrección"]
-    C --> A3["Retroalimentación<br/>entre pares"]
-    C --> A4["Evaluación por<br/>muestreo"]
-    A1 & A2 & A3 & A4 --> D{{"determinar cómo<br/>distribuir la evaluación<br/>para que informe el<br/>aprendizaje sin<br/>volverse…"}}
-    D --> E["Evidencia de aprendizaje<br/>un sistema de evaluación<br/>de asignatura con carga<br/>de corrección calculada<br/>y retroalimentación…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Evaluación distribuida, Carga de corrección, Retroalimentación entre pares, Evaluación por muestreo](flujo.svg)
 
 ## 📖 Desarrollo
 

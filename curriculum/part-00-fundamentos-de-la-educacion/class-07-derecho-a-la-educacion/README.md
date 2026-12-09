@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Derecho a la educación"]
-    C --> A2["No discriminación<br/>arbitraria"]
-    C --> A3["Debido proceso"]
-    C --> A4["Interés superior del<br/>niño"]
-    A1 & A2 & A3 & A4 --> D{{"decidir si una práctica<br/>institucional cotidiana<br/>vulnera o resguarda un<br/>derecho exigible"}}
-    D --> E["Evidencia de aprendizaje<br/>una revisión de tres<br/>prácticas de tu<br/>establecimiento<br/>contrastadas con la<br/>norma vigente, con…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Derecho a la educación, No discriminación arbitraria, Debido proceso, Interés superior del niño](flujo.svg)
 
 ## 📖 Desarrollo
 
@@ -150,6 +138,7 @@ después de leer, escribe una discrepancia real entre al menos dos fuentes.
 |---|---|---|
 | Naciones Unidas (1989). *Convención sobre los Derechos del Niño*, arts. 28 y 29. | fija el contenido del derecho a la educación y el criterio de interés superior; es derecho vigente en Chile. | ¿Qué supuesto de esta clase ayuda a poner a prueba? |
 | Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente). | texto consolidado y vigente; consulta siempre la versión a la fecha en que aplicarás la medida. | ¿Qué supuesto de esta clase ayuda a poner a prueba? |
+| McCowan, T. (2013). *Education as a Human Right: Principles for a Universal Entitlement to Learning*. Bloomsbury. | discute qué cubre el derecho más allá del acceso: la distancia entre estar matriculado y aprender | ¿Qué supuesto de esta clase ayuda a poner a prueba? |
 
 La lectura se evalúa por **uso**, no por cantidad de páginas. Tu nota de lectura debe indicar qué
 tesis modifica tu diagnóstico, qué evidencia del caso la tensiona y qué decisión concreta
@@ -335,6 +324,7 @@ norma cambió después de la fecha de esta clase, gana la norma.
 
 - Naciones Unidas (1989). *Convención sobre los Derechos del Niño*, arts. 28 y 29. **Uso en esta clase:** fija el contenido del derecho a la educación y el criterio de interés superior; es derecho vigente en Chile. Lectura selectiva: índice y capítulos pertinentes; registra edición y páginas consultadas. **Localizar:** [DOI 10.36576/summa.28039](https://doi.org/10.36576/summa.28039) · [ficha](../../../docs/REGISTRO_DE_FUENTES.md#naciones-unidas-1989-convencion-sobre-los-derechos-del-nino)
 - Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente). **Uso en esta clase:** texto consolidado y vigente; consulta siempre la versión a la fecha en que aplicarás la medida. Lectura selectiva: índice y capítulos pertinentes; registra edición y páginas consultadas. **Localizar:** [fuente oficial](https://www.bcn.cl/leychile/navegar?idNorma=1006043) · [ficha](../../../docs/REGISTRO_DE_FUENTES.md#biblioteca-del-congreso-nacional-de-chile-ley-general-de-educacion)
+- McCowan, T. (2013). *Education as a Human Right: Principles for a Universal Entitlement to Learning*. Bloomsbury. **Uso en esta clase:** discute qué cubre el derecho más allá del acceso: la distancia entre estar matriculado y aprender Lectura selectiva: índice y capítulos pertinentes; registra edición y páginas consultadas. **Localizar:** [ficha](../../../docs/REGISTRO_DE_FUENTES.md#mccowan-2013-education-as-a-human-right-principles) — sin localizador verificado todavía.
 
 Catálogo completo: [registro de fuentes con localizador](../../../docs/REGISTRO_DE_FUENTES.md) ·
 [bibliografía del programa](../../../docs/BIBLIOGRAFIA.md) ·

@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Aula invertida"]
-    C --> A2["Material previo"]
-    C --> A3["Verificación de<br/>preparación"]
-    C --> A4["Uso del tiempo<br/>presencial"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué mecanismo<br/>asegurará que el<br/>material previo se<br/>estudie antes de la<br/>sesión"}}
-    D --> E["Evidencia de aprendizaje<br/>un diseño de aula<br/>invertida con material<br/>previo, verificación de<br/>preparación y uso<br/>justificado…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Aula invertida, Material previo, Verificación de preparación, Uso del tiempo presencial](flujo.svg)
 
 ## 📖 Desarrollo
 

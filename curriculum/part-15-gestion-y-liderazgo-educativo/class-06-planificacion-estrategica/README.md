@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Prioridad estratégica"]
-    C --> A2["Meta verificable"]
-    C --> A3["Línea base"]
-    C --> A4["Seguimiento"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué pocas<br/>prioridades sostendrá tu<br/>institución y qué dejará<br/>de hacer para lograrlo"}}
-    D --> E["Evidencia de aprendizaje<br/>un plan estratégico con<br/>diagnóstico, tres<br/>prioridades máximas,<br/>metas verificables y<br/>sistema de…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Prioridad estratégica, Meta verificable, Línea base, Seguimiento](flujo.svg)
 
 ## 📖 Desarrollo
 

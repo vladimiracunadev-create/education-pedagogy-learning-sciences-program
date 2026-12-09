@@ -24,6 +24,10 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import diagramas  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parents[1]
 MANIFIESTOS = RAIZ / "manifests"
 CURRICULO = RAIZ / "curriculum"
@@ -112,35 +116,6 @@ def numerada(elementos: list[str]) -> str:
     return "\n".join(f"{i}. {e}" for i, e in enumerate(elementos, 1))
 
 
-def envolver(texto: str, ancho: int = 26) -> str:
-    """Parte un rótulo largo en varias líneas para que quepa dentro de un nodo mermaid."""
-    lineas: list[str] = []
-    actual = ""
-    for palabra in texto.split():
-        if len(actual) + len(palabra) + 1 > ancho and actual:
-            lineas.append(actual)
-            actual = palabra
-        else:
-            actual = f"{actual} {palabra}".strip()
-    if actual:
-        lineas.append(actual)
-    return "<br/>".join(lineas)
-
-
-def limpio(texto: str) -> str:
-    """Texto apto para el interior de un nodo mermaid."""
-    for original, reemplazo in (('"', "'"), ("(", ""), (")", ""), ("#", ""), ("{", ""), ("}", "")):
-        texto = texto.replace(original, reemplazo)
-    return texto
-
-
-def nodo(texto: str, ancho: int = 24, tope: int = 96) -> str:
-    """Rótulo de nodo: recortado para que el diagrama no se deforme."""
-    if len(texto) > tope:
-        texto = texto[:tope].rsplit(" ", 1)[0] + "…"
-    return limpio(envolver(texto, ancho))
-
-
 def sin_verbo(decision: str) -> str:
     """Quita el verbo inicial de la decisión para no repetirlo tras «**Decidir**»."""
     return re.sub(r"^(decidir|definir|determinar|escoger|establecer|priorizar)\s+", "", decision)
@@ -165,21 +140,8 @@ def frase(texto: str) -> str:
 # --------------------------------------------------------------------------- #
 
 def mapa_de_clase(datos: dict) -> str:
-    conceptos = "\n".join(
-        f'    C --> A{i}["{nodo(nombre, 22)}"]'
-        for i, (nombre, _) in enumerate(datos["conceptos"], 1)
-    )
-    enlaces = " & ".join(f"A{i}" for i in range(1, len(datos["conceptos"]) + 1))
-    return f"""```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-{conceptos}
-    {enlaces} --> D{{{{"{nodo(datos['decision'])}"}}}}
-    D --> E["Evidencia de aprendizaje<br/>{nodo(datos['entregable'])}"]
-    E --> V{{"Cumple el<br/>criterio de logro?"}}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```"""
+    return (f"![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por "
+            f"{', '.join(c[0] for c in datos['conceptos'])}](flujo.svg)")
 
 
 def metodo_de_clase(datos: dict) -> list[str]:
@@ -726,7 +688,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-{pack['mapa']}
+![Mapa de la parte {pack['part']:02d}: {pack['titulo']}](mapa.svg)
 
 ## 🧠 Marco de referencia
 
@@ -793,6 +755,10 @@ def construir(parcial: bool = False) -> dict[Path, str]:
             curriculo[indice + 1] if indice + 1 < len(curriculo) else None,
         )
         destino = CURRICULO / clase["part_slug"] / clase["slug"] / "README.md"
+        registro = datos[clase["global_class"]]
+        archivos[destino.with_name("flujo.svg")] = diagramas.flujo_de_clase(
+            clase["title"], [c[0] for c in registro["conceptos"]],
+            registro["decision"], registro["entregable"])
         archivos[destino] = pagina_de_clase(
             clase, datos[clase["global_class"]], pack, etapa, pedagogia,
             casos["partes"][str(clase["part"])]["caso"], vecinas,
@@ -808,6 +774,8 @@ def construir(parcial: bool = False) -> dict[Path, str]:
             if indice + 1 < len(packs) else None,
         )
         destino = CURRICULO / clases[0]["part_slug"] / "README.md"
+        archivos[destino.with_name("mapa.svg")] = diagramas.grafo(
+            pack["mapa"], f"Mapa de la parte {pack['part']:02d}: {pack['titulo']}")
         archivos[destino] = pagina_de_parte(
             pack, clases, etapa, datos, casos["partes"][str(pack["part"])], vecinas
         )
@@ -831,7 +799,8 @@ def main() -> int:
             if not ruta.exists() or ruta.read_text(encoding="utf-8") != contenido
         ]
         sobrantes = (
-            [p for p in CURRICULO.rglob("README.md") if p not in archivos]
+            [p for p in CURRICULO.rglob("*")
+             if p.suffix in (".md", ".svg") and p not in archivos]
             if CURRICULO.exists() else []
         )
         if desviados or sobrantes:
@@ -848,7 +817,7 @@ def main() -> int:
         ruta.parent.mkdir(parents=True, exist_ok=True)
         ruta.write_text(contenido, encoding="utf-8", newline="\n")
 
-    palabras = sum(len(c.split()) for c in archivos.values())
+    palabras = sum(len(c.split()) for r, c in archivos.items() if r.suffix == ".md")
     print(f"OK: {len(archivos)} archivos escritos en curriculum/ ({palabras:,} palabras).")
     return 0
 

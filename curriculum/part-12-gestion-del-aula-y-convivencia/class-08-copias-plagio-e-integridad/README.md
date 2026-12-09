@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Integridad académica"]
-    C --> A2["Evaluación resistente"]
-    C --> A3["Uso legítimo declarado"]
-    C --> A4["Debido proceso"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué<br/>evaluaciones de tu curso<br/>son insostenibles hoy y<br/>con qué las reemplazas"}}
-    D --> E["Evidencia de aprendizaje<br/>una política de<br/>integridad académica de<br/>curso con reglas,<br/>evaluaciones rediseñadas<br/>y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Integridad académica, Evaluación resistente, Uso legítimo declarado, Debido proceso](flujo.svg)
 
 ## 📖 Desarrollo
 

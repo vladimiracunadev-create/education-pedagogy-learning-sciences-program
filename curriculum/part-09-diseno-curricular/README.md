@@ -35,18 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PE["Perfil de egreso<br/>que debe poder hacer"] --> RA["Resultados de aprendizaje<br/>verificables"]
-    RA --> EV["Evidencia aceptable<br/>que probaria el logro"]
-    EV --> AC["Actividades de ensenanza"]
-    AC --> SE["Secuenciacion<br/>y progresion"]
-    SE --> MC["Mapa curricular"]
-    MC --> SY["Syllabus y planificacion"]
-    SY --> AL{{"Alineamiento constructivo<br/>objetivo = ensenanza = evaluacion"}}
-    AL --> RA
-    AL --> PY["Curriculo completo<br/>proyecto integrador"]
-```
+![Mapa de la parte 09: Diseño curricular](mapa.svg)
 
 ## 🧠 Marco de referencia
 

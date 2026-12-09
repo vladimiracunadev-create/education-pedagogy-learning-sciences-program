@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Carga intrínseca"]
-    C --> A2["Carga extrínseca"]
-    C --> A3["Efecto de atención<br/>dividida"]
-    C --> A4["Ejemplo trabajado"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué<br/>dificultad de tu clase<br/>es inherente al<br/>contenido y cuál es un<br/>defecto de diseño"}}
-    D --> E["Evidencia de aprendizaje<br/>un rediseño de material<br/>con al menos tres<br/>efectos de carga<br/>corregidos y su<br/>justificación"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Carga intrínseca, Carga extrínseca, Efecto de atención dividida, Ejemplo trabajado](flujo.svg)
 
 ## 📖 Desarrollo
 

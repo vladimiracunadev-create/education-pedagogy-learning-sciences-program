@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 634" width="804" height="634" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 27: Ciudadanía, sostenibilidad y medios</title>
+<desc>Demanda social a la escuela → Separar planos; Separar planos → Hechos establecidos; Separar planos → Preguntas abiertas; Separar planos → Desacuerdos de valor; Hechos establecidos → Enseñar y comprobar; Preguntas abiertas → Declarar incertidumbre; Desacuerdos de valor → Deliberar sin adoctrinar; Enseñar y comprobar → Plan anual con evidencia; Declarar incertidumbre → Plan anual con evidencia; Deliberar sin adoctrinar → Plan anual con evidencia; Plan anual con evidencia → Participación y acción con respuesta</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="633" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M402 86 C 402 109, 402 109, 402 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 172 213, 172 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 402 213, 402 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 632 213, 632 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M172 294 C 172 317, 172 317, 172 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 294 C 402 317, 402 317, 402 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 294 C 632 317, 632 317, 632 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M172 398 C 172 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 398 C 402 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 398 C 632 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 502 C 402 525, 402 525, 402 548" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="298" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="53" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Demanda social a la</text><text x="402" y="70" text-anchor="middle" font-size="13" fill="#12233a">escuela</text>
+<rect x="298" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Separar planos</text>
+<rect x="68" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Hechos establecidos</text>
+<rect x="298" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Preguntas abiertas</text>
+<rect x="528" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Desacuerdos de valor</text>
+<rect x="68" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Enseñar y comprobar</text>
+<rect x="298" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Declarar incertidumbre</text>
+<rect x="528" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Deliberar sin adoctrinar</text>
+<rect x="298" y="444" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="478" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Plan anual con evidencia</text>
+<rect x="298" y="548" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="573" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Participación y acción</text><text x="402" y="590" text-anchor="middle" font-size="13" fill="#12233a">con respuesta</text>
+</svg>

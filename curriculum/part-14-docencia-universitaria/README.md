@@ -35,17 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    PE["Perfil de egreso<br/>de la carrera"] --> AS["Diseno de la asignatura"]
-    AS --> SY["Syllabus<br/>contrato academico"]
-    SY --> FOR["Formatos<br/>catedra · seminario · laboratorio · tutoria"]
-    FOR --> ACT["Procesamiento activo<br/>en cada sesion"]
-    ACT --> EVA["Evaluacion universitaria"]
-    EVA --> INT{{"Integridad academica<br/>y evaluacion resistente"}}
-    INT --> TIT["Proyectos de titulo<br/>y supervision inicial"]
-    TIT --> PY["Asignatura universitaria<br/>proyecto integrador"]
-```
+![Mapa de la parte 14: Docencia universitaria](mapa.svg)
 
 ## 🧠 Marco de referencia
 

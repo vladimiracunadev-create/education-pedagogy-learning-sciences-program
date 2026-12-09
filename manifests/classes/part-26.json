@@ -1,0 +1,706 @@
+[
+  {
+    "n": 313,
+    "evidencia": "CONSISTENTE",
+    "foco": "por qué el origen social sigue pesando en las trayectorias incluso cuando la escuela se propone tratar a todos por igual",
+    "proposito": "Comprender los mecanismos por los que el origen social se convierte en ventaja o desventaja escolar, para distinguir lo que la escuela reproduce de lo que puede alterar.",
+    "decision": "determinar sobre qué mecanismo de desigualdad puede actuar tu establecimiento y cuál excede su alcance",
+    "entregable": "un análisis de trayectorias de una cohorte que separa diferencias de desempeño de diferencias de decisión",
+    "conceptos": [
+      [
+        "Violencia simbólica",
+        "imposición de la cultura de un grupo como única legítima, aceptada como natural por quienes quedan en desventaja"
+      ],
+      [
+        "Habitus",
+        "esquemas duraderos de percepción y acción adquiridos en la socialización que orientan lo que parece posible"
+      ],
+      [
+        "Efecto secundario del origen",
+        "diferencia en las elecciones educativas entre estudiantes de distinto origen que rinden de manera equivalente"
+      ],
+      [
+        "Trayectoria educativa",
+        "secuencia de ingresos, permanencias, transiciones, interrupciones y egresos que sigue una persona en el sistema"
+      ]
+    ],
+    "desarrollo": "La sociología de la educación discute por qué una institución abierta a todos produce resultados tan ordenados por origen. Bourdieu y Passeron sostienen que la escuela convierte el capital cultural heredado en mérito, porque exige disposiciones que no enseña. Lareau observa que las familias crían con estrategias distintas y que las de clase media negocian mejor con las instituciones. Boudon propone separar dos efectos: el origen influye en cuánto se aprende y, además, en qué se decide con un mismo rendimiento. La distinción importa, porque un refuerzo académico atiende el primero y deja intacto el segundo, que depende de información, expectativas, costos percibidos y redes disponibles.",
+    "practica": "Toma una cohorte que ya haya egresado de un ciclo y reconstruye para cada estudiante su rendimiento al final, la decisión que siguió y los datos de contexto que el establecimiento puede tratar legítimamente. Agrupa por rendimiento semejante y compara qué opciones eligieron quienes tienen distinto origen. Después entrevista a algunos egresados para saber qué información tuvieron, quién se la dio y qué descartaron sin explorar. Registra también qué exigencias implícitas de la escuela, como cierto registro oral o apoyo en casa para las tareas, actúan como requisito no enseñado. Cierra indicando cuáles de esos requisitos pueden enseñarse expresamente.",
+    "limites": "Las teorías de la reproducción explican regularidades de grupo y no predicen el recorrido de una persona concreta. Leídas como destino, justifican expectativas bajas y se cumplen solas. La investigación citada se produjo en Francia y Estados Unidos en periodos específicos, por lo que su traslado a Chile exige comprobación local. Con una cohorte pequeña, las diferencias entre grupos pueden deberse al azar y no sostienen conclusiones firmes. Además, el establecimiento rara vez tiene datos de origen completos ni seguimiento fiable de egresados, y quienes responden una entrevista suelen ser quienes mejor recorrieron el sistema.",
+    "errores": [
+      "Leer el capital cultural como carencia de la familia y no como una exigencia de la escuela que puede revisarse.",
+      "Atribuir toda la desigualdad de trayectorias al rendimiento sin comparar decisiones entre estudiantes de desempeño equivalente."
+    ],
+    "criterios": [
+      "el análisis compara decisiones de estudiantes con rendimiento semejante y distinto origen;",
+      "se declara al menos un requisito implícito que la escuela puede enseñar expresamente;"
+    ],
+    "preguntas": [
+      "¿Qué sabe hacer un estudiante que triunfa en tu escuela y que nadie le enseñó allí?",
+      "¿Quién informa sobre educación superior a quien no tiene a nadie en casa que haya pasado por ella?",
+      "¿Qué dato te haría concluir que el origen no pesa en las decisiones de tu cohorte?"
+    ],
+    "lecturas": [
+      [
+        "Bourdieu, P. & Passeron, J.-C. (1970). *La reproducción*.",
+        "la tesis clásica sobre cómo la escuela convierte la herencia cultural en mérito legítimo."
+      ],
+      [
+        "Lareau, A. (2003). *Unequal Childhoods: Class, Race, and Family Life*. University of California Press.",
+        "evidencia etnográfica sobre estrategias de crianza y trato desigual con las instituciones."
+      ],
+      [
+        "Boudon, R. (1974). *Education, Opportunity, and Social Inequality*. Wiley.",
+        "separa el efecto del origen sobre el rendimiento de su efecto sobre las decisiones."
+      ]
+    ],
+    "inclusion": "Los datos de origen social, pertenencia indígena o nacionalidad son sensibles. Se usan agregados, con finalidad declarada y sin convertirlos en etiquetas individuales que bajen las expectativas hacia un estudiante o su familia.",
+    "reto": "Reconstruye las decisiones de egreso de un curso agrupando por rendimiento semejante. Identifica una información que unos tenían y otros no, y propón cómo entregarla a tiempo.",
+    "conexion": "Abre la parte 26. Profundiza el rol social de la escuela de la clase 8 y se articula con la 274 sobre segregación."
+  },
+  {
+    "n": 314,
+    "evidencia": "CONSISTENTE",
+    "foco": "por qué una misma política produce prácticas distintas en escuelas que dicen cumplirla",
+    "proposito": "Analizar cómo un problema llega a la agenda, se convierte en norma y se transforma al implementarse, para anticipar dónde se desviará una medida.",
+    "decision": "determinar en qué punto del recorrido entre la norma y el aula se está transformando una política concreta",
+    "entregable": "un mapa de implementación de una política vigente con actores, interpretaciones, recursos y puntos de desvío",
+    "conceptos": [
+      [
+        "Ventana de política",
+        "momento breve en que un problema, una propuesta disponible y una coyuntura política favorable llegan a coincidir"
+      ],
+      [
+        "Burocracia de ventanilla",
+        "trabajadores que atienden público con discreción y cuyas decisiones cotidianas terminan siendo la política efectiva"
+      ],
+      [
+        "Construcción de sentido",
+        "proceso por el que los ejecutores interpretan una norma nueva desde sus creencias y experiencias previas"
+      ],
+      [
+        "Diseño de la medida",
+        "teoría explícita o implícita sobre qué actor debe cambiar qué conducta y por qué razón"
+      ]
+    ],
+    "desarrollo": "El ciclo de políticas suele dibujarse como una secuencia ordenada de agenda, formulación, adopción, implementación y evaluación. Es útil para ubicarse, aunque la realidad avanza con retrocesos y solapamientos. Kingdon muestra que las propuestas esperan hasta que un problema reconocido y un clima político abren una oportunidad. Lipsky advierte que docentes y otros funcionarios de contacto deciden bajo presión de tiempo y con recursos escasos, y esas rutinas terminan siendo la política que reciben las familias. Spillane y colaboradores agregan que quien implementa puede creer sinceramente que ya hace lo que se le pide, porque asimila lo nuevo a lo conocido sin modificar el fondo.",
+    "practica": "Elige una política que tu establecimiento esté aplicando y escribe qué cambio de conducta espera y de quién. Luego recorre la cadena: texto legal, reglamento u orientación, decisión del sostenedor, instrucción de la dirección y práctica en la sala. En cada eslabón pregunta a una persona qué entiende que se le pide y qué recibió para hacerlo, y guarda la respuesta con sus palabras. Compara las versiones y marca dónde cambia el propósito, dónde falta tiempo o formación y dónde se cumple solo el registro documental. Propón una corrección para el eslabón que sí depende de tu equipo.",
+    "limites": "Los marcos de implementación describen mejor lo que ya ocurrió que lo que ocurrirá. Un mapa hecho desde una sola escuela no permite concluir que la política falló en el país, porque otros contextos pueden estar logrando algo distinto. Las entrevistas a colegas tienden a producir respuestas prudentes, sobre todo si quien pregunta tiene autoridad sobre ellos. Además, atribuir cada desvío a la interpretación de los ejecutores puede ocultar que la norma estaba mal diseñada, carecía de recursos o pedía dos cosas incompatibles, y en esos casos más explicación no resuelve nada.",
+    "errores": [
+      "Suponer que una norma publicada ya cambió lo que ocurre en la sala de clases.",
+      "Llamar resistencia a una interpretación razonable de una instrucción ambigua, contradictoria o sin recursos."
+    ],
+    "criterios": [
+      "el mapa contrasta lo que cada eslabón entiende que se le pide, con evidencia textual;",
+      "cada punto de desvío distingue falta de recursos, de comprensión o de diseño;"
+    ],
+    "preguntas": [
+      "¿Qué política dice cumplir tu escuela y cumple solo en el papel?",
+      "¿Qué decide cada día un docente que ninguna norma previó?",
+      "¿Qué evidencia distinguiría un mal diseño de una mala ejecución en tu caso?"
+    ],
+    "lecturas": [
+      [
+        "Kingdon, J. (1984). *Agendas, Alternatives, and Public Policies*. Little, Brown.",
+        "explica por qué unos problemas llegan a la agenda y otros esperan durante años."
+      ],
+      [
+        "Lipsky, M. (1980). *Street-Level Bureaucracy*. Russell Sage Foundation.",
+        "muestra cómo la discreción cotidiana de quienes atienden público redefine una política."
+      ],
+      [
+        "Spillane, J., Reiser, B. & Reimer, T. (2002). *Policy Implementation and Cognition: Reframing and Refocusing Implementation Research*. Review of Educational Research.",
+        "revisa cómo la comprensión de los ejecutores condiciona lo que efectivamente implementan."
+      ]
+    ],
+    "inclusion": "Las políticas suelen diseñarse pensando en una escuela urbana promedio. Al mapear la implementación conviene preguntar qué ocurre en un aula multigrado, en un jardín o con estudiantes que requieren apoyos, porque allí aparecen primero los desvíos.",
+    "reto": "Sigue una instrucción vigente desde su fuente hasta una sala de clases. Anota en cada paso qué se entendió y presenta al equipo el punto donde cambió de sentido.",
+    "conexion": "Sigue a la clase 313 y prepara la 315. Profundiza la mejora escolar de la clase 189 con la mirada de la política pública."
+  },
+  {
+    "n": 315,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "quién tiene atribución para decidir, evaluar, fiscalizar y sostener cada cosa que ocurre en una escuela chilena",
+    "proposito": "Ubicar cada decisión escolar en la institucionalidad chilena, para dirigir una consulta, un descargo o una propuesta al organismo competente.",
+    "decision": "determinar qué organismo o nivel tiene atribución sobre un problema concreto de tu establecimiento",
+    "entregable": "una matriz de atribuciones con organismo, fundamento legal, plazo y vía de reclamo para situaciones reales",
+    "conceptos": [
+      [
+        "Atribución legal",
+        "facultad que una norma entrega a un organismo determinado para decidir, supervisar, sancionar o apoyar"
+      ],
+      [
+        "Servicio Local de Educación Pública",
+        "organismo público descentralizado que asume como sostenedor los establecimientos antes administrados por municipios"
+      ],
+      [
+        "Fiscalización normativa",
+        "control del cumplimiento de la ley y los reglamentos, con denuncias, procedimientos y posibles sanciones"
+      ],
+      [
+        "Ordenación de establecimientos",
+        "clasificación por categorías de desempeño que orienta la intensidad del apoyo y de las visitas evaluativas"
+      ]
+    ],
+    "desarrollo": "La Ley General de Educación fija derechos, deberes y niveles, y la Ley 20.529 organiza el aseguramiento: el Ministerio diseña política y apoya, el Consejo Nacional de Educación se pronuncia sobre instrumentos curriculares y estándares, la Agencia de Calidad evalúa, orienta y ordena, y la Superintendencia fiscaliza el cumplimiento normativo y atiende denuncias. La Ley 21.040 creó además los Servicios Locales, que reciben gradualmente la educación municipal. El calendario de ese traspaso ha cambiado, y en 2026 el Congreso aprobó otra modificación cuyo texto final debe verificarse. Existen posiciones distintas sobre su ritmo: unos priorizan completar la reforma y otros condicionar cada traspaso a la capacidad demostrada de gestión.",
+    "practica": "Lista cinco situaciones recientes, por ejemplo una denuncia de un apoderado, una visita evaluativa, un atraso en la reposición de un docente, una duda curricular y un cambio de sostenedor. Para cada una abre la norma vigente en la Biblioteca del Congreso y anota organismo competente, artículo, plazo, instancia de reclamo y quién en el establecimiento responde. Verifica la fecha de la última modificación y, si tu comuna aún no traspasa sus escuelas, confirma en fuente oficial la fecha y condiciones que le corresponden hoy. Termina marcando qué situaciones se resuelven internamente y cuáles requieren acudir fuera.",
+    "limites": "Una matriz de atribuciones describe el diseño legal y no cómo responde cada organismo en la práctica, con sus tiempos y coordinaciones. La normativa de aseguramiento y la del Sistema de Educación Pública han tenido cambios, de modo que cualquier fecha, plazo o consecuencia debe comprobarse en el texto vigente. Los particulares subvencionados, los pagados, los jardines y los establecimientos de administración delegada no comparten todas las reglas. La matriz tampoco sustituye asesoría jurídica cuando hay sanciones, vulneración de derechos o un procedimiento administrativo en curso con plazos que corren.",
+    "errores": [
+      "Confundir las funciones de la Agencia de Calidad con las de la Superintendencia de Educación.",
+      "Afirmar una fecha de traspaso o una consecuencia legal sin revisar la versión vigente de la norma."
+    ],
+    "criterios": [
+      "cada situación tiene organismo competente, fundamento legal y vía de reclamo;",
+      "la matriz registra la fecha de consulta y la última modificación de cada norma;"
+    ],
+    "preguntas": [
+      "¿A quién acudirías si el problema es del sostenedor y no del establecimiento?",
+      "¿Qué cambia para tu equipo el día en que cambia el sostenedor?",
+      "¿Qué atribución crees tener y en realidad pertenece a otro nivel?"
+    ],
+    "lecturas": [
+      [
+        "Ley 20.529 (2011). *Sistema Nacional de Aseguramiento de la Calidad de la Educación, Chile* (edición vigente).",
+        "define organismos, funciones, ordenación de establecimientos y consecuencias del sistema."
+      ],
+      [
+        "Ley 21.040 (2017). *Sistema de Educación Pública, Chile* (edición vigente).",
+        "regula los Servicios Locales, sus órganos de participación y la instalación gradual."
+      ],
+      [
+        "Falabella, A. (2015). *El mercado escolar en Chile y el surgimiento de la Nueva Gestión Pública*. Educação & Sociedade.",
+        "reconstruye cómo se tejió el modelo de mercado y regulación por desempeño en Chile."
+      ]
+    ],
+    "inclusion": "Las familias que desconocen el sistema reclaman menos y obtienen respuestas más tarde. Entregar en lenguaje claro y en su idioma a quién acudir es una condición de acceso a derechos, no un trámite informativo.",
+    "reto": "Resuelve en la matriz una consulta real pendiente en tu establecimiento. Envía a revisión de la dirección el organismo, el fundamento y el plazo que identificaste.",
+    "conexion": "Desarrolla el mapa del sistema de la clase 12 y se articula con la 188 sobre indicadores y la 319 sobre rendición de cuentas."
+  },
+  {
+    "n": 316,
+    "evidencia": "EN-DEBATE",
+    "foco": "de qué manera la fórmula con que se paga la educación modifica lo que una escuela hace",
+    "proposito": "Comparar mecanismos de financiamiento y sus incentivos, y examinar la controversia sobre cuánto y cómo el gasto mejora los resultados.",
+    "decision": "determinar qué incentivo crea la fórmula de financiamiento sobre una decisión de tu establecimiento",
+    "entregable": "un análisis de sensibilidad del ingreso escolar ante cambios de asistencia y matrícula, con sus efectos probables",
+    "conceptos": [
+      [
+        "Subvención por asistencia",
+        "pago público calculado según los estudiantes que efectivamente asisten durante el periodo de referencia"
+      ],
+      [
+        "Financiamiento basal",
+        "asignación a la institución para sostener su operación con independencia relativa de las variaciones de matrícula"
+      ],
+      [
+        "Equidad vertical",
+        "principio de entregar más recursos a quienes necesitan más apoyo para alcanzar resultados comparables"
+      ],
+      [
+        "Función de producción educativa",
+        "modelo que relaciona recursos y condiciones de entrada con resultados para estimar el aporte de cada uno"
+      ]
+    ],
+    "desarrollo": "Financiar por estudiante que asiste vincula el ingreso con la capacidad de atraer y retener, lo que sus defensores consideran un estímulo a responder a las familias. Sus críticos advierten que los costos de una escuela son en gran parte fijos y que la caída de asistencia castiga a quienes atienden contextos difíciles o aislados. El financiamiento basal da estabilidad con menor presión externa. Sobre el gasto hay desacuerdo publicado: Hanushek argumenta que aumentar insumos sin cambiar incentivos rinde poco, mientras Jackson, Johnson y Persico estiman efectos duraderos de reformas que elevaron el gasto en Estados Unidos, mayores en estudiantes de familias de bajos ingresos.",
+    "practica": "Reúne el detalle de ingresos del último año: subvención regular, subvenciones específicas y otros aportes, según lo que el sostenedor informe. Calcula con datos propios cuánto variaría el ingreso si la asistencia sube o baja algunos puntos, usando la fórmula vigente y sin inventar valores. Clasifica el gasto en fijo y variable. Después describe qué conductas favorece esa fórmula, como campañas de asistencia, cierre de cursos pequeños o presión sobre registros, y cuáles son deseables. Propón una alternativa de financiamiento para una necesidad concreta, por ejemplo la escuela rural, indicando qué incentivo perderías al aplicarla.",
+    "limites": "El análisis de sensibilidad muestra consecuencias contables y no demuestra que una escuela haya actuado movida por ellas. Los resultados sobre efectos del gasto provienen en buena parte de otros países y de reformas particulares, por lo que no indican cuánto rendiría un peso adicional en tu establecimiento. Importan el uso, la persistencia del aporte y la capacidad de gestión. Muchos datos de ingresos están agregados a nivel de sostenedor y no permiten separar escuelas. Las reglas de subvención cambian por ley y por presupuesto anual, y un cálculo antiguo puede llevar a conclusiones erróneas.",
+    "errores": [
+      "Concluir que el dinero no importa o que basta con aumentarlo sin examinar en qué se usa.",
+      "Tratar la asistencia solo como fuente de ingreso y olvidar por qué falta cada estudiante."
+    ],
+    "criterios": [
+      "el análisis usa la fórmula vigente y declara de dónde proviene cada cifra;",
+      "se identifica al menos un incentivo deseable y otro indeseable de la fórmula;"
+    ],
+    "preguntas": [
+      "¿Qué decisión de tu escuela cambiaría si el aporte no dependiera de la asistencia?",
+      "¿Qué costo se mantiene igual aunque pierdas diez estudiantes?",
+      "¿Qué evidencia te haría cambiar de posición sobre el efecto del gasto?"
+    ],
+    "lecturas": [
+      [
+        "Ministerio de Educación de Chile (1998). *Decreto con Fuerza de Ley 2 sobre subvención del Estado a establecimientos educacionales* (edición vigente).",
+        "fija las reglas de cálculo y las condiciones de la subvención escolar."
+      ],
+      [
+        "Hanushek, E. (2003). *The Failure of Input-Based Schooling Policies*. The Economic Journal.",
+        "sostiene que ampliar insumos sin cambiar incentivos produce mejoras limitadas."
+      ],
+      [
+        "Jackson, C. K., Johnson, R. & Persico, C. (2016). *The Effects of School Spending on Educational and Economic Outcomes*. The Quarterly Journal of Economics.",
+        "aporta evidencia cuasiexperimental de efectos de largo plazo del gasto escolar."
+      ]
+    ],
+    "inclusion": "Quienes faltan más suelen ser estudiantes con enfermedades, responsabilidades de cuidado o barreras de transporte. Una gestión del ingreso que los trate como pérdida puede empujarlos fuera, de modo que toda medida de asistencia debe incluir apoyo y resguardo.",
+    "reto": "Calcula cuánto depende de la asistencia el presupuesto de tu escuela o de un caso ficticio. Presenta un incentivo que la fórmula crea y cómo lo regularías.",
+    "conexion": "Complementa la clase 275 sobre subvención preferencial sin repetirla, y prepara la discusión de mercado de la clase 318."
+  },
+  {
+    "n": 317,
+    "evidencia": "EN-DEBATE",
+    "foco": "si la educación aumenta los ingresos porque enseña capacidades o porque certifica rasgos que ya existían",
+    "proposito": "Contrastar las explicaciones económicas del valor de la educación para fundamentar decisiones sobre oferta formativa sin promesas que la evidencia no sostiene.",
+    "decision": "determinar qué se puede prometer a un estudiante sobre el retorno de una opción formativa",
+    "entregable": "una ficha de orientación que separa retorno esperado, incertidumbre, costos y fines no económicos",
+    "conceptos": [
+      [
+        "Capital humano",
+        "conocimientos y capacidades adquiridos mediante inversión que aumentan la productividad y los ingresos de una persona"
+      ],
+      [
+        "Señal de mercado",
+        "credencial costosa de obtener que informa a un empleador sobre atributos que no puede observar"
+      ],
+      [
+        "Efecto diploma",
+        "salto de ingresos asociado a obtener el título que excede lo atribuible a los años cursados"
+      ],
+      [
+        "Retorno social",
+        "beneficios de la educación que recibe la sociedad además de los que obtiene la persona que estudia"
+      ]
+    ],
+    "desarrollo": "Schultz propuso tratar el gasto en educación como inversión y Becker desarrolló la teoría de cuándo conviene hacerla, comparando costos presentes con ingresos futuros. Spence mostró que un título puede ser valioso aunque no enseñe nada productivo, si obtenerlo resulta menos costoso para quienes ya poseen la cualidad buscada. Ambas lógicas pueden coexistir y predicen cosas distintas para la política: si domina el capital humano, ampliar la formación eleva la productividad, y si domina la señal, expandir credenciales puede desplazar la exigencia hacia títulos más altos. La disputa se refiere al peso relativo de cada mecanismo, que varía entre programas y mercados.",
+    "practica": "Elige una especialidad técnico-profesional o una vía de continuidad. Reúne información oficial disponible sobre duración, costo directo, empleabilidad e ingresos, anotando año, fuente y población a la que se refiere. Estima el costo de oportunidad de quien hoy trabaja o cuida. Distingue qué capacidades se enseñan y pueden demostrarse de qué parte del valor depende del reconocimiento del título por empleadores. Entrevista a dos empleadores y pregunta qué miran al contratar. Redacta la ficha con rangos y advertencias, e incluye fines que el ingreso no mide, como autonomía, interés y participación.",
+    "limites": "Los promedios de ingreso por carrera mezclan instituciones, regiones, sexos y generaciones, y no son el retorno de una persona. Comparar a quienes estudiaron con quienes no lo hicieron confunde el efecto de estudiar con las diferencias previas entre ambos grupos. Distinguir empíricamente señal de productividad es difícil y los estudios dependen de supuestos discutibles. La ficha informa una decisión, pero no puede decidir qué vida quiere llevar alguien. Reducir la educación a ingresos deja fuera la formación ciudadana, y negar toda dimensión económica abandona a quien necesita trabajar pronto.",
+    "errores": [
+      "Presentar un ingreso promedio como si fuera una garantía para cada estudiante.",
+      "Justificar o descartar una especialidad solo por su rentabilidad sin mirar capacidades, intereses ni acceso."
+    ],
+    "criterios": [
+      "cada dato de la ficha declara fuente, año y población a la que corresponde;",
+      "la ficha separa lo que se enseña de lo que el título solamente señala;"
+    ],
+    "preguntas": [
+      "¿Qué sabe hacer tu egresado que un empleador pueda comprobar sin mirar el título?",
+      "¿Quién paga el costo de oportunidad en las familias de tu curso?",
+      "¿Qué fin de la formación no aparece en ningún indicador de ingreso?"
+    ],
+    "lecturas": [
+      [
+        "Schultz, T. (1961). *Investment in Human Capital*. American Economic Review.",
+        "el planteamiento que instala la educación como inversión y no solo como consumo."
+      ],
+      [
+        "Becker, G. (1964). *Human Capital*. National Bureau of Economic Research y Columbia University Press.",
+        "desarrolla la teoría del capital humano y distingue formación general y específica."
+      ],
+      [
+        "Spence, M. (1973). *Job Market Signaling*. The Quarterly Journal of Economics.",
+        "modela cómo una credencial informa atributos aun sin aumentar la productividad."
+      ]
+    ],
+    "inclusion": "La misma credencial puede rendir de manera desigual según sexo, discapacidad, origen o territorio. La orientación debe decirlo con claridad sin convertirlo en motivo para desalentar a nadie de una opción.",
+    "reto": "Escribe la ficha de una opción formativa que tus estudiantes elijan con frecuencia. Prueba con tres de ellos si comprenden la diferencia entre promedio y garantía.",
+    "conexion": "Se articula con la formación técnico-profesional de la parte 06 y con las trayectorias de la clase 313."
+  },
+  {
+    "n": 318,
+    "evidencia": "EN-DEBATE",
+    "foco": "qué efectos tiene permitir que las familias elijan y que las escuelas compitan por matrícula",
+    "proposito": "Evaluar con equilibrio los argumentos y la evidencia sobre elección y competencia escolar, en particular la experiencia chilena.",
+    "decision": "determinar qué reglas de elección y admisión defenderías y qué efecto indeseado vigilarías",
+    "entregable": "un informe de dos posiciones sobre admisión escolar, con sus supuestos, evidencia y condiciones de revisión",
+    "conceptos": [
+      [
+        "Cuasimercado escolar",
+        "arreglo con financiamiento público en que proveedores diversos compiten por la matrícula bajo reglas estatales"
+      ],
+      [
+        "Subsidio a la demanda",
+        "recurso público que sigue al estudiante hacia el establecimiento que su familia decide elegir"
+      ],
+      [
+        "Descreme",
+        "captación preferente de estudiantes más fáciles de educar que mejora promedios sin mejorar la enseñanza"
+      ],
+      [
+        "Elección efectiva",
+        "posibilidad real de optar, condicionada por información, distancia, costos y cupos disponibles"
+      ]
+    ],
+    "desarrollo": "Friedman propuso que el Estado financiara la educación sin tener que administrarla, para que las familias eligieran y la competencia premiara a las mejores escuelas. Chile aplicó desde 1981 un sistema amplio de subvención a la demanda. Hsieh y Urquiola no encuentran que haya mejorado los resultados promedio y sí que aumentó la estratificación, mientras otros trabajos, como los de Francisco Gallego, identifican efectos positivos de la competencia sobre puntajes. Valenzuela, Bellei y de los Ríos documentan una alta segregación socioeconómica asociada a rasgos de mercado. La Ley de Inclusión de 2015 limitó la selección y el copago, y su sistema de admisión sigue discutiéndose.",
+    "practica": "Formula las dos posiciones en su versión más fuerte. Una prioriza la libertad de elegir proyecto y el reconocimiento del mérito o de la adhesión de las familias. La otra prioriza la no discriminación y la mezcla social, y desconfía de que seleccionar mida mérito antes que ventaja. Para cada una escribe qué espera observar, qué evidencia la respalda y qué dato la debilitaría. Revisa el estado vigente de la normativa de admisión, porque en 2026 se tramitaba una reforma. Luego examina en tu territorio cuántas opciones reales tiene una familia sin vehículo y quién queda sin la primera preferencia.",
+    "limites": "Los estudios chilenos analizan periodos y reglas que ya cambiaron, y sus resultados dependen del método para separar elección de composición social. Una correlación entre establecimiento privado subvencionado y puntaje no prueba efecto de la escuela. La segregación también refleja la desigualdad residencial, de modo que ninguna regla de admisión la resuelve sola. La evidencia puede estimar consecuencias, pero no decide cuánto vale la libertad de elegir frente a la integración, que es una disputa de principios. El análisis local no permite pronosticar qué ocurriría en el país con una reforma.",
+    "errores": [
+      "Caricaturizar la posición contraria como mero lucro o mera imposición estatal.",
+      "Atribuir a la gestión de una escuela una diferencia de puntaje que proviene de quienes logra matricular."
+    ],
+    "criterios": [
+      "ambas posiciones se enuncian de modo que sus partidarios las reconocerían como propias;",
+      "cada afirmación de efecto cita un estudio y declara el periodo que analizó;"
+    ],
+    "preguntas": [
+      "¿Qué familia de tu comuna no puede elegir aunque la norma diga que puede?",
+      "¿Qué resultado te haría abandonar tu posición sobre la selección?",
+      "¿Cómo distinguirías una escuela que enseña mejor de una que recibe distinto alumnado?"
+    ],
+    "lecturas": [
+      [
+        "Friedman, M. (1955). *The Role of Government in Education*. En R. Solo (ed.), Economics and the Public Interest. Rutgers University Press.",
+        "la formulación original del argumento a favor del subsidio a la demanda."
+      ],
+      [
+        "Hsieh, C.-T. & Urquiola, M. (2006). *The Effects of Generalized School Choice on Achievement and Stratification: Evidence from Chile's Voucher Program*. Journal of Public Economics.",
+        "evalúa los efectos de la elección generalizada en Chile sobre logro y estratificación."
+      ],
+      [
+        "Valenzuela, J. P., Bellei, C. & de los Ríos, D. (2014). *Socioeconomic School Segregation in a Market-Oriented Educational System: The Case of Chile*. Journal of Education Policy.",
+        "mide la magnitud de la segregación escolar chilena y los rasgos de mercado asociados."
+      ]
+    ],
+    "inclusion": "Estudiantes con discapacidad, migrantes o con historia de expulsiones suelen enfrentar barreras informales aun cuando la admisión sea legalmente abierta. Hay que revisar qué se les dice al preguntar por un cupo y quién no llega a postular.",
+    "reto": "Redacta ambas posiciones sobre admisión y pide a un colega que defienda cada una. Corrige hasta que ninguno sienta que su postura fue deformada.",
+    "conexion": "Usa la segregación y efecto par de la clase 274 sin repetirla, y se conecta con el caso chileno comparado de la clase 299."
+  },
+  {
+    "n": 319,
+    "evidencia": "EN-DEBATE",
+    "foco": "qué mejora y qué distorsiona hacer que las escuelas respondan por indicadores con consecuencias",
+    "proposito": "Analizar los efectos buscados y no buscados de la rendición de cuentas, para usar indicadores sin deformar la enseñanza que pretenden mejorar.",
+    "decision": "decidir qué consecuencias asociar a un indicador y qué resguardos exigir contra su distorsión",
+    "entregable": "un registro de efectos previstos e indeseados de un indicador con señales de alerta verificables",
+    "conceptos": [
+      [
+        "Consecuencias asociadas",
+        "premios, sanciones, publicidad o intervenciones que se activan según el valor que alcanza un indicador"
+      ],
+      [
+        "Principio de Campbell",
+        "tendencia de un indicador usado para decidir a corromperse y a distorsionar el proceso que vigila"
+      ],
+      [
+        "Inflación de puntajes",
+        "alza en una prueba que no se acompaña de una mejora equivalente del aprendizaje que representa"
+      ],
+      [
+        "Responsabilidad recíproca",
+        "obligación de quien exige resultados de proveer las capacidades y recursos para alcanzarlos"
+      ]
+    ],
+    "desarrollo": "La rendición de cuentas responde a una pregunta legítima: cómo sabe la sociedad que quienes reciben recursos y estudiantes cumplen con ellos. Sus defensores destacan que hace visibles a grupos que los promedios ocultaban, y Dee y Jacob estiman que la ley estadounidense de 2001 mejoró matemática en primaria, sin efecto claro en lectura. Campbell advirtió que cuanto más pesa un indicador, más incentivo existe para manipularlo. Koretz documenta entrenamiento para la prueba, estrechamiento curricular y puntajes inflados. El debate no opone evaluar a no evaluar, sino qué medir, con qué consecuencias, con qué apoyos y cómo detectar el daño.",
+    "practica": "Toma un indicador que hoy tenga consecuencias en tu establecimiento, como puntaje de una prueba externa, asistencia o repitencia. Escribe qué aprendizaje o condición pretende representar y tres maneras de mejorar el número sin mejorar aquello. Para cada atajo define una señal: horas que se desplazan desde otras asignaturas, estudiantes ausentes el día de la prueba, cambios de curso antes de la medición o resultados que no coinciden con otra evidencia. Acuerda quién revisa esas señales y cuándo. Declara además qué apoyo recibe un equipo antes de que se le exija responder por el resultado.",
+    "limites": "Los efectos observados en un sistema extranjero dependen de sus consecuencias, plazos y puntos de partida, y no se trasladan sin más al arreglo chileno. Detectar inflación requiere una medida de contraste que la escuela a menudo no tiene. Las señales de alerta indican algo que investigar, no prueban manipulación, y usarlas para acusar destruye la confianza necesaria para informar problemas. Los indicadores de un solo año en cursos pequeños fluctúan bastante por azar. Ningún resguardo elimina por completo la tensión entre informar para mejorar e informar para juzgar.",
+    "errores": [
+      "Rechazar toda medición externa porque algunos usos de las pruebas han producido distorsiones.",
+      "Celebrar un alza de puntaje sin revisar quiénes rindieron y qué se dejó de enseñar."
+    ],
+    "criterios": [
+      "cada indicador tiene al menos tres atajos posibles con su señal de detección;",
+      "el registro declara el apoyo comprometido por quien exige el resultado;"
+    ],
+    "preguntas": [
+      "¿Qué dejó de enseñarse en tu escuela desde que cierto puntaje importa más?",
+      "¿Quién podría beneficiarse de que un estudiante no rinda la prueba?",
+      "¿Qué responde ante ti quien te pide cuentas?"
+    ],
+    "lecturas": [
+      [
+        "Campbell, D. (1979). *Assessing the Impact of Planned Social Change*. Evaluation and Program Planning.",
+        "formula la advertencia general sobre indicadores usados para tomar decisiones."
+      ],
+      [
+        "Koretz, D. (2017). *The Testing Charade*. University of Chicago Press.",
+        "documenta mecanismos de inflación y estrechamiento en pruebas con altas consecuencias."
+      ],
+      [
+        "Dee, T. & Jacob, B. (2011). *The Impact of No Child Left Behind on Student Achievement*. Journal of Policy Analysis and Management.",
+        "estima efectos de una reforma de rendición de cuentas, con ganancias y vacíos."
+      ]
+    ],
+    "inclusion": "La desagregación puede visibilizar a estudiantes con necesidades de apoyo y también convertirlos en un riesgo para el promedio. Hay que vigilar exclusiones, derivaciones y ausencias en los días de medición.",
+    "reto": "Elige un indicador de tu plan de mejora y pregunta al equipo cómo lo subiría sin enseñar mejor. Convierte las tres respuestas más probables en señales de seguimiento.",
+    "conexion": "Extiende la crítica de métricas de la clase 188 y se apoya en la validez de la clase 140."
+  },
+  {
+    "n": 320,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "cómo una carrera docente intenta atraer, formar, reconocer y retener, y qué queda fuera de su alcance",
+    "proposito": "Comprender el Sistema de Desarrollo Profesional Docente y evaluar qué condiciones institucionales convierten el reconocimiento en aprendizaje profesional.",
+    "decision": "determinar qué apoyo concreto necesita cada docente según su momento de carrera y quién lo provee",
+    "entregable": "un plan de desarrollo profesional por momento de carrera, con apoyos, tiempo protegido y fuente normativa",
+    "conceptos": [
+      [
+        "Tramo profesional",
+        "nivel del sistema de reconocimiento que acredita experiencia y competencias y que incide en la remuneración"
+      ],
+      [
+        "Inducción con mentoría",
+        "acompañamiento formal al docente principiante por un par preparado durante su inserción en el establecimiento"
+      ],
+      [
+        "Portafolio docente",
+        "conjunto de evidencias documentadas de la práctica que se evalúa para el reconocimiento profesional"
+      ],
+      [
+        "Capital profesional colectivo",
+        "capacidad que surge cuando docentes comparten conocimiento, juicio y responsabilidad por la enseñanza"
+      ]
+    ],
+    "desarrollo": "La Ley 20.903 modificó el Estatuto Docente y creó un sistema con tramos, evaluación de conocimientos y portafolio, derecho a formación, inducción para principiantes y más tiempo no lectivo, con incorporación gradual. Una reforma posterior unificó en él la evaluación docente que antes corría en paralelo. Quienes la valoran destacan una trayectoria que premia el desarrollo en el aula. Las críticas apuntan a la carga de evidenciar, a la lógica individual del reconocimiento y a condiciones de trabajo que siguen pendientes, y Ruffinelli examina tanto logros como desafíos. Mizala y Schneider muestran que los incentivos chilenos anteriores se negociaron largamente con el gremio y que esa negociación explica su permanencia.",
+    "practica": "Clasifica sin nombres a tu equipo según momento de carrera: principiantes, en consolidación, avanzados y quienes pueden ser mentores. Para cada grupo pregunta qué problema de enseñanza quiere resolver y qué apoyo recibe hoy. Revisa en la norma vigente sus derechos a formación, mentoría y reconocimiento, y compara con el horario efectivo de horas no lectivas. Diseña una actividad por grupo que produzca evidencia útil para la práctica y que, de paso, pueda servir al portafolio. Asigna responsable, bloque de tiempo y forma de saber si cambió algo en la sala.",
+    "limites": "La ley regula reconocimiento y derechos, pero no garantiza que la formación sea pertinente ni que el tiempo no lectivo se use en preparar y colaborar. El tramo es una acreditación con instrumentos acotados y no describe todo lo que una persona sabe hacer. La evidencia sobre efectos del sistema en el aprendizaje es todavía limitada y no autoriza conclusiones firmes en ningún sentido. Docentes de ciertas dependencias, niveles o contratos pueden estar en situaciones distintas, y las reglas y plazos de incorporación deben verificarse caso a caso.",
+    "errores": [
+      "Usar el tramo como etiqueta de calidad para distribuir cursos difíciles o estigmatizar a colegas.",
+      "Reducir el desarrollo profesional a la preparación del portafolio en las semanas previas al plazo."
+    ],
+    "criterios": [
+      "cada momento de carrera tiene un apoyo con responsable y tiempo asignado en el horario;",
+      "las afirmaciones sobre derechos citan la norma vigente consultada;"
+    ],
+    "preguntas": [
+      "¿Quién acompañó a la última persona que llegó recién titulada a tu escuela?",
+      "¿Cuánto de las horas no lectivas se destina efectivamente a preparar y colaborar?",
+      "¿Qué aprendiste del último portafolio que modificó tu enseñanza?"
+    ],
+    "lecturas": [
+      [
+        "Ley 20.903 (2016). *Sistema de Desarrollo Profesional Docente, Chile* (edición vigente).",
+        "establece tramos, inducción, formación y condiciones del sistema vigente."
+      ],
+      [
+        "Ruffinelli, A. (2016). *Ley de desarrollo profesional docente en Chile: de la precarización sistemática a los logros, avances y desafíos pendientes para la profesionalización*. Estudios Pedagógicos.",
+        "analiza logros y desafíos pendientes de la ley para la profesionalización."
+      ],
+      [
+        "Mizala, A. & Schneider, B. R. (2014). *Negotiating Education Reform: Teacher Evaluations and Incentives in Chile (1990-2010)*. Governance.",
+        "explica la negociación política de evaluaciones e incentivos docentes en Chile."
+      ]
+    ],
+    "inclusion": "Docentes en reemplazos, jornadas parciales o escuelas rurales suelen quedar lejos de mentorías y formación. El plan debe prever acceso a distancia y tiempos compatibles, para que la carrera no ensanche diferencias entre territorios.",
+    "reto": "Entrevista a un docente principiante sobre su primer trimestre. Convierte su necesidad más urgente en un apoyo con mentor, horario y evidencia de avance.",
+    "conexion": "Retoma el desgaste profesional de la clase 286 y el feedback a docentes de la 184 desde las reglas de la carrera."
+  },
+  {
+    "n": 321,
+    "evidencia": "MARCO-NORMATIVO",
+    "foco": "qué puede exigir y qué debe cumplir un docente según la dependencia y el contrato que lo rigen",
+    "proposito": "Identificar el régimen laboral aplicable y sus fuentes, para resolver dudas de jornada, funciones y trato con fundamento y por la vía correcta.",
+    "decision": "determinar qué norma rige una situación laboral docente y por qué vía corresponde plantearla",
+    "entregable": "una ficha de caso laboral con régimen aplicable, fuentes vigentes, plazos, vías e interrogantes para asesoría",
+    "conceptos": [
+      [
+        "Régimen laboral aplicable",
+        "conjunto de normas que gobierna el vínculo según la dependencia del establecimiento y el tipo de contrato"
+      ],
+      [
+        "Horas no lectivas",
+        "tiempo de la jornada destinado a preparar, evaluar, colaborar y otras labores fuera del aula"
+      ],
+      [
+        "Titularidad y contrata",
+        "formas de integrar una dotación pública que difieren en su estabilidad y en el modo de ingreso"
+      ],
+      [
+        "Reglamento interno",
+        "norma del establecimiento que ordena obligaciones y procedimientos sin poder contradecir la ley"
+      ]
+    ],
+    "desarrollo": "El Estatuto de los Profesionales de la Educación regula funciones, jornada, perfeccionamiento y el ingreso a la dotación pública. Para el sector particular rigen sus disposiciones especiales y, en lo no previsto, el Código del Trabajo. El Estatuto reconoce además el derecho a trabajar en un ambiente tolerante y de respeto mutuo, en espacios seguros y libres de violencia y acoso, con deber del sostenedor de prevenir e investigar. La contraparte son obligaciones de idoneidad, actualización, trato no discriminatorio y cumplimiento del proyecto educativo. Los asistentes de la educación se rigen por normas propias, y suponer reglas iguales para todos produce errores.",
+    "practica": "Escribe una situación ficticia y verosímil, como la asignación repetida de reemplazos en horas no lectivas o una agresión de un apoderado. Registra dependencia, tipo de contrato y jornada. Busca en la versión vigente del Estatuto, del Código del Trabajo y del reglamento interno qué dice cada fuente, y cita el artículo. Ordena las vías posibles: conversación documentada, instancia interna, sindicato o colegio profesional, Inspección del Trabajo, Contraloría o tribunales, según corresponda al régimen. Anota los plazos que haya que confirmar y las preguntas que solo una asesoría jurídica puede responder.",
+    "limites": "Leer la ley no basta para conocer el derecho aplicable: hay dictámenes, jurisprudencia, convenios colectivos y reformas que modifican su alcance. Los regímenes de establecimientos municipales, de Servicios Locales, particulares subvencionados, pagados y de administración delegada no coinciden. Esta clase forma criterio para reconocer el problema y formular buenas preguntas, y no reemplaza la asesoría legal ni sindical. Además, tener razón jurídica no asegura una solución oportuna ni exenta de costo relacional, y en situaciones de riesgo para la integridad la protección inmediata precede a cualquier análisis de fuentes.",
+    "errores": [
+      "Aplicar a un contrato del sector particular una regla propia de la dotación pública, o al revés.",
+      "Dejar sin registro escrito un incumplimiento y reclamar cuando los plazos ya vencieron."
+    ],
+    "criterios": [
+      "la ficha identifica dependencia, contrato y artículo de cada fuente consultada;",
+      "se distingue lo resuelto por la norma de lo que requiere asesoría especializada;"
+    ],
+    "preguntas": [
+      "¿Qué norma rige tu propia jornada y cuándo la revisaste por última vez?",
+      "¿Qué obligación tuya das por supuesta sin saber dónde está escrita?",
+      "¿Qué haría tu establecimiento hoy ante una agresión contra un docente?"
+    ],
+    "lecturas": [
+      [
+        "Ley 19.070 (1991). *Estatuto de los Profesionales de la Educación, Chile* (edición vigente).",
+        "fuente principal de funciones, jornada, derechos y deberes de los profesionales."
+      ],
+      [
+        "Biblioteca del Congreso Nacional de Chile. *Código del Trabajo* (edición vigente).",
+        "norma supletoria y base del contrato en el sector particular."
+      ],
+      [
+        "Cornejo Chávez, R. (2009). *Condiciones de trabajo y bienestar/malestar docente en profesores de enseñanza media de Santiago de Chile*. Educação & Sociedade.",
+        "investiga la relación entre condiciones de trabajo y malestar docente en Santiago."
+      ]
+    ],
+    "inclusion": "Quienes tienen contratos temporales, están embarazadas, viven con discapacidad o son extranjeros pueden temer reclamar. La información debe estar disponible para todos, sin represalias y con el resguardo de la reserva de cada caso.",
+    "reto": "Completa la ficha para un caso ficticio con dos regímenes distintos. Compara qué respuesta cambia y verifica cada artículo en su versión vigente.",
+    "conexion": "Complementa la ética profesional de la clase 4 y la protección ante agresiones de la clase 260."
+  },
+  {
+    "n": 322,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cuándo la participación de familias, estudiantes y gremios cambia una decisión y cuándo solo la adorna",
+    "proposito": "Diseñar participación con capacidad real de influencia, reconociendo intereses, representatividad y límites de cada actor.",
+    "decision": "determinar quién participa en una decisión, con qué poder y cómo sabrá qué pasó con su aporte",
+    "entregable": "un diseño de consulta con mapa de actores, grado de influencia, representación y devolución escrita",
+    "conceptos": [
+      [
+        "Consejo escolar",
+        "instancia con representantes de la comunidad que por ley se informa, es consultada y propone al establecimiento"
+      ],
+      [
+        "Participación auténtica",
+        "intervención en que los afectados influyen en asuntos relevantes y no solo ratifican lo ya resuelto"
+      ],
+      [
+        "Voz estudiantil",
+        "incidencia de las y los estudiantes en el diagnóstico y las decisiones sobre su experiencia escolar"
+      ],
+      [
+        "Organización gremial docente",
+        "agrupación que representa intereses laborales y profesionales del profesorado ante empleadores y Estado"
+      ]
+    ],
+    "desarrollo": "Anderson advierte que muchas reformas participativas legitiman decisiones ya tomadas, y propone preguntar quién participa, en qué asuntos y bajo qué condiciones. Mitra documenta que invitar a estudiantes a intervenir en problemas escolares puede favorecer su agencia y pertenencia, aunque depende del apoyo adulto. Sobre los sindicatos docentes la discusión es abierta: Moe argumenta que su poder protege intereses de adultos y frena reformas, mientras los trabajos reunidos por Bascia describen su papel en la defensa de condiciones y en el desarrollo profesional. En Chile el consejo escolar es informativo, consultivo y propositivo, salvo que el sostenedor le otorgue carácter resolutivo.",
+    "practica": "Elige una decisión pendiente, como una modificación del reglamento o del horario. Identifica afectados, quién representa a cada grupo y quién queda sin voz. Declara por adelantado qué está abierto a cambio, qué no y por qué, y qué grado de influencia tendrá la consulta. Usa más de un canal: reunión en horario accesible, formulario anónimo, grupos pequeños de estudiantes y conversación con la organización gremial en lo que le compete. Resume acuerdos y desacuerdos sin borrar las posiciones minoritarias. Devuelve por escrito qué se adoptó, qué se rechazó y la razón.",
+    "limites": "Participar consume tiempo que no todos tienen, y las instancias suelen sobrerrepresentar a quienes ya conocen cómo funcionan. Un representante no expresa necesariamente a su grupo. La investigación sobre voz estudiantil procede en buena medida de casos acotados y no garantiza efectos en el aprendizaje. Hay materias que la ley, la seguridad o la protección de la infancia no permiten someter a votación. El consejo escolar tiene composición y atribuciones definidas por norma, que conviene verificar, y una consulta informal no lo reemplaza ni suple las obligaciones de información que correspondan.",
+    "errores": [
+      "Pedir opinión sobre una decisión cerrada y presentar el resultado como acuerdo de la comunidad.",
+      "Tratar a las familias, al estudiantado o al gremio como bloques con una sola posición."
+    ],
+    "criterios": [
+      "el diseño declara antes de consultar qué se puede cambiar y quién decide;",
+      "cada grupo recibe una devolución escrita sobre lo adoptado y lo rechazado;"
+    ],
+    "preguntas": [
+      "¿Qué decisión reciente cambió porque alguien distinto de la dirección habló?",
+      "¿Quién nunca asiste y qué obstáculo concreto se lo impide?",
+      "¿Qué desacuerdo legítimo queda fuera de las actas de tu establecimiento?"
+    ],
+    "lecturas": [
+      [
+        "Anderson, G. (1998). *Toward Authentic Participation: Deconstructing the Discourses of Participatory Reforms in Education*. American Educational Research Journal.",
+        "ofrece preguntas para distinguir participación auténtica de legitimación formal."
+      ],
+      [
+        "Moe, T. (2011). *Special Interest: Teachers Unions and America's Public Schools*. Brookings Institution Press.",
+        "la crítica más desarrollada al poder de los sindicatos docentes estadounidenses."
+      ],
+      [
+        "Bascia, N. (ed.) (2015). *Teacher Unions in Public Education*. Palgrave Macmillan.",
+        "reúne miradas sobre el aporte profesional y democrático de las organizaciones docentes."
+      ]
+    ],
+    "inclusion": "Horarios, idioma, accesibilidad y experiencias previas de maltrato institucional excluyen a muchas familias. Estudiantes con discapacidad o recién llegados necesitan apoyos y formatos alternativos para que su voz no sea interpretada por otros.",
+    "reto": "Rediseña una consulta que ya se hizo en tu escuela. Escribe la devolución que debió entregarse y compártela con representantes de dos grupos.",
+    "conexion": "Profundiza la cultura y comunidad de la clase 10 y prepara el uso de evidencia de la clase 323."
+  },
+  {
+    "n": 323,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cómo entra la investigación en una decisión que también depende de costos, valores y capacidad de ejecución",
+    "proposito": "Usar investigación y análisis de costos de forma transparente para comparar alternativas, sin presentar una preferencia política como resultado técnico.",
+    "decision": "determinar qué alternativa ofrece más efecto esperado por los recursos disponibles y con qué incertidumbre",
+    "entregable": "una comparación de dos alternativas con costos por ingredientes, evidencia de efecto y factores de apoyo",
+    "conceptos": [
+      [
+        "Uso instrumental y simbólico",
+        "diferencia entre usar un estudio para decidir y citarlo para respaldar lo ya resuelto"
+      ],
+      [
+        "Método de los ingredientes",
+        "estimación de costos que enumera y valora todos los recursos que una intervención requiere"
+      ],
+      [
+        "Razón costo-efectividad",
+        "costo incremental por unidad de resultado obtenido al comparar una alternativa con otra"
+      ],
+      [
+        "Factores de apoyo",
+        "condiciones del contexto sin las cuales una intervención que funcionó en otro lugar no produce efecto"
+      ]
+    ],
+    "desarrollo": "Weiss distinguió varias formas en que la investigación llega a la política: resolver un problema concreto, cambiar lentamente la manera de entenderlo o servir de munición para una posición. Rara vez un estudio dicta la decisión. Levin y colaboradores proponen costear los ingredientes reales, incluido el tiempo de personas ya contratadas, y relacionarlos con efectos comparables. Kraft advierte que el tamaño de un efecto debe interpretarse según diseño, resultado medido, población y costo. Cartwright y Hardie recuerdan que saber que algo funcionó allá no demuestra que funcionará aquí, mientras no se identifique qué condiciones lo hicieron posible y si están presentes.",
+    "practica": "Define el problema y el resultado que se quiere mover. Compara dos alternativas, por ejemplo tutorías y reducción de la carga de un curso. Para cada una lista horas de personal, formación, materiales, espacio y coordinación, y asigna valores con fuentes propias. Busca estudios de efecto y registra diseño, población, resultado y duración. No mezcles en una razón efectos medidos con pruebas incomparables. Enumera los factores de apoyo y verifica cuáles existen. Presenta un rango, di qué supuesto cambiaría el orden y separa la parte empírica de las prioridades que debe fijar quien decide.",
+    "limites": "Las razones de costo-efectividad dependen de qué costos se incluyeron, qué resultado se midió y en qué país, por lo que dos cifras publicadas pueden no ser comparables. Muchos efectos valiosos, como convivencia o inclusión, no tienen medida común. Un establecimiento no puede estimar efectos causales con un piloto sin grupo de comparación. La falta de estudios no prueba que una práctica no sirva. Además, el análisis no resuelve conflictos de valores, como favorecer a quienes más lo necesitan aunque el efecto promedio por peso sea menor.",
+    "errores": [
+      "Elegir primero la medida y buscar después estudios que parezcan respaldarla.",
+      "Comparar costos sin contar el tiempo de quienes ya trabajan en el establecimiento."
+    ],
+    "criterios": [
+      "cada alternativa tiene costos por ingredientes y estudios con diseño y población declarados;",
+      "la recomendación separa lo que dice la evidencia de lo que se valora;"
+    ],
+    "preguntas": [
+      "¿Qué estudio citaste alguna vez después de haber decidido?",
+      "¿Qué condición presente en la investigación falta en tu escuela?",
+      "¿Cuál alternativa elegirías si importara más cerrar brechas que subir el promedio?"
+    ],
+    "lecturas": [
+      [
+        "Weiss, C. (1979). *The Many Meanings of Research Utilization*. Public Administration Review.",
+        "clasifica los modos en que la investigación se usa en las decisiones públicas."
+      ],
+      [
+        "Levin, H., McEwan, P., Belfield, C., Bowden, A. B. & Shand, R. (2018). *Economic Evaluation in Education: Cost-Effectiveness and Benefit-Cost Analysis*. SAGE.",
+        "el procedimiento para costear ingredientes y comparar alternativas educativas."
+      ],
+      [
+        "Kraft, M. (2020). *Interpreting Effect Sizes of Education Interventions*. Educational Researcher.",
+        "propone criterios para interpretar tamaños de efecto junto con costos y escala."
+      ]
+    ],
+    "inclusion": "Un resultado favorable en promedio puede ocultar que la alternativa no sirve a estudiantes con más barreras. Conviene examinar efectos por grupo cuando existan datos y declarar su ausencia cuando no existan.",
+    "reto": "Costea por ingredientes una actividad que tu escuela considera gratuita. Presenta el resultado y discute qué otra cosa podría hacerse con esos recursos.",
+    "conexion": "Aplica a la política la lectura crítica de estudios de la parte 16 y alimenta el proyecto de la clase 324."
+  },
+  {
+    "n": 324,
+    "evidencia": "PRACTICA-PROFESIONAL",
+    "foco": "cómo se pasa de un problema social complejo a una recomendación de política que otros puedan discutir",
+    "proposito": "Integrar la parte en un informe que diagnostica, ubica atribuciones, compara alternativas y expone con honestidad sus costos, incertidumbres y desacuerdos.",
+    "decision": "determinar qué alternativa recomendar, a qué nivel de decisión y bajo qué condiciones revisarla",
+    "entregable": "un informe de decisión de política con diagnóstico, mapa de actores, alternativas comparadas y plan de seguimiento",
+    "conceptos": [
+      [
+        "Nota de política",
+        "documento breve que presenta a quien decide un problema, alternativas y una recomendación fundada"
+      ],
+      [
+        "Matriz de alternativas",
+        "cuadro que confronta cada opción con criterios explícitos y muestra lo que se gana y se sacrifica"
+      ],
+      [
+        "Viabilidad política",
+        "posibilidad de que una medida sea adoptada y sostenida dados los intereses y reglas existentes"
+      ],
+      [
+        "Cláusula de revisión",
+        "compromiso previo de reexaminar la decisión cuando ocurra un resultado o plazo determinado"
+      ]
+    ],
+    "desarrollo": "Una buena recomendación de política no esconde la elección de valores detrás de datos. Bardach y Patashnik proponen definir el problema sin incluir en él la solución, reunir evidencia, construir alternativas, fijar criterios, proyectar resultados, enfrentar las renuncias y decidir. Bellei y Muñoz analizan el caso chileno desde 1980 como una hibridación de modelos de regulación burocrático, de mercado y evaluativo, de modo que cada medida nueva actúa sobre arreglos anteriores. El proyecto integra la mirada sociológica sobre quién se beneficia, el recorrido de implementación, las atribuciones legales, los incentivos de financiamiento y la participación de quienes deberán sostener la decisión.",
+    "practica": "Escribe en una página el problema, a quién afecta y con qué evidencia. Agrega el mapa de atribuciones y actores. Presenta tres alternativas, incluida mantener la situación, y evalúalas con eficacia esperada, equidad, costo, viabilidad y efectos indeseados. Incorpora la objeción más fuerte de quien preferiría otra opción, formulada de modo que la reconozca. Recomienda una, señala qué puede hacer el establecimiento, qué corresponde al sostenedor y qué exige cambio legal. Define indicadores, responsable, fecha de revisión y condición para detenerse. Somete el borrador a dos lectores con posiciones distintas antes de cerrarlo.",
+    "limites": "El informe ordena una deliberación y no sustituye la decisión de quienes tienen autoridad y responden por ella. Sus proyecciones son juicios informados con incertidumbre, especialmente cuando la medida es nueva o depende de otros niveles. Una matriz con puntajes puede aparentar precisión y ocultar que los pesos fueron elegidos para favorecer una opción. El alcance de un establecimiento es limitado frente a problemas estructurales como la segregación residencial. El marco legal puede cambiar entre la redacción y la lectura, por lo que toda referencia normativa debe fecharse y volver a comprobarse.",
+    "errores": [
+      "Definir el problema como la falta de la solución que ya se quería proponer.",
+      "Omitir las renuncias y presentar la alternativa preferida como buena en todos los criterios."
+    ],
+    "criterios": [
+      "el informe compara al menos tres alternativas con los mismos criterios explícitos;",
+      "la recomendación declara nivel de decisión, renuncias y condición de revisión;"
+    ],
+    "preguntas": [
+      "¿Quién pierde con la alternativa que recomiendas y cómo lo dices?",
+      "¿Qué parte de tu propuesta depende de alguien que no fue consultado?",
+      "¿Qué resultado observado en un año te obligaría a retirarla?"
+    ],
+    "lecturas": [
+      [
+        "Bardach, E. & Patashnik, E. (2020). *A Practical Guide for Policy Analysis*. CQ Press.",
+        "un método paso a paso para construir y comparar alternativas de política."
+      ],
+      [
+        "Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change.",
+        "sitúa las decisiones actuales en la trayectoria larga de regulación escolar chilena."
+      ]
+    ],
+    "inclusion": "El informe debe mostrar cómo afecta cada alternativa a quienes tienen menos capacidad de hacerse oír, y entregar un resumen en lenguaje claro y formatos accesibles para que puedan discutirlo antes de la decisión.",
+    "reto": "Entrega el informe sobre un problema real o ficticio de tu red. Defiéndelo ante un lector que sostenga la posición contraria y registra qué cambiaste.",
+    "conexion": "Cierra la parte 26 integrando las clases 313 a 323, y se articula con las partes 15 y 24."
+  }
+]

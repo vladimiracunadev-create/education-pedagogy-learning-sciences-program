@@ -35,17 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OR{{"Originalidad<br/>que se sabe y que falta"}} --> CO["Contribucion<br/>mecanismo · instrumento · sintesis · teoria"]
-    CO --> DA["Disenos avanzados<br/>longitudinal · multinivel · DBR"]
-    DA --> SI["Sintesis<br/>metaanalisis y revision sistematica"]
-    SI --> ES["Escritura cientifica"]
-    ES --> PU["Publicacion y revision por pares"]
-    PU --> DT["Direccion y evaluacion de tesis"]
-    DT --> FF["Formacion de formadores"]
-    FF --> PY["Propuesta doctoral defendible<br/>proyecto integrador"]
-```
+![Mapa de la parte 17: Investigación doctoral y formación de formadores](mapa.svg)
 
 ## 🧠 Marco de referencia
 

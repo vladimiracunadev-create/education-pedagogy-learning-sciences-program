@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Codocencia"]
-    C --> A2["Modelos de codocencia"]
-    C --> A3["Tiempo de coordinación"]
-    C --> A4["Acompañamiento<br/>diferenciado"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué modelo de<br/>codocencia usa tu curso,<br/>con qué tiempo real de<br/>coordinación y con qué…"}}
-    D --> E["Evidencia de aprendizaje<br/>un acuerdo de codocencia<br/>con roles por momento de<br/>la clase, horario de<br/>coordinación y…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Codocencia, Modelos de codocencia, Tiempo de coordinación, Acompañamiento diferenciado](flujo.svg)
 
 ## 📖 Desarrollo
 

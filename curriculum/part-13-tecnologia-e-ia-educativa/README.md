@@ -35,20 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OB["Objetivo de aprendizaje"] --> DE{{"Que aporta la tecnologia<br/>que el aula no aporta?"}}
-    DE --> RE["Diseno de recursos<br/>principios multimedia"]
-    DE --> LMS["LMS y aula virtual"]
-    RE --> IA["IA generativa<br/>modelos de lenguaje"]
-    IA --> RAG["Recuperacion sobre<br/>documentos propios"]
-    RAG --> TU["Tutor o agente educativo"]
-    TU --> SUP["Supervision humana<br/>y verificacion"]
-    LMS --> AN["Analitica de aprendizaje"]
-    AN --> ET["Etica · privacidad · sesgo"]
-    SUP --> ET
-    ET --> PY["Tutor IA responsable<br/>proyecto integrador"]
-```
+![Mapa de la parte 13: Tecnología e IA educativa](mapa.svg)
 
 ## 🧠 Marco de referencia
 

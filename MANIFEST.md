@@ -9,17 +9,17 @@ repositorio.
 
 | Elemento | Cantidad |
 |---|---:|
-| Partes del currículo | 25 |
-| Clases | 300 |
-| Palabras en las clases | 1.195.079 |
-| Conceptos con definición operacional | 1.200 |
-| Señales observables exigidas | 900 |
-| Obras distintas citadas en clase | 451 |
-| Citas bibliográficas en clase | 622 |
-| Diagramas mermaid | 325 |
-| Preguntas de comprobación | 900 |
-| Evidencias de aprendizaje | 300 |
-| Proyectos integradores de parte | 25 |
+| Partes del currículo | 28 |
+| Clases | 336 |
+| Palabras en las clases | 1.333.144 |
+| Conceptos con definición operacional | 1.344 |
+| Señales observables exigidas | 1.008 |
+| Obras distintas citadas en clase | 549 |
+| Citas bibliográficas en clase | 729 |
+| Diagramas SVG | 364 |
+| Preguntas de comprobación | 1.008 |
+| Evidencias de aprendizaje | 336 |
+| Proyectos integradores de parte | 28 |
 | Proyectos integradores mayores | 5 |
 | Guías de carrera por rol | 14 |
 | Documentos transversales | 20 |
@@ -30,7 +30,7 @@ repositorio.
 
 ## Estándar de clase
 
-Cada una de las 300 clases cumple el estándar **`clase-profunda`**: 22 secciones
+Cada una de las 336 clases cumple el estándar **`clase-profunda`**: 22 secciones
 obligatorias, mínimo de 2.500 palabras, un diagrama, cuatro conceptos con definición operacional,
 tres señales observables, ejemplo trabajado sobre el caso de su parte, rúbrica ponderada y
 fuentes con su uso declarado.

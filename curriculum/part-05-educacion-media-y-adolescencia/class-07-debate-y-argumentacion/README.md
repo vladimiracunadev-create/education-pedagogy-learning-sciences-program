@@ -70,25 +70,13 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Argumento"]
-    C --> A2["Contraargumento"]
-    C --> A3["Evidencia"]
-    C --> A4["Reglas de deliberación"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué<br/>estructura argumental<br/>vas a enseñar<br/>explícitamente y cómo la<br/>evaluarás"}}
-    D --> E["Evidencia de aprendizaje<br/>una secuencia de<br/>argumentación con<br/>estructura enseñada,<br/>reglas de debate y<br/>rúbrica de calidad…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Argumento, Contraargumento, Evidencia, Reglas de deliberación](flujo.svg)
 
 ## 📖 Desarrollo
 
 ### 1. El fondo del asunto
 
-Argumentar bien no es una habilidad natural: exige estructura enseñada. Los estudiantes tienden a defender posiciones sin evidencia, a confundir intensidad con solidez y a no anticipar objeciones. La enseñanza explícita de la estructura —tesis, razones, evidencia, objeción, respuesta— mejora la calidad de los textos y de las discusiones, y transfiere a la escritura académica posterior. El componente que más cuesta y más rinde es la objeción: pedir que cada estudiante formule el mejor argumento contrario al suyo cambia por completo la calidad de lo que escribe después.
+Argumentar bien no es una habilidad natural: exige estructura enseñada. Los estudiantes tienden a defender posiciones sin evidencia, a confundir intensidad con solidez y a no anticipar objeciones. La enseñanza explícita de la estructura —tesis, razones, evidencia, objeción, respuesta— mejora la calidad de los textos y de las discusiones, y transfiere a la escritura académica posterior. El componente que más cuesta y más rinde es la objeción: pedir que cada estudiante formule el mejor argumento contrario al suyo cambia por completo la calidad de lo que escribe después. La enseñanza de la filosofía lleva esta estructura un paso más allá: la comunidad de indagación, propuesta por Matthew Lipman y colaboradores, parte de una pregunta que el propio grupo considera abierta, exige dar razones y permite cambiar de posición sin perder. Quien enseña no reparte la respuesta correcta, pero tampoco acepta cualquiera: pide distinciones, ejemplos y contraejemplos.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

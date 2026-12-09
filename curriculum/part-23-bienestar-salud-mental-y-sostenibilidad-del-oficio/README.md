@@ -36,19 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    OBS["Observacion docente"] --> SEN["Senal de alerta"]
-    SEN --> LIM["Frontera del rol"]
-    LIM --> ESC["Respuesta escolar"]
-    LIM --> DER["Derivacion a salud"]
-    ESC --> SEL["Aprendizaje socioemocional"]
-    ESC --> PROT["Protocolos de crisis"]
-    CAR["Carga docente real"] --> DESG["Desgaste profesional"]
-    DESG --> INST["Decision institucional"]
-    INST --> BIEN["Plan de bienestar"]
-    ESC --> BIEN
-```
+![Mapa de la parte 23: Bienestar, salud mental y sostenibilidad del oficio](mapa.svg)
 
 ## 🧠 Marco de referencia
 

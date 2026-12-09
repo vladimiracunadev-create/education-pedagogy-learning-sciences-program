@@ -70,25 +70,13 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Rol profesional"]
-    C --> A2["Frontera de<br/>competencia"]
-    C --> A3["Trabajo colaborativo"]
-    C --> A4["Derivación"]
-    A1 & A2 & A3 & A4 --> D{{"decidir a quién<br/>corresponde una decisión<br/>y con quién debe tomarse<br/>de forma conjunta"}}
-    D --> E["Evidencia de aprendizaje<br/>una matriz de roles y<br/>decisiones de tu<br/>institución que indique<br/>quién decide, quién es…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Rol profesional, Frontera de competencia, Trabajo colaborativo, Derivación](flujo.svg)
 
 ## 📖 Desarrollo
 
 ### 1. El fondo del asunto
 
-Buena parte de los errores institucionales no provienen de mala voluntad sino de fronteras difusas: un docente que diagnostica sin competencia para hacerlo, un especialista que decide didáctica sin conocer el curso, un directivo que interviene en una relación pedagógica sin información. La solución no es rigidez sino explicitación: acordar quién decide qué, quién debe ser consultado antes y quién debe quedar informado después. Escrito, ese acuerdo dura; hablado, se disuelve en la primera urgencia.
+Buena parte de los errores institucionales no provienen de mala voluntad sino de fronteras difusas: un docente que diagnostica sin competencia para hacerlo, un especialista que decide didáctica sin conocer el curso, un directivo que interviene en una relación pedagógica sin información. La solución no es rigidez sino explicitación: acordar quién decide qué, quién debe ser consultado antes y quién debe quedar informado después. Escrito, ese acuerdo dura; hablado, se disuelve en la primera urgencia. El mapa de roles queda incompleto si omite a las y los asistentes de la educación —técnicos, auxiliares, inspectores, personal administrativo y profesionales de apoyo—, que están en patios, comedores, traslados y salas, y suelen ser los primeros en notar un cambio en un estudiante. También si omite la jefatura de curso: quien la ejerce acompaña trayectorias, coordina al equipo que atiende al grupo y es el contacto habitual con las familias, una función que necesita tiempo asignado y límites explícitos para no convertirse en la suma de todo lo que nadie más asumió.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

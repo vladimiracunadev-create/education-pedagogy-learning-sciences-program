@@ -26,8 +26,10 @@ RAIZ = Path(__file__).resolve().parents[1]
 CURRICULO = RAIZ / "curriculum"
 MANIFIESTOS = RAIZ / "manifests"
 
-PARTES_ESPERADAS = 25
-CLASES_ESPERADAS = 300
+# Las cifras salen de curriculum.json: ampliar el programa no exige tocar este archivo.
+_CURRICULO_DECLARADO = json.loads((MANIFIESTOS / "curriculum.json").read_text(encoding="utf-8"))
+PARTES_ESPERADAS = len({c["part"] for c in _CURRICULO_DECLARADO})
+CLASES_ESPERADAS = len(_CURRICULO_DECLARADO)
 CLASES_POR_PARTE = 12
 
 # Estándar `clase-profunda`: por debajo de este umbral la clase perdió alguna de sus
@@ -112,8 +114,8 @@ def validar_secciones(fallos: list[str], partes: list[Path], clases: list[Path])
         for seccion in SECCIONES_CLASE:
             if seccion not in texto:
                 error(fallos, f"{relativo}: falta la sección «{seccion}»")
-        if "```mermaid" not in texto:
-            error(fallos, f"{relativo}: no contiene diagrama mermaid")
+        if "](flujo.svg)" not in texto or not clase.with_name("flujo.svg").exists():
+            error(fallos, f"{relativo}: no contiene su diagrama flujo.svg")
         if not re.search(r"^# Clase \d{3} — .+$", texto, re.M):
             error(fallos, f"{relativo}: el título no sigue el formato «# Clase NNN — …»")
         if len(texto.split()) < MINIMO_PALABRAS_CLASE:
@@ -121,6 +123,8 @@ def validar_secciones(fallos: list[str], partes: list[Path], clases: list[Path])
                           f"exige {MINIMO_PALABRAS_CLASE}")
     for parte in partes:
         texto = (parte / "README.md").read_text(encoding="utf-8")
+        if "](mapa.svg)" not in texto or not (parte / "mapa.svg").exists():
+            error(fallos, f"{parte.name}: falta su diagrama mapa.svg")
         for seccion in SECCIONES_PARTE:
             if seccion not in texto:
                 error(fallos, f"{parte.name}/README.md: falta la sección «{seccion}»")
@@ -233,9 +237,7 @@ def metricas() -> dict[str, int]:
         "conceptos": conceptos,
         "preguntas": len(clases) * 3,
         "lecturas": lecturas,
-        "diagramas": sum(t.count("```mermaid") for t in textos)
-                     + sum((p / "README.md").read_text(encoding="utf-8").count("```mermaid")
-                           for p in CURRICULO.glob("part-*")),
+        "diagramas": len(list(CURRICULO.rglob("*.svg"))),
         "documentos": len(list(RAIZ.glob("docs/*.md"))),
         "guias_de_rol": len([p for p in RAIZ.glob("rutas/*.md") if p.name != "README.md"]),
     }

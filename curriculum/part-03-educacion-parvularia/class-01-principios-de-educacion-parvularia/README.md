@@ -70,25 +70,13 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Principio pedagógico"]
-    C --> A2["Bienestar integral"]
-    C --> A3["Protagonismo del niño"]
-    C --> A4["Intencionalidad<br/>pedagógica"]
-    A1 & A2 & A3 & A4 --> D{{"determinar si una<br/>práctica propuesta para<br/>el nivel respeta sus<br/>principios o lo<br/>escolariza"}}
-    D --> E["Evidencia de aprendizaje<br/>una evaluación de tres<br/>prácticas de un jardín<br/>contrastadas con los<br/>principios del nivel,<br/>con…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Principio pedagógico, Bienestar integral, Protagonismo del niño, Intencionalidad pedagógica](flujo.svg)
 
 ## 📖 Desarrollo
 
 ### 1. El fondo del asunto
 
-La educación parvularia no es preparación para la básica: es un nivel con finalidad propia y con principios que la ordenan. En Chile, las Bases Curriculares de la Educación Parvularia declaran esos principios y organizan el currículo en ámbitos y núcleos. La consecuencia práctica es que una actividad se juzga por su coherencia con los principios, no por su parecido con una clase escolar. Una experiencia sin intención pedagógica explícita no cumple; una experiencia con formato escolar tampoco.
+La educación parvularia no es preparación para la básica: es un nivel con finalidad propia y con principios que la ordenan. En Chile, las Bases Curriculares de la Educación Parvularia declaran esos principios y organizan el currículo en ámbitos y núcleos. La consecuencia práctica es que una actividad se juzga por su coherencia con los principios, no por su parecido con una clase escolar. Una experiencia sin intención pedagógica explícita no cumple; una experiencia con formato escolar tampoco. El tramo de sala cuna, que atiende lactantes y niños de hasta dos años, tiene exigencias propias: los momentos de alimentación, muda y descanso son experiencias de aprendizaje y no interrupciones de él; una persona adulta de referencia, que responde de forma previsible a señales no verbales, sostiene la seguridad desde la que se explora; y la planificación se organiza alrededor de ritmos individuales más que de horarios de grupo.
 
 ### 2. Frontera conceptual: qué es y qué no es
 

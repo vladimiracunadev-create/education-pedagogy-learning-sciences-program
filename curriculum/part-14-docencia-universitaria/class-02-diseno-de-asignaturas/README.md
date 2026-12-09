@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Contribución al perfil"]
-    C --> A2["Temario heredado"]
-    C --> A3["Carga académica"]
-    C --> A4["Coherencia de programa"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué aporta tu<br/>asignatura al perfil de<br/>egreso y qué se puede<br/>sacrificar de su temario"}}
-    D --> E["Evidencia de aprendizaje<br/>el diseño de una<br/>asignatura con su<br/>contribución al perfil,<br/>alineamiento y carga<br/>calculada"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Contribución al perfil, Temario heredado, Carga académica, Coherencia de programa](flujo.svg)
 
 ## 📖 Desarrollo
 

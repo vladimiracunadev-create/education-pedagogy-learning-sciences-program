@@ -36,18 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    SUP["Supuestos de la escuela"] --> CUL["Diversidad cultural<br/>pueblos originarios · EIB"]
-    SUP --> LIN["Diversidad linguistica<br/>migracion · L2 · variedades"]
-    SUP --> TER["Diversidad territorial<br/>rural · multigrado"]
-    CUL --> PERT["Pertinencia curricular"]
-    LIN --> PERT
-    TER --> PERT
-    SEG["Segregacion y efecto par"] --> REC["Recursos y financiamiento"]
-    REC --> PERT
-    PERT --> PLAN["Plan de pertinencia"]
-```
+![Mapa de la parte 22: Diversidad cultural, lingüística y territorial](mapa.svg)
 
 ## 🧠 Marco de referencia
 

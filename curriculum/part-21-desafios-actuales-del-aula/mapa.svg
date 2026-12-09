@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 530" width="804" height="530" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 21: Desafíos actuales del aula</title>
+<desc>Pérdida de sentido y desenganche → Ausentismo crónico; Conflicto entre pares → Acoso sostenido; Acoso sostenido → Ciberacoso; Desregulación emocional → Conducta agresiva; Conducta agresiva → Protocolo institucional; Acoso sostenido → Protocolo institucional; Ausentismo crónico → Protocolo institucional; Protocolo institucional → Mediación y reparación; Protocolo institucional → Derivación a red externa; Mediación y reparación → Indicadores de convivencia</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="803" height="529" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M172 86 C 172 109, 172 109, 172 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 86 C 402 109, 402 109, 402 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 287 213, 287 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 86 C 632 109, 632 109, 632 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 190 C 632 213, 517 213, 517 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 190 C 402 213, 517 213, 517 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M172 190 C 172 213, 517 213, 517 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 294 C 517 317, 287 317, 287 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M517 294 C 517 317, 517 317, 517 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M287 398 C 287 421, 402 421, 402 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="68" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="53" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Pérdida de sentido</text><text x="172" y="70" text-anchor="middle" font-size="13" fill="#12233a">y desenganche</text>
+<rect x="68" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Ausentismo crónico</text>
+<rect x="298" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Conflicto entre pares</text>
+<rect x="298" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Acoso sostenido</text>
+<rect x="183" y="236" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="287" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Ciberacoso</text>
+<rect x="528" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Desregulación emocional</text>
+<rect x="528" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Conducta agresiva</text>
+<rect x="413" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="517" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Protocolo institucional</text>
+<rect x="183" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="287" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Mediación y reparación</text>
+<rect x="413" y="340" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="517" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Derivación a red externa</text>
+<rect x="298" y="444" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="402" y="469" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Indicadores de</text><text x="402" y="486" text-anchor="middle" font-size="13" fill="#12233a">convivencia</text>
+</svg>

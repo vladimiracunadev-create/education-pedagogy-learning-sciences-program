@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Variedad lingüística"]
-    C --> A2["Registro formal"]
-    C --> A3["Prejuicio lingüístico"]
-    C --> A4["Repertorio ampliado"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué corriges<br/>como error y qué<br/>corresponde a una<br/>variedad legítima del<br/>castellano"}}
-    D --> E["Evidencia de aprendizaje<br/>un criterio de<br/>corrección lingüística<br/>explícito, aplicado a<br/>producciones reales de<br/>tus…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Variedad lingüística, Registro formal, Prejuicio lingüístico, Repertorio ampliado](flujo.svg)
 
 ## 📖 Desarrollo
 

@@ -26,6 +26,7 @@ Uso:
 
 from __future__ import annotations
 
+import json
 import argparse
 import re
 import sys
@@ -339,7 +340,7 @@ def aplicar_readme(texto: str, registro: dict) -> str:
     # La frase que abre «Sobre qué está construido» también lleva cifras: se
     # reescribe desde el registro para que no pueda envejecer sola.
     return FRASE_OBRAS.sub(
-        f"En total, **{d['obras']} obras** sostienen las 300 clases y sus 25 partes con "
+        f"En total, **{d['obras']} obras** sostienen las {len(json.loads((F.MANIFIESTOS / 'curriculum.json').read_text(encoding='utf-8')))} clases y sus {len({c['part'] for c in json.loads((F.MANIFIESTOS / 'curriculum.json').read_text(encoding='utf-8'))})} partes con "
         f"**{d['citas_en_clases']} citas** —**{d['academicas']} libros\ny artículos** de "
         f"investigación y **{d['institucionales']} fuentes institucionales o normativas**—.",
         texto,
@@ -408,7 +409,7 @@ def main() -> int:
     print(f"OK: {d['obras']} obras · {d['verificadas']} con localizador verificado "
           f"({d['cobertura']} %) · {d['pendientes']} pendientes declaradas")
     print(f"    {d['en_registro']}/{d['usadas']} obras usadas están en el registro · "
-          f"{d['citas']} usos en {clases} clases y 25 portadas de parte")
+          f"{d['citas']} usos en {clases} clases y {len({c['part'] for c in json.loads((F.MANIFIESTOS / 'curriculum.json').read_text(encoding='utf-8'))})} portadas de parte")
     if repetidos:
         print(f"    aviso: {len(repetidos)} localizadores los comparten dos citas distintas "
               "de la misma obra (candidatas a unificar en los manifiestos)")

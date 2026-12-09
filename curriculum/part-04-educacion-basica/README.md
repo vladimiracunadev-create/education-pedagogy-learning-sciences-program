@@ -35,20 +35,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    L["Lectura<br/>decodificacion + vocabulario + comprension"] --> ES["Escritura<br/>proceso y revision"]
-    M["Matematica<br/>fluidez + sentido numerico + problemas"] --> CI["Ciencias<br/>indagacion con explicacion"]
-    L --> HI["Historia y ciudadania"]
-    CI --> HI
-    ES --> HI
-    HI --> PL["Planificacion de unidades"]
-    M --> PL
-    PL --> EV{{"Evaluacion formativa<br/>evidencia en clase"}}
-    EV --> AJ["Ajuste de la ensenanza"]
-    AJ --> PL
-    EV --> PY["Unidad interdisciplinaria<br/>proyecto integrador"]
-```
+![Mapa de la parte 04: Educación básica](mapa.svg)
 
 ## 🧠 Marco de referencia
 

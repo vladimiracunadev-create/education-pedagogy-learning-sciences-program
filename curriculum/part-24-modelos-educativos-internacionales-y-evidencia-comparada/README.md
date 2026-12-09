@@ -36,17 +36,7 @@ Al terminar esta parte podrás:
 
 ## 🗺️ Mapa de la parte
 
-```mermaid
-flowchart TB
-    SIS["Sistema observado"] --> MEC["Mecanismo declarado"]
-    SIS --> CTX["Contexto que lo sostiene"]
-    MEC --> TRANS["Condicion de transferencia"]
-    CTX --> TRANS
-    PRU["Pruebas internacionales"] --> LIM["Que permiten afirmar"]
-    LIM --> TRANS
-    TRANS --> ADAP["Propuesta de adaptacion"]
-    ADAP --> DESC["Lo que se descarta<br/>y por que"]
-```
+![Mapa de la parte 24: Modelos educativos internacionales y evidencia comparada](mapa.svg)
 
 ## 🧠 Marco de referencia
 
@@ -106,4 +96,4 @@ flowchart TB
 
 | Anterior | Índice | Siguiente |
 |---|---|---|
-| [← Parte 23 · Bienestar, salud mental y sostenibilidad del oficio](../part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) | [Programa](../../README.md) · [Currículo](../../CURRICULUM.md) | [Proyectos integradores →](../../projects/README.md) |
+| [← Parte 23 · Bienestar, salud mental y sostenibilidad del oficio](../part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) | [Programa](../../README.md) · [Currículo](../../CURRICULUM.md) | [Parte 25 · Educación de personas jóvenes y adultas y contextos especiales →](../part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) |

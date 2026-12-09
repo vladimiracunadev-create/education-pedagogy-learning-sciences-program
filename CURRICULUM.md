@@ -1,6 +1,6 @@
 # Currículo general
 
-Las 25 partes del programa, sus 300 clases y la carga estimada. El detalle clase por clase, con la decisión que habilita y la evidencia que exige, está en [SYLLABUS.md](SYLLABUS.md). Se genera con `python scripts/generar_indice.py`.
+Las 28 partes del programa, sus 336 clases y la carga estimada. El detalle clase por clase, con la decisión que habilita y la evidencia que exige, está en [SYLLABUS.md](SYLLABUS.md). Se genera con `python scripts/generar_indice.py`.
 
 **Supuesto de carga declarado:** 1 hora de trabajo con el material y 1,5 horas de práctica y producción de evidencia por clase. Es una estimación, no una medición.
 
@@ -31,7 +31,10 @@ Las 25 partes del programa, sus 300 clases y la carga estimada. El detalle clase
 | 22 | [Diversidad cultural, lingüística y territorial](curriculum/part-22-diversidad-cultural-linguistica-y-territorial/README.md) | 🟤 F | 12 | 30 | Plan de pertinencia cultural y territorial |
 | 23 | [Bienestar, salud mental y sostenibilidad del oficio](curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) | 🟤 F | 12 | 30 | Plan de bienestar escolar |
 | 24 | [Modelos educativos internacionales y evidencia comparada](curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/README.md) | 🟤 F | 12 | 30 | Propuesta de adaptación fundamentada |
-| | **Total** | | **300** | **750** | **25 proyectos** |
+| 25 | [Educación de personas jóvenes y adultas y contextos especiales](curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) | 🟤 F | 12 | 30 | Plan de una jornada EPJA que sostiene trayectorias |
+| 26 | [Política, sociología y economía de la educación](curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md) | 🟤 F | 12 | 30 | Informe de decisión de política |
+| 27 | [Ciudadanía, sostenibilidad y medios](curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md) | 🟤 F | 12 | 30 | Plan anual de ciudadanía, sostenibilidad y medios |
+| | **Total** | | **336** | **840** | **28 proyectos** |
 
 ## Las etapas
 
@@ -42,7 +45,7 @@ Las 25 partes del programa, sus 300 clases y la carga estimada. El detalle clase
 | 🟣 **C — Núcleo profesional docente** | 08–13 | 72 | diseñar, enseñar, evaluar y gestionar un curso completo con evidencia |
 | 🟠 **D — Educación superior y liderazgo** | 14–15 | 24 | sostener la calidad del trabajo de otros, no solo del propio |
 | 🔴 **E — Investigación avanzada y formación de formadores** | 16–17 | 24 | producir conocimiento educativo defendible y formar a quienes enseñan |
-| 🟤 **F — Especialización y desafíos contemporáneos** | 18–24 | 84 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
+| 🟤 **F — Especialización y desafíos contemporáneos** | 18–27 | 120 | resolver los problemas que efectivamente aparecen en el aula chilena de hoy |
 
 ## Cómo está organizada cada parte
 
@@ -62,6 +65,6 @@ en [ROADMAP.md](ROADMAP.md) y los instrumentos en
 
 ## Recorridos alternativos
 
-Casi nadie necesita las 25 partes de inmediato. Las rutas por objetivo profesional,
+Casi nadie necesita las 28 partes de inmediato. Las rutas por objetivo profesional,
 con su salida esperada y su número de clases, están en
 [docs/RUTAS_DE_APRENDIZAJE.md](docs/RUTAS_DE_APRENDIZAJE.md).

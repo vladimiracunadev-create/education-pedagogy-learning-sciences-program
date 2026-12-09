@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1034 634" width="1034" height="634" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Mapa de la parte 26: Política, sociología y economía de la educación</title>
+<desc>Origen social → Trayectorias; Agenda pública → Norma; Norma → Gobernanza y aseguramiento; Norma → Financiamiento; Financiamiento → Elección y competencia; Elección y competencia → Trayectorias; Gobernanza y aseguramiento → Rendición de cuentas; Norma → Carrera y derechos docentes; Rendición de cuentas → Implementación en la escuela; Carrera y derechos docentes → Implementación en la escuela; Actores y participación → Implementación en la escuela; Evidencia y costos → Decisión de política; Trayectorias → Decisión de política; Implementación en la escuela → Decisión de política</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="1033" height="633" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<path d="M172 86 C 172 124, 356 124, 356 161 L 356 161 C 356 213, 126 213, 126 265 L 126 265 C 126 317, 218 317, 218 369 L 218 369 C 218 406, 379 406, 379 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M402 86 C 402 109, 494 109, 494 132" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M494 190 C 494 213, 264 213, 264 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M494 190 C 494 213, 494 213, 494 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M494 294 C 494 317, 586 317, 586 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M586 398 C 586 421, 379 421, 379 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M264 294 C 264 317, 356 317, 356 340" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M494 190 C 494 213, 724 213, 724 236" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M356 398 C 356 421, 609 421, 609 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M724 294 C 724 332, 724 332, 724 369 L 724 369 C 724 406, 609 406, 609 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M632 86 C 632 124, 632 124, 632 161 L 632 161 C 632 213, 862 213, 862 265 L 862 265 C 862 317, 770 317, 770 369 L 770 369 C 770 406, 609 406, 609 444" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M862 86 C 862 124, 678 124, 678 161 L 678 161 C 678 213, 908 213, 908 265 L 908 265 C 908 317, 816 317, 816 369 L 816 369 C 816 421, 747 421, 747 473 L 747 473 C 747 510, 517 510, 517 548" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M379 502 C 379 525, 517 525, 517 548" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<path d="M609 502 C 609 525, 517 525, 517 548" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="68" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="172" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Origen social</text>
+<rect x="275" y="444" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="379" y="478" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Trayectorias</text>
+<rect x="298" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="402" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Agenda pública</text>
+<rect x="390" y="132" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="494" y="166" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Norma</text>
+<rect x="160" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="264" y="261" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Gobernanza y</text><text x="264" y="278" text-anchor="middle" font-size="13" fill="#12233a">aseguramiento</text>
+<rect x="390" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="494" y="270" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Financiamiento</text>
+<rect x="482" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="586" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Elección y competencia</text>
+<rect x="252" y="340" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="356" y="374" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Rendición de cuentas</text>
+<rect x="620" y="236" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="724" y="261" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Carrera y derechos</text><text x="724" y="278" text-anchor="middle" font-size="13" fill="#12233a">docentes</text>
+<rect x="505" y="444" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="609" y="469" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Implementación en la</text><text x="609" y="486" text-anchor="middle" font-size="13" fill="#12233a">escuela</text>
+<rect x="528" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="632" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Actores y participación</text>
+<rect x="758" y="28" width="208" height="58" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/><text x="862" y="62" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Evidencia y costos</text>
+<rect x="413" y="548" width="208" height="58" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="517" y="582" text-anchor="middle" font-size="13" fill="#12233a" font-weight="600">Decisión de política</text>
+</svg>

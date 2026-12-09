@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Pedagogía, Docencia y Ciencias del Aprendizaje</title>
+<desc>Programa de 28 partes y 336 clases en 6 etapas.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="959" height="299" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<rect x="1" y="1" width="958" height="118" rx="14" fill="#12233a"/>
+<text x="32" y="56" font-size="27" font-weight="700" fill="#ffffff">Pedagogía, Docencia y Ciencias del Aprendizaje</text>
+<text x="32" y="92" font-size="16" fill="#b9cbe4">28 partes · 336 clases · 72 actividades · de cómo aprende una persona a cómo se forma a quien enseña</text>
+<rect x="25" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#2e8b57" stroke-width="1.5"/>
+<circle cx="97" cy="170" r="17" fill="#2e8b57"/>
+<text x="97" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+<text x="97" y="226" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Fundamentos</text>
+<text x="97" y="270" text-anchor="middle" font-size="12" fill="#55657a">3 partes</text>
+<rect x="178" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="250" cy="170" r="17" fill="#2f6fc4"/>
+<text x="250" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+<text x="250" y="218" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Enseñanza por ciclo</text><text x="250" y="235" text-anchor="middle" font-size="12" fill="#12233a">vital</text>
+<text x="250" y="270" text-anchor="middle" font-size="12" fill="#55657a">5 partes</text>
+<rect x="332" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#6f4bb8" stroke-width="1.5"/>
+<circle cx="403" cy="170" r="17" fill="#6f4bb8"/>
+<text x="403" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<text x="403" y="218" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Núcleo profesional</text><text x="403" y="235" text-anchor="middle" font-size="12" fill="#12233a">docente</text>
+<text x="403" y="270" text-anchor="middle" font-size="12" fill="#55657a">6 partes</text>
+<rect x="485" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#c8811a" stroke-width="1.5"/>
+<circle cx="557" cy="170" r="17" fill="#c8811a"/>
+<text x="557" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">D</text>
+<text x="557" y="218" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Educación superior</text><text x="557" y="235" text-anchor="middle" font-size="12" fill="#12233a">y liderazgo</text>
+<text x="557" y="270" text-anchor="middle" font-size="12" fill="#55657a">2 partes</text>
+<rect x="638" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#b8433a" stroke-width="1.5"/>
+<circle cx="710" cy="170" r="17" fill="#b8433a"/>
+<text x="710" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">E</text>
+<text x="710" y="201" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Investigación</text><text x="710" y="218" text-anchor="middle" font-size="12" fill="#12233a">avanzada y</text><text x="710" y="235" text-anchor="middle" font-size="12" fill="#12233a">formación de</text><text x="710" y="252" text-anchor="middle" font-size="12" fill="#12233a">formadores</text>
+<text x="710" y="270" text-anchor="middle" font-size="12" fill="#55657a">2 partes</text>
+<rect x="792" y="140" width="143" height="140" rx="12" fill="#ffffff" stroke="#7a5a44" stroke-width="1.5"/>
+<circle cx="863" cy="170" r="17" fill="#7a5a44"/>
+<text x="863" y="176" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">F</text>
+<text x="863" y="210" text-anchor="middle" font-size="12" fill="#12233a" font-weight="600">Especialización y</text><text x="863" y="226" text-anchor="middle" font-size="12" fill="#12233a">desafíos</text><text x="863" y="244" text-anchor="middle" font-size="12" fill="#12233a">contemporáneos</text>
+<text x="863" y="270" text-anchor="middle" font-size="12" fill="#55657a">10 partes</text>
+</svg>

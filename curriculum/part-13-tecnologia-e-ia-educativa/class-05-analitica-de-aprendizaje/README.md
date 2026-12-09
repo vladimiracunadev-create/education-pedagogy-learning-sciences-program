@@ -70,19 +70,7 @@ es declarar el límite y decidir con menos certeza, dejándolo por escrito.
 
 ## 🗺️ Flujo de razonamiento
 
-```mermaid
-flowchart TB
-    C["Situacion educativa<br/>nivel · grupo · proposito"]
-    C --> A1["Analítica de<br/>aprendizaje"]
-    C --> A2["Indicador de proceso"]
-    C --> A3["Alerta temprana"]
-    C --> A4["Límite de<br/>interpretación"]
-    A1 & A2 & A3 & A4 --> D{{"determinar qué indicador<br/>de tu plataforma<br/>justifica una<br/>intervención pedagógica<br/>concreta"}}
-    D --> E["Evidencia de aprendizaje<br/>un tablero de analítica<br/>con indicadores,<br/>decisiones asociadas y<br/>límites de<br/>interpretación…"]
-    E --> V{"Cumple el<br/>criterio de logro?"}
-    V -->|si| S["Evidencia archivada<br/>y clase siguiente"]
-    V -->|no| C
-```
+![Flujo de razonamiento: de la situación educativa a la evidencia, pasando por Analítica de aprendizaje, Indicador de proceso, Alerta temprana, Límite de interpretación](flujo.svg)
 
 ## 📖 Desarrollo
 

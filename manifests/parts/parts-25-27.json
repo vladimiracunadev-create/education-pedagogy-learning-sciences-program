@@ -1,0 +1,254 @@
+[
+  {
+    "part": 25,
+    "titulo": "Educación de personas jóvenes y adultas y contextos especiales",
+    "lema": "Quien vuelve a estudiar no empieza de cero, pero tampoco puede volver a la misma escuela que lo dejó ir",
+    "etapa": "F",
+    "poblacion": "docentes de EPJA, de aulas hospitalarias y de contextos de encierro, equipos de reingreso y directivos",
+    "contenido_central": "EPJA chilena y su normativa, trayectorias interrumpidas y reingreso, vínculo y bienestar, jóvenes que trabajan o cuidan, alfabetización y numeracidad adulta, reconocimiento de aprendizajes previos, planificación modular, evaluación y certificación, encierro, aulas hospitalarias y atención domiciliaria",
+    "resumen": [
+      "Una parte de la población no terminó la escolaridad obligatoria, y cuando vuelve encuentra a menudo la misma escuela en horario nocturno: el mismo programa recortado, las mismas reglas de asistencia y el mismo supuesto de que estudiar es la única ocupación. La persona que trabaja, cuida, está enferma o privada de libertad no cabe en ese diseño y vuelve a salir.",
+      "Esta parte enseña a trabajar la educación de personas jóvenes y adultas como modalidad con norma, currículo y población propios, y extiende la mirada a contextos donde la continuidad se rompe por razones distintas: reingreso, cárcel, hospital y domicilio. La andragogía general se estudió en la parte 07; aquí se aplica a la escolaridad y a la certificación.",
+      "El hilo común es la trayectoria. Se diagnostica por qué se interrumpió, se reconoce lo que la persona ya sabe, se enseña lo que falta en unidades que toleren ausencias y se certifica con evidencia válida. Donde la investigación es débil, como en alfabetización y numeracidad adulta, la parte lo declara y pide seguimiento."
+    ],
+    "resultados": [
+      "Orientar a una persona hacia la vía de estudios que corresponde, con sus efectos verificados en la norma vigente",
+      "Reconstruir una trayectoria interrumpida y diseñar un reingreso que atienda las condiciones aún activas",
+      "Diagnosticar y enseñar lectura, escritura y numeracidad a personas adultas partiendo de sus usos reales",
+      "Planificar módulos, reconocer aprendizajes previos y evaluar sin comprometer la validez de la certificación",
+      "Adaptar la enseñanza a encierro, hospital y domicilio asegurando continuidad, reserva y retorno"
+    ],
+    "mapa": "```mermaid\nflowchart TB\n    PER[\"Persona que vuelve a estudiar\"] --> TRAY[\"Trayectoria interrumpida\"]\n    PER --> SAB[\"Aprendizajes previos\"]\n    TRAY --> VINC[\"Vínculo y condiciones de vida\"]\n    SAB --> DIAG[\"Lectura y numeracidad\"]\n    VINC --> MOD[\"Planificación modular\"]\n    DIAG --> MOD\n    CTX[\"Encierro<br/>hospital y domicilio\"] --> MOD\n    MOD --> EVAL[\"Evaluación y certificación\"]\n    EVAL --> SAL[\"Continuidad de estudios<br/>o trabajo\"]\n```",
+    "marco": [
+      "educación a lo largo de la vida como derecho y modalidad con currículo propio",
+      "abandono escolar como proceso acumulativo y reingreso como cambio de condiciones",
+      "alfabetización y numeracidad entendidas como prácticas sociales además de componentes enseñables",
+      "continuidad de trayectoria en contextos de interrupción: trabajo, cuidado, encierro y enfermedad"
+    ],
+    "autores": "Russell Rumberger, Óscar Espinoza y su equipo, Judith Kalman, Terezinha Nunes, Iddo Gal, Per Andersson, Judy Harris, Leesa Wheelahan y Cormac Behan",
+    "riesgos": [
+      "Ofrecer a personas adultas una versión comprimida e infantilizada de la jornada diurna.",
+      "Confundir certificar con haber aprendido, o prometer efectos que el certificado no tiene.",
+      "Explicar cada salida por falta de motivación sin revisar las condiciones que la escuela controla.",
+      "Aplicar a contextos de encierro o enfermedad una norma o un hallazgo pensado para otra población."
+    ],
+    "lecturas": [
+      [
+        "Espinoza, O., Loyola, J., Castillo, D. & González, L. E. (2014). *La educación de adultos en Chile: experiencias y expectativas de los estudiantes de la modalidad regular*. Última Década, 40.",
+        "la voz de estudiantes chilenos sobre por qué vuelven y qué los mantiene."
+      ],
+      [
+        "Rumberger, R. (2011). *Dropping Out: Why Students Drop Out of High School and What Can Be Done About It*. Harvard University Press.",
+        "el marco más completo para leer una salida como proceso y no como evento."
+      ],
+      [
+        "National Research Council (2012). *Improving Adult Literacy Instruction: Options for Practice and Research*. National Academies Press.",
+        "qué se sabe y qué no sobre enseñar a leer a personas adultas."
+      ],
+      [
+        "UNESCO Institute for Lifelong Learning (2021). *Education in Prison: A Literature Review*.",
+        "panorama internacional de la educación en prisión y sus condiciones."
+      ]
+    ],
+    "evidencias": [
+      "la ficha de orientación y la cronología de trayectoria con resguardo de identidad;",
+      "el diagnóstico de lectura y numeracidad con su secuencia aplicada;",
+      "el mapa modular con reglas de evaluación verificadas y expediente de aprendizajes previos;",
+      "el plan de jornada con indicadores desagregados y fecha de revisión."
+    ],
+    "contextos": [
+      [
+        "Centro de adultos o tercera jornada",
+        "grupo heterogéneo en edad, con trabajo y asistencia irregular"
+      ],
+      [
+        "Programa de alfabetización comunitario",
+        "grupo pequeño, monitor no siempre docente y fuerte componente de vergüenza"
+      ],
+      [
+        "Modalidad de reingreso",
+        "adolescentes con años fuera, equipo multidisciplinario y vínculo por reconstruir"
+      ],
+      [
+        "Escuela en recinto penitenciario",
+        "seguridad, traslados e interrupciones que la escuela no controla"
+      ],
+      [
+        "Aula hospitalaria o domicilio",
+        "la salud decide tiempos y la escuela de origen conserva la matrícula"
+      ],
+      [
+        "Capacitación para trabajadores sin escolaridad completa",
+        "meta laboral inmediata que debe conectarse con certificación escolar"
+      ]
+    ]
+  },
+  {
+    "part": 26,
+    "titulo": "Política, sociología y economía de la educación",
+    "lema": "Lo que ocurre en la sala también se decide fuera de ella, y conviene saber dónde, por quién y con qué efectos",
+    "etapa": "F",
+    "poblacion": "transversal, docentes, equipos directivos y sostenedores",
+    "contenido_central": "Reproducción social y trayectorias, ciclo e implementación de políticas, gobernanza y aseguramiento de la calidad en Chile, financiamiento, capital humano y señalización, mercado y segregación, rendición de cuentas, carrera y derechos docentes, participación y uso de evidencia",
+    "resumen": [
+      "Una escuela toma decisiones dentro de un marco que no eligió: el origen social de sus estudiantes, las reglas de admisión, la fórmula con que recibe recursos, los indicadores por los que responde y la carrera que organiza a sus docentes. Esta parte entrega herramientas de sociología, ciencia política y economía para leer ese marco y distinguir qué puede cambiar un equipo y qué se decide en otro nivel.",
+      "El recorrido parte de la desigualdad y de cómo las trayectorias se ordenan por origen, sigue la vida de una política desde la agenda hasta la sala, ubica la institucionalidad chilena y examina financiamiento, valor económico de estudiar, elección escolar y rendición de cuentas. En las materias disputadas se presentan las posiciones principales con sus mejores argumentos y la evidencia que las tensiona.",
+      "El cierre se ocupa de quienes hacen la política en la práctica: docentes con una carrera, derechos y obligaciones, familias, estudiantes y organizaciones que disputan decisiones. La última clase integra todo en un informe de decisión que compara alternativas, declara costos y renuncias, y fija de antemano cuándo habrá que revisarla."
+    ],
+    "resultados": [
+      "Distinguir cómo el origen social afecta el desempeño y las decisiones que ordenan las trayectorias",
+      "Seguir la implementación de una política e identificar dónde y por qué se transforma",
+      "Ubicar atribuciones, fuentes legales y vías de reclamo en la institucionalidad chilena vigente",
+      "Comparar posiciones sobre financiamiento, elección escolar y rendición de cuentas con evidencia y sin caricaturas",
+      "Redactar una recomendación de política con costos, participación, incertidumbre y condición de revisión"
+    ],
+    "mapa": "```mermaid\nflowchart TB\n    ORI[\"Origen social\"] --> TRAY[\"Trayectorias\"]\n    AG[\"Agenda pública\"] --> NOR[\"Norma\"]\n    NOR --> GOB[\"Gobernanza y aseguramiento\"]\n    NOR --> FIN[\"Financiamiento\"]\n    FIN --> MER[\"Elección y competencia\"]\n    MER --> TRAY\n    GOB --> RC[\"Rendición de cuentas\"]\n    NOR --> CAR[\"Carrera y derechos docentes\"]\n    RC --> AULA[\"Implementación en la escuela\"]\n    CAR --> AULA\n    ACT[\"Actores y participación\"] --> AULA\n    EVI[\"Evidencia y costos\"] --> DEC[\"Decisión de política\"]\n    TRAY --> DEC\n    AULA --> DEC\n```",
+    "marco": [
+      "sociología de la reproducción, capital cultural y decisiones en las trayectorias",
+      "implementación de políticas y discreción de quienes las ejecutan",
+      "institucionalidad chilena del aseguramiento, el sostenimiento y la carrera docente",
+      "economía de la educación, incentivos y análisis de costo-efectividad"
+    ],
+    "autores": "Pierre Bourdieu, Raymond Boudon, Annette Lareau, John Kingdon, Michael Lipsky, Gary Becker, Michael Spence, Milton Friedman, Donald Campbell, Daniel Koretz, Carol Weiss, Henry Levin, Cristián Bellei y Alejandra Mizala",
+    "riesgos": [
+      "Convertir una regularidad sociológica en pronóstico sobre un estudiante y bajar las expectativas hacia él.",
+      "Presentar una preferencia política como si fuera una conclusión técnica de la evidencia.",
+      "Citar normas, fechas o plazos sin comprobar la versión vigente a la fecha de la decisión.",
+      "Culpar a la escuela, o absolverla por completo, de resultados que se producen en varios niveles a la vez."
+    ],
+    "lecturas": [
+      [
+        "Bellei, C. & Muñoz, G. (2023). *Models of Regulation, Education Policies, and Changes in the Education System: A Long-Term Analysis of the Chilean Case*. Journal of Educational Change.",
+        "ofrece el hilo histórico para entender cómo se superponen las reformas chilenas."
+      ],
+      [
+        "Ball, S., Maguire, M. & Braun, A. (2012). *How Schools Do Policy: Policy Enactments in Secondary Schools*. Routledge.",
+        "muestra que las escuelas interpretan y traducen la política en lugar de solo ejecutarla."
+      ],
+      [
+        "Epple, D., Romano, R. & Urquiola, M. (2017). *School Vouchers: A Survey of the Economics Literature*. Journal of Economic Literature.",
+        "revisión amplia de la literatura sobre vouchers que obliga a matizar ambas posiciones."
+      ],
+      [
+        "Cartwright, N. & Hardie, J. (2012). *Evidence-Based Policy: A Practical Guide to Doing It Better*. Oxford University Press.",
+        "enseña a preguntar si lo que funcionó en otro lugar puede funcionar aquí."
+      ]
+    ],
+    "evidencias": [
+      "el análisis de trayectorias de una cohorte con rendimiento y decisiones diferenciados;",
+      "la matriz de atribuciones con normas vigentes y fecha de consulta;",
+      "el informe de dos posiciones sobre una controversia, reconocibles por sus partidarios;",
+      "el informe de decisión de política con alternativas, costos y cláusula de revisión."
+    ],
+    "contextos": [
+      [
+        "Liceo municipal en traspaso",
+        "el sostenedor cambia y las atribuciones se redefinen en el calendario"
+      ],
+      [
+        "Particular subvencionado",
+        "el contrato docente y la admisión siguen reglas distintas de las públicas"
+      ],
+      [
+        "Escuela rural pequeña",
+        "la fórmula por asistencia pesa más y la elección casi no existe"
+      ],
+      [
+        "Educación parvularia",
+        "los sostenedores y las exigencias normativas difieren de los escolares"
+      ],
+      [
+        "Especialidad técnico-profesional",
+        "el valor del título depende también del reconocimiento de empleadores"
+      ],
+      [
+        "Educación superior",
+        "la decisión de estudiar involucra costos directos y de oportunidad del propio estudiante"
+      ]
+    ]
+  },
+  {
+    "part": 27,
+    "titulo": "Ciudadanía, sostenibilidad y medios",
+    "lema": "La escuela no decide qué deben opinar sus estudiantes: les enseña a deliberar, a comprobar y a actuar respondiendo por ello",
+    "etapa": "F",
+    "poblacion": "docentes de todos los niveles, jefaturas técnicas, equipos de convivencia y encargados del plan de formación ciudadana",
+    "contenido_central": "Formación ciudadana y su marco chileno, temas controversiales, participación escolar, desarrollo sostenible y cambio climático, alfabetización mediática y verificación, educación financiera, equidad de género, derechos humanos y memoria, y acción comunitaria",
+    "resumen": [
+      "A la escuela se le pide que forme ciudadanos, que enseñe a cuidar el planeta, a no dejarse engañar por una cadena de mensajes, a administrar el dinero, a tratar con equidad y a recordar. Cada demanda suele llegar como una efeméride, un taller suelto o una campaña con afiches. El resultado es mucha actividad visible y poca claridad sobre qué sabe hacer un estudiante que antes no sabía.",
+      "Esta parte trata cada demanda como un aprendizaje que se diseña y se comprueba. En cada una separa tres planos que se mezclan con facilidad: los hechos establecidos con evidencia, las preguntas empíricas todavía abiertas y los desacuerdos de valor en los que personas informadas y razonables difieren. El docente enseña los primeros, declara la incertidumbre de los segundos y modera los terceros sin inclinar al grupo.",
+      "El cierre reúne las piezas en un plan anual con pocos propósitos, asignaturas responsables y evidencia de logro. La alfabetización y ciudadanía digital se tratan en las clases 56 y 70, el aprendizaje-servicio en la 237 y la educación sexual en la 283: aquí se remite a ellas y no se repiten."
+    ],
+    "resultados": [
+      "Traducir el marco chileno de formación ciudadana a aprendizajes observables repartidos entre asignaturas",
+      "Conducir discusiones sobre temas controversiales distinguiendo hechos, incertidumbres y desacuerdos de valor",
+      "Diseñar instancias de participación estudiantil con materia, audiencia y respuesta declaradas",
+      "Enseñar a evaluar información, riesgo ambiental y decisiones financieras con procedimientos comprobables",
+      "Formular un plan anual de ciudadanía, sostenibilidad y medios con evidencia de logro y límites explícitos"
+    ],
+    "mapa": "```mermaid\nflowchart TB\n    DEM[\"Demanda social a la escuela\"] --> PLA[\"Separar planos\"]\n    PLA --> HEC[\"Hechos establecidos\"]\n    PLA --> INC[\"Preguntas abiertas\"]\n    PLA --> VAL[\"Desacuerdos de valor\"]\n    HEC --> ENS[\"Enseñar y comprobar\"]\n    INC --> DEC[\"Declarar incertidumbre\"]\n    VAL --> DEL[\"Deliberar sin adoctrinar\"]\n    ENS --> PLAN[\"Plan anual con evidencia\"]\n    DEC --> PLAN\n    DEL --> PLAN\n    PLAN --> ACC[\"Participación y acción<br/>con respuesta\"]\n```",
+    "marco": [
+      "formación ciudadana como aprendizaje de conocimientos, habilidades y disposiciones, y no como suma de efemérides",
+      "distinción entre cuestión empírica, cuestión de valor y cuestión zanjada antes de abrir una discusión",
+      "participación con espacio, voz, audiencia e influencia declaradas de antemano",
+      "evaluación de información y de decisiones con procedimientos que se puedan observar y transferir"
+    ],
+    "autores": "Diana Hess y Paula McAvoy, Joel Westheimer y Joseph Kahne, Michael Hand, Laura Lundy, David Buckingham, Sam Wineburg, Elizabeth Jelin y Abraham Magendzo",
+    "riesgos": [
+      "Convertir la formación ciudadana en actividades visibles que nadie sabe qué aprendizaje producen.",
+      "Presentar como hecho una postura de valor propia, o como mera opinión un hecho establecido.",
+      "Invitar a los estudiantes a participar en asuntos sobre los que ya se decidió que nada cambiará.",
+      "Evitar todo tema difícil para no recibir reclamos y dejar al grupo informarse solo por sus pantallas."
+    ],
+    "lecturas": [
+      [
+        "Hess, D. & McAvoy, P. (2015). *The Political Classroom*.",
+        "el juicio profesional sobre qué discutir, cómo hacerlo y cuándo callar la propia postura."
+      ],
+      [
+        "Banks, J. A. (2017). *Failed Citizenship and Transformative Civic Education*. Educational Researcher.",
+        "recuerda que la formación ciudadana no llega igual a quienes se sienten excluidos de la comunidad política."
+      ],
+      [
+        "Sterling, S. (2001). *Sustainable Education: Re-visioning Learning and Change*. Green Books.",
+        "plantea la sostenibilidad como revisión del modo de educar y no como un contenido añadido."
+      ],
+      [
+        "Barton, K. & Levstik, L. (2004). *Teaching History for the Common Good*. Lawrence Erlbaum Associates.",
+        "vincula el estudio del pasado con la deliberación democrática y sus distintos propósitos."
+      ]
+    ],
+    "evidencias": [
+      "la matriz de formación ciudadana con aprendizajes, asignaturas responsables y evidencia;",
+      "una secuencia de discusión controversial con clasificación previa de la cuestión y registro de participación;",
+      "una tarea de verificación aplicada antes y después con su comparación;",
+      "el plan anual integrado, con lo que se descarta, los resguardos y la fecha de revisión."
+    ],
+    "contextos": [
+      [
+        "Educación parvularia",
+        "la ciudadanía se aprende en el juego, el turno y las decisiones del grupo"
+      ],
+      [
+        "Segundo ciclo básico",
+        "los temas públicos entran por redes antes de que existan conceptos para ordenarlos"
+      ],
+      [
+        "Enseñanza media",
+        "hay asignatura de Educación Ciudadana en los últimos cursos y estudiantes próximos a votar"
+      ],
+      [
+        "Especialidad técnico-profesional",
+        "la sostenibilidad y las finanzas se juegan en decisiones del propio oficio"
+      ],
+      [
+        "Escuela rural multigrado",
+        "la comunidad es pequeña y todo desacuerdo público tiene nombre y apellido"
+      ],
+      [
+        "Educación de adultos",
+        "los estudiantes ya votan, endeudan y trabajan, y traen experiencia que discutir"
+      ]
+    ]
+  }
+]
