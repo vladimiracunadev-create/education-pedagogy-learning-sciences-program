@@ -1,8 +1,9 @@
 # Bibliografía del programa
 
 Referencias que sostienen las 336 clases, organizadas por área. Cada clase cita dos o tres de
-estas obras con una nota sobre qué aporta esa lectura a esa clase concreta; aquí están todas
-juntas, con el criterio para escogerlas.
+estas obras con una nota sobre qué aporta esa lectura a esa clase concreta; aquí hay una selección
+por área, con el criterio para escogerlas; la lista completa está en
+[OBRAS_CITADAS.md](OBRAS_CITADAS.md).
 
 **Criterio de selección.** Se priorizan: síntesis de evidencia por sobre estudios aislados;
 obras que declaran sus límites; textos que siguen siendo referencia después de una década; y

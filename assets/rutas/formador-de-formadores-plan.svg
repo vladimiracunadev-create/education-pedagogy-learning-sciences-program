@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Formador de formadores</title>
+<desc>Días 1–30: Ganar acuerdos y mirar aulas, entregable Acuerdo de resguardo y diagnóstico focal; Días 31–60: Modelar, ensayar y acompañar, entregable Primer ciclo de cambio documentado; Días 61–90: Traspasar y medir persistencia, entregable Plan de relevo e informe de programa</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Formador de formadores</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Ganar acuerdos y mirar aulas</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Pactar por escrito con dirección y</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">docentes qué observaciones serán</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">formativas y quién accederá a los</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">registros.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Observar clases voluntarias de una</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">misma asignatura y revisar</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">trabajos de estudiantes para</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">elegir un foco.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Calcular horas disponibles para</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">sesiones, acompañamiento y</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">reuniones, y declarar cuántos</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">docentes pueden atenderse.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Acuerdo de resguardo y diagnóstico</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">focal</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Modelar, ensayar y acompañar</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Dictar o demostrar una clase con</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">el contenido focal en condiciones</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">reales y abrirla a objeciones.</text>
+<circle cx="325" cy="207" r="3" fill="#2f6fc4"/>
+<text x="337" y="211" font-size="12" fill="#12233a" text-anchor="start">Conducir ensayos breves donde cada</text>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">docente practique la decisión</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">nueva y reciba retroalimentación.</text>
+<circle cx="325" cy="262" r="3" fill="#2f6fc4"/>
+<text x="337" y="266" font-size="12" fill="#12233a" text-anchor="start">Completar al menos un ciclo de</text>
+<text x="337" y="281" font-size="12" fill="#12233a" text-anchor="start">observación, conversación y</text>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">segunda observación con cada</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">participante inicial.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Primer ciclo de cambio documentado</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Traspasar y medir persistencia</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Preparar a dos pares facilitadores</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">y observarlos conduciendo una</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">conversación y una reunión de</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">análisis.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Volver a observar la práctica</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">focal tras reducir tu presencia y</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">comparar con el diagnóstico.</text>
+<circle cx="610" cy="277" r="3" fill="#2f6fc4"/>
+<text x="622" y="281" font-size="12" fill="#12233a" text-anchor="start">Informar cambios, docentes no</text>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">alcanzados y condiciones</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">institucionales pendientes, sin</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">identificar desempeños</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">individuales.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Plan de relevo e informe de</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">programa</text>
+</svg>

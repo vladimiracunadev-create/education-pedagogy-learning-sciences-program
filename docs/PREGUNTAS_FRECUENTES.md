@@ -13,7 +13,7 @@ de `cases/` y la escuela simulada de `virtual-school-lab/` como contexto de prá
 
 **¿Cuánto tiempo toma?**
 El supuesto declarado es de 2,5 horas por clase: 1 hora de material y 1,5 de práctica. El programa
-completo son unas 540 horas. Con cinco horas semanales sostenidas, algo más de dos años. Las
+completo son unas 840 horas. Con cinco horas semanales sostenidas, algo más de tres años. Las
 rutas de [RUTAS_DE_APRENDIZAJE.md](RUTAS_DE_APRENDIZAJE.md) permiten recorridos mucho más cortos
 según el objetivo.
 
@@ -67,7 +67,7 @@ beneficio.
 
 **¿Cómo demuestro que completé el programa?**
 Con tu portafolio de evidencias: 336 productos con contexto, decisión, fundamento y criterio
-aplicado, más los 18 proyectos integradores. No hay certificado; hay evidencia, que es lo que se
+aplicado, más los 28 proyectos integradores. No hay certificado; hay evidencia, que es lo que se
 puede revisar.
 
 **¿Puedo contribuir?**

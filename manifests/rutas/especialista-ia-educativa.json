@@ -1,0 +1,169 @@
+{
+  "competencias": [
+    {
+      "nombre": "Auditar una herramienta antes de adoptarla",
+      "inicial": "Prueba la demostración del proveedor, revisa precio y facilidad de uso y recomienda la compra sin haber leído qué datos recoge, dónde quedan ni cómo salirse.",
+      "autonomo": "Exige problema pedagógico, evidencia en población comparable, tratamiento de datos, desempeño por grupo y condiciones de salida; recomienda adoptar, pilotear o rechazar con razones escritas.",
+      "evidencia": "Ficha de evaluación firmada con decisión, condiciones, datos tratados y fecha de nueva revisión.",
+      "clases": [
+        167,
+        162,
+        157
+      ]
+    },
+    {
+      "nombre": "Diseñar y probar asistentes con corpus propio",
+      "inicial": "Carga en un asistente los documentos que tiene a mano, hace algunas preguntas cuya respuesta ya sabe y lo publica porque lo que contesta suena correcto y cita archivos.",
+      "autonomo": "Cura el corpus con versión y responsable, prueba preguntas conocidas, ambiguas y fuera de alcance, verifica cada cita y repite la batería cuando cambia modelo o documentos.",
+      "evidencia": "Batería de preguntas con respuestas esperadas, resultados por versión, fallas clasificadas y límites publicados.",
+      "clases": [
+        165,
+        164,
+        168
+      ]
+    },
+    {
+      "nombre": "Acotar la autonomía de sistemas que actúan",
+      "inicial": "Conecta un agente a correo y registros porque ahorra tiempo, y confía en una instrucción general para que no envíe ni modifique lo que no debe.",
+      "autonomo": "Define tarea, permisos mínimos y acciones que requieren aprobación humana, deja registro de cada actuación y establece condiciones de detención y un procedimiento probado de reversa.",
+      "evidencia": "Diagrama de flujo con permisos, puntos de aprobación, criterios de detención y prueba de reversa.",
+      "clases": [
+        166,
+        163
+      ]
+    },
+    {
+      "nombre": "Rediseñar tareas ante la IA generativa",
+      "inicial": "Propone prohibir o detectar el uso de asistentes de forma igual para todos los cursos, sin preguntar qué aprendizaje debía demostrar cada tarea ni qué evidencia dejaba.",
+      "autonomo": "Analiza con cada docente qué esfuerzo cognitivo conviene preservar, decide dónde la herramienta ayuda y dónde reemplaza, y acuerda evidencia de proceso y usos declarables.",
+      "evidencia": "Mapa de tareas con uso permitido, evidencia exigida y razón pedagógica, validado con docentes.",
+      "clases": [
+        177,
+        136,
+        164
+      ]
+    },
+    {
+      "nombre": "Comprobar el efecto de una adopción",
+      "inicial": "Informa cuentas activas, minutos conectados y opiniones favorables del primer mes como señales de que la herramienta mejoró el aprendizaje, sin compararlas con nada anterior.",
+      "autonomo": "Define antes el resultado esperado, línea de base y comparación factible, observa quién queda fuera, y recomienda ampliar, ajustar o retirar aunque la inversión ya esté hecha.",
+      "evidencia": "Plan e informe de piloto con indicador de aprendizaje, comparación, costos y condición de retiro.",
+      "clases": [
+        161,
+        197,
+        168
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El predictor de abandono que viene incluido",
+      "situacion": "La plataforma de un instituto ficticio activó un módulo que clasifica a cada estudiante con riesgo alto, medio o bajo. La coordinación quiere priorizar becas de conectividad según ese color. El proveedor no informa qué variables usa ni con quién se entrenó. Los estudiantes vespertinos, que se conectan poco desde el teléfono, aparecen casi todos en rojo. Las postulaciones cierran en dos semanas.",
+      "decision": "Decidir si el módulo puede usarse y para qué. Pide variables, validación en población comparable, errores por grupo, base para tratar los datos, quién puede impugnar y qué apoyo humano seguirá a cada alerta. Fija además plazo y responsable de la revisión.",
+      "error_frecuente": "Usar la clasificación mientras llega más información. Cada color ya orienta recursos y expectativas, y puede confundir poca conexión con poco compromiso sin que el estudiante lo sepa.",
+      "clases": [
+        161,
+        167,
+        211
+      ]
+    },
+    {
+      "titulo": "El tutor que responde con un reglamento antiguo",
+      "situacion": "Un liceo ficticio tiene un asistente que contesta dudas sobre evaluación a estudiantes y apoderados. Una familia reclama porque le informó un plazo de recuperación que ya no rige. El corpus mezcla reglamentos de dos años distintos. La jefatura quiere agregar una advertencia visible y mantenerlo funcionando durante el cierre de semestre. El proveedor tarda diez días en responder y nadie quedó a cargo de actualizar los documentos.",
+      "decision": "Decidir si suspender, limitar o corregir. Revisa registros de preguntas afectadas, vigencia y dueño de cada documento, capacidad de mostrar la fuente, a quiénes hay que informar y quién responde mientras tanto. Define también la condición para reactivarlo.",
+      "error_frecuente": "Añadir la advertencia de que puede equivocarse. Traslada la verificación a quien menos puede hacerla y deja el documento obsoleto produciendo respuestas seguras. Tampoco repara el caso ya afectado.",
+      "clases": [
+        165,
+        164
+      ]
+    },
+    {
+      "titulo": "Una aplicación gratuita que ya usa medio colegio",
+      "situacion": "Varios docentes de un colegio ficticio usan una aplicación gratuita que corrige redacciones. Suben los textos con nombre y curso; algunos relatan situaciones familiares. Las condiciones permiten usar lo enviado para entrenar modelos. Los docentes dicen que sin ella no alcanzan a devolver a tiempo y la dirección no sabía que existía. Faltan tres semanas para el cierre de notas.",
+      "decision": "Decidir qué se detiene hoy y qué alternativa se ofrece. Necesitas inventariar usos y datos subidos, leer condiciones vigentes, consultar al responsable de datos, pedir eliminación y estimar la carga de corrección que cubría. Acuerda quién informa a las familias.",
+      "error_frecuente": "Prohibirla por circular y dar el asunto por cerrado. El problema de tiempo sigue, el uso se vuelve oculto y los textos ya enviados no se gestionan.",
+      "clases": [
+        167,
+        157,
+        164
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Saber qué se usa y con qué datos",
+      "acciones": [
+        "Levantar un inventario de herramientas en uso, incluidas las gratuitas, con propósito, usuarios y datos que reciben.",
+        "Priorizar las que tratan datos de menores o influyen en calificaciones y revisar sus condiciones vigentes.",
+        "Observar tres clases con tecnología para identificar problemas pedagógicos antes de proponer soluciones."
+      ],
+      "entregable": "Inventario con riesgos y urgencias"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Pilotear una sola solución con límites",
+      "acciones": [
+        "Elegir un problema concreto, registrar línea de base y escribir qué resultado haría abandonar el piloto.",
+        "Preparar corpus, batería de pruebas y vía alternativa para quien no pueda o no quiera usar la herramienta.",
+        "Acompañar a dos docentes en la tarea rediseñada y registrar fallas, tiempos y reclamos."
+      ],
+      "entregable": "Protocolo de piloto y batería de pruebas"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Decidir y dejar gobernanza",
+      "acciones": [
+        "Comparar resultados, carga docente y exclusiones con la línea de base y recomendar ampliar, ajustar o retirar.",
+        "Redactar la política de uso con responsables, canal de reporte de incidentes y revisión semestral.",
+        "Explicar a estudiantes y familias qué se usa, con qué datos y cómo objetar una decisión."
+      ],
+      "entregable": "Informe de decisión y política de uso"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Respuestas verificadas contra la fuente",
+      "como_se_observa": "En cada versión se corre la batería y se revisa respuesta, cita y rechazo de preguntas fuera de alcance, con fallas clasificadas.",
+      "mal_uso": "Repetir siempre las mismas preguntas ya ajustadas y presentar el resultado como confiabilidad general."
+    },
+    {
+      "senal": "Aprendizaje sin la herramienta a la vista",
+      "como_se_observa": "Tarea equivalente resuelta sin asistencia, antes y después del piloto, idealmente frente a un grupo que trabajó de otra forma.",
+      "mal_uso": "Evaluar el producto hecho con asistencia y atribuir su calidad al aprendizaje del estudiante."
+    },
+    {
+      "senal": "Herramientas en uso con revisión de datos",
+      "como_se_observa": "Cruce entre el inventario actualizado y las fichas aprobadas, incluyendo usos informales detectados mediante consulta sin sanción.",
+      "mal_uso": "Sancionar a quien declara un uso, con lo que el inventario se vacía y mejora la cifra."
+    },
+    {
+      "senal": "Incidentes e impugnaciones resueltos",
+      "como_se_observa": "Registro con fecha de reporte, afectados, corrección aplicada, respuesta a la persona y cambio preventivo posterior.",
+      "mal_uso": "Celebrar que no hay reportes cuando nadie sabe dónde ni cómo presentarlos."
+    }
+  ],
+  "limites": [
+    "No interpreta por sí solo la normativa de protección de datos ni los contratos; prepara los hechos técnicos y deriva la calificación al área jurídica o responsable de datos.",
+    "No administra la ciberseguridad ni responde técnicamente una filtración; avisa de inmediato al equipo informático y a la dirección, y preserva los registros disponibles.",
+    "No decide sanciones por uso indebido de IA ni certifica autoría; asesora sobre los límites técnicos y la resolución sigue el reglamento con debido proceso.",
+    "No impone cómo enseñar cada asignatura; si la discusión es didáctica o curricular, la conduce el equipo técnico-pedagógico y los docentes del área."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Inventariar y verificar usos",
+      "hito": "Ficha de datos aplicada a herramientas en uso"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Pilotear y gobernar adopciones",
+      "hito": "Decisión de ampliar o retirar con evidencia"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Orientar la estrategia institucional",
+      "hito": "Política evaluada y auditorías periódicas"
+    }
+  ]
+}

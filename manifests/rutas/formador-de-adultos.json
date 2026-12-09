@@ -1,0 +1,166 @@
+{
+  "competencias": [
+    {
+      "nombre": "Filtrar la solicitud de capacitación",
+      "inicial": "Recibe el temario que pide la jefatura y lo convierte en sesiones; pregunta cuántas horas y cuántas personas, pero no qué tarea del puesto está fallando ni desde cuándo.",
+      "autonomo": "Reformula el pedido como una brecha de desempeño, contrasta con observación o registros del trabajo y recomienda capacitar, cambiar el proceso o ambas cosas, con las causas descartadas por escrito.",
+      "evidencia": "Informe breve de necesidades que separa no saber, no poder y no querer, con la recomendación firmada.",
+      "clases": [
+        89,
+        96
+      ]
+    },
+    {
+      "nombre": "Usar y confrontar la experiencia previa",
+      "inicial": "Abre con una ronda de presentaciones y experiencias que luego no usa; cuando un participante veterano objeta, defiende la teoría o cambia de tema para no perder el ritmo.",
+      "autonomo": "Activa la experiencia con un caso del propio rubro, reconoce lo que funciona, muestra la condición en que el método habitual falla y recién entonces ofrece la alternativa para practicarla.",
+      "evidencia": "Instrumento de activación con las respuestas esperadas y qué hará el formador ante cada una.",
+      "clases": [
+        86,
+        94,
+        85
+      ]
+    },
+    {
+      "nombre": "Elegir formato según el tipo de objetivo",
+      "inicial": "Decide cápsulas, taller o curso en línea según lo que la empresa ya tiene contratado, y declara el mismo objetivo para formatos que permiten practicar cosas muy distintas.",
+      "autonomo": "Asigna formato breve a recordatorios y procedimientos acotados, sesiones extensas a decisiones complejas, y planifica práctica espaciada con verificación dentro de la jornada que el participante realmente tiene.",
+      "evidencia": "Matriz de objetivos, formato elegido, práctica prevista y verificación, con la razón de cada elección.",
+      "clases": [
+        91,
+        128,
+        90
+      ]
+    },
+    {
+      "nombre": "Sostener la permanencia del participante",
+      "inicial": "Revisa la asistencia al terminar el programa y explica las bajas por falta de interés; envía el mismo recordatorio masivo a quienes se atrasaron y a quienes nunca entraron.",
+      "autonomo": "Acuerda metas y plazos al inicio, detecta el rezago en las primeras semanas, contacta con una vía concreta de reincorporación y distingue las bajas por turnos, acceso o diseño.",
+      "evidencia": "Registro de alertas de rezago con fecha de contacto, causa declarada, vía ofrecida y resultado.",
+      "clases": [
+        87,
+        88
+      ]
+    },
+    {
+      "nombre": "Demostrar cambio en el puesto",
+      "inicial": "Aplica una encuesta de satisfacción y una prueba al cierre, y presenta el promedio de ambas como resultado del programa ante la jefatura que lo encargó.",
+      "autonomo": "Pacta antes qué conducta se observará, quién la mirará y en qué plazo, mide un punto de partida y declara qué parte del cambio no puede atribuirse a la formación.",
+      "evidencia": "Plan de evaluación con línea de base, pauta de observación en el puesto y límites de atribución.",
+      "clases": [
+        95,
+        89
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "La inducción que no baja los errores de despacho",
+      "situacion": "En una bodega ficticia, los errores de despacho suben cada vez que entra personal nuevo. La jefatura pide repetir la inducción de ocho horas, ahora con prueba final. Al recorrer el turno ves que las etiquetas de dos pasillos se confunden, que el lector de códigos falla a ratos y que quien acompaña a los nuevos cambia cada día, según quién esté disponible.",
+      "decision": "Decidir qué parte es formación y qué parte es proceso o equipo. Necesitas el registro de errores por pasillo, turno y antigüedad, observar a dos personas expertas y dos nuevas, y saber quién puede corregir etiquetas y lectores.",
+      "error_frecuente": "Rediseñar la inducción con más dinámicas porque es lo que se pidió. El curso puede salir mejor evaluado y los errores seguirán donde las etiquetas y el equipo los producen.",
+      "clases": [
+        89,
+        96
+      ]
+    },
+    {
+      "titulo": "El soldador con veinte años que rechaza el procedimiento nuevo",
+      "situacion": "En un taller ficticio de estructuras, la empresa cambia el procedimiento de preparación de una unión. El maestro más respetado dice delante del grupo que su forma nunca le ha fallado y que el cambio es papeleo. Tres ayudantes lo miran antes de decidir si practican. Tienes dos sesiones, acceso al taller y registros de piezas devueltas de los últimos meses.",
+      "decision": "Decidir cómo abordar la objeción sin desautorizarlo ni ceder el estándar. Revisa las piezas devueltas, las condiciones en que su método sí funciona, la razón técnica del cambio y quién en la empresa puede autorizar excepciones.",
+      "error_frecuente": "Responder que el procedimiento es obligatorio y seguir con la presentación. Obtienes cumplimiento mientras alguien mira, y el grupo aprende que la experiencia no se discute: se esconde.",
+      "clases": [
+        86,
+        94
+      ]
+    },
+    {
+      "titulo": "Las cápsulas que todos abren y nadie aplica",
+      "situacion": "Una cadena ficticia de farmacias reemplazó su taller de atención de reclamos por cápsulas de cuatro minutos en el celular. La plataforma muestra casi todas las cápsulas abiertas. Las jefaturas de local dicen que ante un cliente molesto el personal sigue derivando de inmediato. Te piden producir diez cápsulas más antes de fin de mes. Nadie ha revisado qué contestó el personal en las preguntas.",
+      "decision": "Decidir si el objetivo cabe en formato breve. Pide ver reclamos reales anonimizados, comprobar qué sabe decidir el personal frente a un caso, averiguar si tiene autorización para resolver y cuánto tiempo de práctica daría la empresa.",
+      "error_frecuente": "Producir las diez cápsulas porque la tasa de apertura es alta. Abrir un video no equivale a practicar una conversación difícil, y quizá nadie esté autorizado a resolver el reclamo.",
+      "clases": [
+        91,
+        95,
+        89
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Entender el puesto antes del curso",
+      "acciones": [
+        "Acompañar tres turnos o jornadas del puesto objetivo y registrar tareas, errores frecuentes y restricciones que ningún temario menciona.",
+        "Entrevistar a jefaturas y participantes por separado sobre qué debería hacerse distinto y qué hoy lo impide.",
+        "Revisar los programas anteriores y anotar qué se midió, qué se reportó y qué quedó sin evidencia."
+      ],
+      "entregable": "Mapa de desempeño y causas del puesto elegido"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Pilotear con un grupo pequeño",
+      "acciones": [
+        "Diseñar dos sesiones desde la tarea crítica, con casos del propio lugar y práctica con retroalimentación inmediata.",
+        "Acordar con la jefatura una conducta observable, el momento de aplicarla y la persona que acompañará.",
+        "Aplicar el piloto, anotar objeciones y atrasos, y ajustar el guion antes de la segunda edición."
+      ],
+      "entregable": "Guion piloto y acuerdo de transferencia firmado"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Verificar en el puesto y traspasar",
+      "acciones": [
+        "Observar la conducta acordada en el trabajo y compararla con el punto de partida registrado antes del piloto.",
+        "Entregar el guion a otra persona para que dicte una sesión y anotar dónde necesitó explicaciones.",
+        "Presentar resultados a quien encargó el programa, separando aprendizaje, aplicación y condiciones que no se cumplieron."
+      ],
+      "entregable": "Informe de piloto y guion ejecutable por terceros"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Aplicación de la conducta acordada en el puesto",
+      "como_se_observa": "Un observador designado revisa la tarea semanas después con la pauta pactada y la compara con la observación previa al programa.",
+      "mal_uso": "Observar solo a voluntarios o avisar el día, y presentar esa actuación como práctica habitual del equipo."
+    },
+    {
+      "senal": "Participantes con oportunidad real de aplicar",
+      "como_se_observa": "Se pregunta y verifica cuántos tuvieron la tarea, las herramientas y la autorización dentro del plazo acordado tras la formación.",
+      "mal_uso": "Omitir a quienes no tuvieron oportunidad para que suba la proporción de transferencia reportada."
+    },
+    {
+      "senal": "Rezago detectado y recuperado a tiempo",
+      "como_se_observa": "Registro semanal de atrasados, días hasta el primer contacto y cuántos retoman la actividad con la vía de reincorporación ofrecida.",
+      "mal_uso": "Bajar la exigencia o marcar actividades como cumplidas para que la finalización parezca sostenida."
+    },
+    {
+      "senal": "Ejecución fiel por otro formador",
+      "como_se_observa": "Otra persona dicta con el guion; se registran pasos omitidos, improvisaciones necesarias y diferencias en el desempeño de los participantes.",
+      "mal_uso": "Convertir el guion en libreto rígido y sancionar adaptaciones que respondían a un contexto distinto."
+    }
+  ],
+  "limites": [
+    "No decide la dotación, los incentivos ni el rediseño de procesos; cuando la causa está allí, entrega la evidencia a la jefatura de operaciones o de personas.",
+    "No evalúa el desempeño individual para fines de desvinculación o ascenso; si le piden los resultados con ese uso, deriva a recursos humanos y aclara el acuerdo inicial.",
+    "No certifica competencias ocupacionales por su cuenta; quien necesite reconocimiento formal de lo aprendido en el trabajo debe ser orientado a ChileValora o a un centro habilitado.",
+    "No resuelve problemas de salud mental, acoso ni conflictos laborales que aparezcan en sesión; contiene, respeta la confidencialidad y deriva al canal interno o profesional correspondiente."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Dictar con práctica y escuchar",
+      "hito": "Sesión ajena ejecutada con práctica y retroalimentación"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Diagnosticar y asegurar transferencia",
+      "hito": "Programa con conducta observada en el puesto"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Decidir inversión y formar relatores",
+      "hito": "Criterios de diagnóstico adoptados por la organización"
+    }
+  ]
+}

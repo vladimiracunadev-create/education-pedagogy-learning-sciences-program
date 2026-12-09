@@ -1,0 +1,169 @@
+{
+  "competencias": [
+    {
+      "nombre": "Diagnosticar trayectoria y saberes",
+      "inicial": "Matricula con el último certificado como único dato, supone el nivel de lectura y cálculo, y descubre las condiciones de vida cuando la persona ya dejó de asistir.",
+      "autonomo": "Reconstruye la trayectoria con reserva, comprueba componentes de lectura y numeracidad sin exponer, identifica las condiciones todavía activas y ajusta las primeras semanas a lo hallado.",
+      "evidencia": "Perfil de entrada con trayectoria, desempeño por componente, condiciones activas y plan de las primeras seis semanas.",
+      "clases": [
+        302,
+        305,
+        306
+      ]
+    },
+    {
+      "nombre": "Planificar por módulos con reenganche",
+      "inicial": "Comprime el programa diurno, encadena clases que obligan a haber asistido a todas las anteriores y cierra cada módulo sin volver a usar lo aprendido.",
+      "autonomo": "Define núcleos por módulo, diseña puntos de reingreso, vuelve a usar aprendizajes entre módulos y declara por escrito qué se deja fuera según las horas efectivas disponibles.",
+      "evidencia": "Mapa anual de módulos con núcleos, evidencias, puntos de reenganche y relaciones entre unidades.",
+      "clases": [
+        308,
+        116,
+        114
+      ]
+    },
+    {
+      "nombre": "Enseñar desde situaciones de la vida adulta",
+      "inicial": "Usa material escolar pensado para niños o ejemplos laborales como simple adorno, y avanza por contenidos sin pasar de la situación conocida a la representación general.",
+      "autonomo": "Parte de un uso real, contrasta el saber de oficio con la formalización, practica con apoyo decreciente y verifica transferencia a un caso no visto.",
+      "evidencia": "Secuencia de tres sesiones que va de una situación real a su generalización y transferencia comprobada.",
+      "clases": [
+        305,
+        306,
+        86
+      ]
+    },
+    {
+      "nombre": "Evaluar y reconocer aprendizajes",
+      "inicial": "Promedia solo pruebas escritas, castiga la inasistencia dentro de la nota y trata los años de oficio como si bastaran o como si no contaran.",
+      "autonomo": "Compara evidencias variadas con objetivos explícitos, separa el aprendizaje de la asistencia, aplica las excepciones reglamentarias con criterios escritos e informa con claridad los efectos de cada certificación.",
+      "evidencia": "Expediente por estudiante con evidencias, juicio por objetivo, brechas, plan para cubrirlas y regla aplicada.",
+      "clases": [
+        307,
+        309,
+        301
+      ]
+    },
+    {
+      "nombre": "Sostener la continuidad",
+      "inicial": "Insiste en la asistencia con la misma exhortación general para todos, o simplemente deja de preguntar, y atribuye cada ausencia a falta de compromiso personal.",
+      "autonomo": "Acuerda canales de contacto y tiempos reales, ajusta entregas sin rebajar objetivos, recibe sin reproche a quien vuelve y deriva con consentimiento lo que excede lo escolar.",
+      "evidencia": "Acuerdo de continuidad con tiempos, ajustes, entregas mínimas, contacto consentido y fecha de revisión.",
+      "clases": [
+        303,
+        304,
+        88
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El estudiante que siempre olvida los lentes",
+      "situacion": "Don Héctor, de cincuenta y cuatro años, trabaja en bodega y cursa el primer nivel de educación media. Calcula inventarios de memoria con precisión, pero cada vez que hay que leer una guía dice haber olvidado los lentes o pide a un compañero que la resuma. Faltó a la última prueba escrita y comenta que quizá esto no es para él.",
+      "decision": "Decidir cómo comprobar qué componentes de la lectura domina sin exponerlo, qué apoyos ofrecer desde ahora y si corresponde sugerir una revisión visual o evaluación especializada. Importa tanto conservar su asistencia como cuidar su dignidad ante el grupo.",
+      "error_frecuente": "Pedirle que lea en voz alta para diagnosticar, o eximirlo de leer para que no se incomode. Lo primero puede expulsarlo; lo segundo le niega aprender.",
+      "clases": [
+        305,
+        303,
+        98
+      ]
+    },
+    {
+      "titulo": "Notas suficientes, asistencia que no alcanza",
+      "situacion": "Yasna, de veintiséis años, cuida a su madre y trabaja por turnos. Termina el año y cierra su nivel de enseñanza media con evidencias sólidas en la mayoría de los objetivos, pero con una asistencia inferior al mínimo reglamentario. En el consejo, un colega sostiene que debe repetir por equidad con los demás y otro propone ajustar el registro para que pase.",
+      "decision": "Decidir qué permite el reglamento vigente, quién puede autorizar la promoción por causa justificada, qué respaldo exige y qué objetivos faltan por evidenciar. También conviene revisar si la regla se está aplicando igual en otros casos.",
+      "error_frecuente": "Alterar la asistencia o resolver por compasión. Falsea un registro oficial y vuelve la excepción un favor, cuando existe una vía que se puede fundar por escrito.",
+      "clases": [
+        309,
+        304
+      ]
+    },
+    {
+      "titulo": "El módulo que se corta con cada traslado",
+      "situacion": "En un centro educativo dentro de un recinto penitenciario, tu curso de seis semanas pierde sesiones por allanamientos, audiencias y traslados. Ingresan nuevos estudiantes a mitad del módulo y otros salen sin aviso previo. No está permitido usar internet ni dejar ciertos materiales en las celdas, y el proyecto grupal que diseñaste con entusiasmo al comienzo nunca llega a cerrarse.",
+      "decision": "Decidir qué núcleo debe lograrse en cada sesión, qué evidencia viaja con la persona y cómo coordinar la continuidad al egreso o traslado. Requiere conocer las restricciones de seguridad, la asistencia efectiva y la ruta de certificación.",
+      "error_frecuente": "Mantener la planificación original y culpar a las interrupciones, o rebajar todo a fichas de relleno. Ambas ignoran que la restricción debe entrar al diseño.",
+      "clases": [
+        310,
+        308
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Conocer al grupo y las reglas",
+      "acciones": [
+        "Aplica un diagnóstico breve de lectura y numeracidad, oral cuando haga falta, explicando para qué se usará.",
+        "Registra para qué quiere certificar cada persona, sus horarios reales y las condiciones que podrían interrumpir.",
+        "Lee las bases de tu nivel, el reglamento de evaluación vigente y las normas de la institución anfitriona."
+      ],
+      "entregable": "Perfil de grupo con trayectorias y reglas aplicables"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Rediseñar un módulo",
+      "acciones": [
+        "Elige los aprendizajes nucleares del módulo siguiente y declara por escrito qué quedará fuera.",
+        "Diseña sesiones que puedan seguirse tras una ausencia y una ficha de reenganche para cada dos clases.",
+        "Acuerda con quienes trabajan o cuidan entregas mínimas, contacto consentido y fecha para revisar el acuerdo."
+      ],
+      "entregable": "Módulo con puntos de reingreso y acuerdos"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Evaluar y ajustar con evidencia",
+      "acciones": [
+        "Reúne al menos dos evidencias distintas por objetivo nuclear y devuélvelas con indicaciones para mejorar.",
+        "Analiza quién asistió, quién se reenganchó y quién no volvió, preguntando causas en vez de suponerlas.",
+        "Comparte con el equipo qué cambio mantendrás, qué apoyo falta y qué situaciones requieren derivación."
+      ],
+      "entregable": "Informe de módulo con permanencia y logro"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Reingreso tras una ausencia",
+      "como_se_observa": "De quienes faltan dos o más sesiones seguidas, cuántos regresan antes de terminar el módulo y logran su núcleo, con la causa informada.",
+      "mal_uso": "Dar de baja a quienes se ausentan para que no aparezcan, o llamarlos de forma insistente hasta incomodarlos."
+    },
+    {
+      "senal": "Objetivos nucleares logrados por persona",
+      "como_se_observa": "Registro de evidencias por objetivo y estudiante, comparado con el diagnóstico de entrada, distinguiendo lo logrado, lo pendiente y lo no evaluado.",
+      "mal_uso": "Rebajar el objetivo o aceptar tareas copiadas para elevar la aprobación y presentar certificación como aprendizaje."
+    },
+    {
+      "senal": "Permanencia entre inicio y cierre del nivel",
+      "como_se_observa": "Matrícula inicial frente a quienes terminan, desagregada por edad, situación laboral y cuidado, con motivos de salida registrados.",
+      "mal_uso": "Rechazar en la matrícula a quienes parecen de alto riesgo para exhibir una mejor tasa de permanencia."
+    },
+    {
+      "senal": "Continuidad después de certificar",
+      "como_se_observa": "Contacto acordado meses después para saber si la persona usó la certificación para estudiar, trabajar u otro propósito que declaró.",
+      "mal_uso": "Contar solo a quienes siguieron estudios superiores y tratar como fracaso metas laborales o personales legítimas."
+    }
+  ],
+  "limites": [
+    "No evalúa ni trata problemas de visión, salud mental o dificultades específicas: ofrece apoyos de aula y orienta hacia el profesional o servicio de salud que corresponde.",
+    "No gestiona causas judiciales, beneficios ni traslados de estudiantes privados de libertad, ni consulta sus antecedentes sin necesidad: remite a las áreas competentes del recinto.",
+    "No indica reposo, tratamiento ni exigencia física en aula hospitalaria o domicilio: el equipo de salud fija condiciones y la escuela ajusta dentro de ellas.",
+    "No promete efectos de un certificado ni resuelve convalidaciones por su cuenta: deriva las consultas a la unidad técnico-pedagógica o a la secretaría ministerial competente."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Diagnóstico y reenganche",
+      "hito": "Primer módulo con puertas de reingreso aplicado"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Currículo modular y evidencia",
+      "hito": "Expedientes y mapa anual usados por el curso"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Permanencia como diseño de equipo",
+      "hito": "Jornada con seguimiento de trayectorias instalado"
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "descripcion": "Única fuente de las rutas por rol: de aquí salen la tabla del README, el índice de rutas y el resumen de cada guía.",
+  "rutas": {
+    "docente-educacion-basica": {
+      "enlace": "🍎 **[Docente de educación básica](rutas/docente-educacion-basica.md)**",
+      "artefacto": "Unidad con diagnóstico por componente",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, aprendizaje y desarrollo",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            4
+          ],
+          "texto": "Educación básica",
+          "motivo": "El núcleo del rol: lectura, escritura, matemática, ciencias y evaluación formativa."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión y educación especial",
+          "motivo": "Tu curso tiene barreras que no ves hasta que las buscas."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "texto": "Currículum, didáctica, evaluación y gestión de aula"
+        },
+        {
+          "partes": [
+            13
+          ],
+          "texto": "Tecnología e IA educativa",
+          "motivo": "Para decidir con criterio y no por novedad."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        18,
+        19,
+        20,
+        21,
+        27,
+        26
+      ]
+    },
+    "docente-educacion-media": {
+      "enlace": "🧭 **[Docente de educación media](rutas/docente-educacion-media.md)**",
+      "artefacto": "Protocolo de autoridad y evaluación auténtica",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            5
+          ],
+          "texto": "Educación media y adolescencia",
+          "motivo": "El núcleo del rol."
+        },
+        {
+          "partes": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "texto": "Núcleo profesional docente"
+        },
+        {
+          "partes": [
+            13
+          ],
+          "texto": "Tecnología e IA educativa",
+          "motivo": "Incluye qué hacer con la IA en tus evaluaciones."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        19,
+        21,
+        23,
+        22,
+        27,
+        25,
+        26
+      ]
+    },
+    "educadora-de-parvulos": {
+      "enlace": "🧸 **[Educador/a de párvulos](rutas/educadora-de-parvulos.md)**",
+      "artefacto": "Experiencia con documentación pedagógica",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, con foco en desarrollo temprano",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            3
+          ],
+          "texto": "Educación parvularia",
+          "motivo": "El núcleo del rol, de los principios a la documentación."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión y educación especial",
+          "motivo": "Detección temprana y apoyos sin etiquetar."
+        },
+        {
+          "partes": [
+            9,
+            11
+          ],
+          "texto": "Diseño curricular y evaluación"
+        },
+        {
+          "partes": [
+            12
+          ],
+          "texto": "Gestión del aula y convivencia",
+          "motivo": "Con foco en protocolos y derivación responsable."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        18,
+        22,
+        20,
+        23,
+        27,
+        26
+      ]
+    },
+    "docente-tecnico-profesional": {
+      "enlace": "🔧 **[Docente técnico-profesional](rutas/docente-tecnico-profesional.md)**",
+      "artefacto": "Módulo TP con rúbricas calibradas",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            6
+          ],
+          "texto": "Educación técnico-profesional",
+          "motivo": "El núcleo del rol, de las competencias a la empleabilidad."
+        },
+        {
+          "partes": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "texto": "Núcleo profesional docente"
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            7
+          ],
+          "texto": "si formas a trabajadores adultos"
+        }
+      ],
+      "especializacion": [
+        19,
+        20,
+        21,
+        24,
+        25,
+        26
+      ]
+    },
+    "educador-diferencial": {
+      "enlace": "♿ **[Educador/a diferencial](rutas/educador-diferencial.md)**",
+      "artefacto": "Mapa de barreras y plan de apoyo vivo",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, con foco en diferencias individuales",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión y educación especial",
+          "motivo": "El núcleo completo del rol."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11
+          ],
+          "texto": "Currículum, didáctica y evaluación"
+        },
+        {
+          "partes": [
+            12
+          ],
+          "texto": "Gestión del aula y convivencia",
+          "motivo": "Conducta que es dificultad de regulación y no desafío."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        20,
+        18,
+        22,
+        23,
+        25,
+        26
+      ]
+    },
+    "jefe-utp": {
+      "enlace": "📋 **[Jefatura técnico-pedagógica](rutas/jefe-utp.md)**",
+      "artefacto": "Mapa curricular auditado y observación acordada",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11
+          ],
+          "texto": "Currículum, didáctica y evaluación"
+        },
+        {
+          "partes": [
+            15
+          ],
+          "texto": "Gestión y liderazgo educativo",
+          "motivo": "Observación, retroalimentación, comunidades y ciclos de mejora."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión, para auditar la equidad real",
+          "motivo": "Para auditar equidad real y no declarada."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        18,
+        19,
+        24,
+        21,
+        26,
+        27
+      ]
+    },
+    "director-escolar": {
+      "enlace": "🏫 **[Dirección escolar](rutas/director-escolar.md)**",
+      "artefacto": "Plan de mejora con indicadores desagregados",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            15
+          ],
+          "texto": "Gestión y liderazgo educativo",
+          "motivo": "El núcleo del cargo."
+        },
+        {
+          "partes": [
+            12
+          ],
+          "texto": "Convivencia, protocolos y crisis",
+          "motivo": "Protocolos, debido proceso y derivación responsable."
+        },
+        {
+          "partes": [
+            8,
+            11
+          ],
+          "texto": "Inclusión e indicadores de evaluación"
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Investigación, para decidir con datos",
+          "motivo": "Para decidir con datos y no con impresiones."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        21,
+        23,
+        24,
+        22,
+        26,
+        27,
+        25
+      ]
+    },
+    "formador-de-adultos": {
+      "enlace": "👷 **[Formador de adultos](rutas/formador-de-adultos.md)**",
+      "artefacto": "Programa ejecutable por otro formador",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            7
+          ],
+          "texto": "Educación de adultos y andragogía",
+          "motivo": "El núcleo del rol."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11
+          ],
+          "texto": "Diseño, didáctica y evaluación"
+        },
+        {
+          "partes": [
+            13
+          ],
+          "texto": "Tecnología, IA y formación en línea",
+          "motivo": "Formatos en línea, microaprendizaje y sus límites reales."
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            15
+          ],
+          "texto": "si diriges un área de formación",
+          "motivo": "Si diriges un área de formación."
+        }
+      ],
+      "especializacion": [
+        19,
+        22,
+        20,
+        23,
+        25,
+        27
+      ]
+    },
+    "docente-universitario": {
+      "enlace": "🎓 **[Docente universitario](rutas/docente-universitario.md)**",
+      "artefacto": "Syllabus con carga calculada y cátedra activa",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            14
+          ],
+          "texto": "Docencia universitaria",
+          "motivo": "El núcleo del rol, del syllabus a la dirección de tesis."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11
+          ],
+          "texto": "Currículum, didáctica y evaluación"
+        },
+        {
+          "partes": [
+            13
+          ],
+          "texto": "Tecnología e IA educativa",
+          "motivo": "Para decidir qué tecnología entra y con qué resguardo."
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Investigación, para la SoTL y la dirección de tesis"
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        19,
+        24,
+        23,
+        20,
+        26,
+        27
+      ]
+    },
+    "disenador-instruccional": {
+      "enlace": "🧩 **[Diseñador instruccional](rutas/disenador-instruccional.md)**",
+      "artefacto": "Matriz de alineamiento y paquete para LMS",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos y ciencias del aprendizaje",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            9
+          ],
+          "texto": "Diseño curricular",
+          "motivo": "Diseño inverso, resultados verificables y mapas curriculares."
+        },
+        {
+          "partes": [
+            10
+          ],
+          "texto": "Didáctica avanzada",
+          "motivo": "Explicación, ejemplos, modelamiento y práctica."
+        },
+        {
+          "partes": [
+            11
+          ],
+          "texto": "Evaluación",
+          "motivo": "Para que tus instrumentos midan lo que dicen medir."
+        },
+        {
+          "partes": [
+            7,
+            13
+          ],
+          "texto": "Adultos y tecnología"
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión, para diseñar sin barreras",
+          "motivo": "Para eliminar barreras desde el diseño."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        19,
+        18,
+        20,
+        22,
+        25,
+        27
+      ]
+    },
+    "especialista-evaluacion": {
+      "enlace": "📊 **[Especialista en evaluación](rutas/especialista-evaluacion.md)**",
+      "artefacto": "Argumento de validez con análisis de ítems",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            11
+          ],
+          "texto": "Evaluación y psicometría",
+          "motivo": "El núcleo completo del rol."
+        },
+        {
+          "partes": [
+            9
+          ],
+          "texto": "Diseño curricular y alineamiento",
+          "motivo": "Sin alineamiento no hay validez posible."
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Investigación, muestreo y estadística",
+          "motivo": "Muestreo, estadística y límites de la inferencia."
+        },
+        {
+          "partes": [
+            17
+          ],
+          "texto": "Modelos avanzados y síntesis",
+          "motivo": "Modelos multinivel y síntesis de evidencia."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión, para auditar sesgos y accesibilidad",
+          "motivo": "Adecuar sin invalidar la inferencia."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        18,
+        24,
+        20,
+        21,
+        26
+      ]
+    },
+    "especialista-ia-educativa": {
+      "enlace": "🤖 **[Especialista en IA educativa](rutas/especialista-ia-educativa.md)**",
+      "artefacto": "Tutor documentado con resguardo de datos",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            13
+          ],
+          "texto": "Tecnología e IA educativa",
+          "motivo": "El núcleo completo del rol."
+        },
+        {
+          "partes": [
+            9,
+            10,
+            11
+          ],
+          "texto": "Diseño, didáctica y evaluación"
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Investigación, para evaluar lo que se adopta",
+          "motivo": "Para evaluar lo que adoptas en vez de creerle al proveedor."
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Inclusión, para que la tecnología no agregue barreras",
+          "motivo": "Accesibilidad y desempeño desigual de los sistemas por grupo."
+        }
+      ],
+      "opcionales": [],
+      "especializacion": [
+        19,
+        21,
+        23,
+        24,
+        27,
+        26
+      ]
+    },
+    "investigador-educativo": {
+      "enlace": "🔬 **[Investigador educativo](rutas/investigador-educativo.md)**",
+      "artefacto": "Investigación con ética y límites declarados",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos",
+          "motivo": "El cimiento común: qué es educar, cómo se aprende y cómo se desarrolla una persona."
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Investigación educativa",
+          "motivo": "El núcleo del rol, de la pregunta a la ética."
+        },
+        {
+          "partes": [
+            11
+          ],
+          "texto": "Evaluación y psicometría",
+          "motivo": "Sin validez de la medición no hay resultado interpretable."
+        },
+        {
+          "partes": [
+            17
+          ],
+          "texto": "Investigación doctoral",
+          "motivo": "Diseños avanzados, multinivel, síntesis, escritura y publicación."
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            9,
+            10
+          ],
+          "texto": "si investigas enseñanza"
+        }
+      ],
+      "especializacion": [
+        24,
+        18,
+        22,
+        21,
+        26,
+        25
+      ]
+    },
+    "formador-de-formadores": {
+      "enlace": "🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)**",
+      "artefacto": "Formación docente con cambio de práctica medido",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "texto": "El programa completo, en orden, con foco final en liderazgo (15) y formación docente (17)"
+        }
+      ],
+      "opcionales": [],
+      "especializacion": []
+    },
+    "orientador-escolar": {
+      "enlace": "🗺️ **[Orientación escolar](rutas/orientador-escolar.md)**",
+      "artefacto": "Plan de orientación con mapa de derivación y seguimiento",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, ciencias del aprendizaje y desarrollo humano"
+        },
+        {
+          "partes": [
+            5
+          ],
+          "texto": "Comprender identidad, motivación y cómo se construye una decisión vocacional informada"
+        },
+        {
+          "partes": [
+            23
+          ],
+          "texto": "Fijar qué corresponde a la escuela en salud mental y cuándo derivar"
+        },
+        {
+          "partes": [
+            21
+          ],
+          "texto": "Detectar ausentismo, desenganche y riesgo psicosocial antes de que terminen en retiro"
+        },
+        {
+          "partes": [
+            12
+          ],
+          "texto": "Trabajar con familias, actuar ante crisis y derivar con antecedentes suficientes"
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Reconocer barreras que estrechan las trayectorias de estudiantes con apoyos específicos"
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            4
+          ],
+          "texto": "si orientas en enseñanza básica y necesitas comprender la niñez media"
+        },
+        {
+          "partes": [
+            25
+          ],
+          "texto": "si acompañas procesos de reingreso o estudiantes de jornada de adultos"
+        }
+      ],
+      "especializacion": [
+        26,
+        22,
+        20,
+        27
+      ]
+    },
+    "coordinador-de-convivencia": {
+      "enlace": "🤝 **[Coordinación de convivencia](rutas/coordinador-de-convivencia.md)**",
+      "artefacto": "Plan de convivencia con protocolos e indicadores",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, ciencias del aprendizaje y desarrollo humano"
+        },
+        {
+          "partes": [
+            12
+          ],
+          "texto": "Dominar clima, normas y prevención antes de diseñar respuestas a conflictos"
+        },
+        {
+          "partes": [
+            21
+          ],
+          "texto": "Distinguir violencia, acoso y desregulación, e intervenir con la evidencia disponible"
+        },
+        {
+          "partes": [
+            23
+          ],
+          "texto": "Conducir crisis, reconocer los límites escolares y cuidar a quienes responden"
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Evitar que barreras o necesidades de apoyo se traten como faltas disciplinarias"
+        },
+        {
+          "partes": [
+            15
+          ],
+          "texto": "Convertir el plan de convivencia en mejora institucional con responsables e indicadores"
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            5
+          ],
+          "texto": "si tu establecimiento atiende enseñanza media y adolescentes"
+        },
+        {
+          "partes": [
+            4
+          ],
+          "texto": "si atiende enseñanza básica y niñez media"
+        }
+      ],
+      "especializacion": [
+        20,
+        27,
+        22,
+        26
+      ]
+    },
+    "docente-epja": {
+      "enlace": "🌙 **[Docente de jóvenes y adultos](rutas/docente-epja.md)**",
+      "artefacto": "Plan modular con diagnóstico y reenganche",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, ciencias del aprendizaje y desarrollo humano"
+        },
+        {
+          "partes": [
+            25
+          ],
+          "texto": "Conocer la modalidad, sus vías, trayectorias, certificación y contextos de encierro u hospital"
+        },
+        {
+          "partes": [
+            7
+          ],
+          "texto": "Usar la experiencia adulta como anclaje y comprender qué sostiene la participación"
+        },
+        {
+          "partes": [
+            8
+          ],
+          "texto": "Identificar barreras que acompañan a una persona desde su escolaridad anterior"
+        },
+        {
+          "partes": [
+            9
+          ],
+          "texto": "Priorizar aprendizajes nucleares y secuenciar módulos que se conecten entre sí"
+        },
+        {
+          "partes": [
+            10
+          ],
+          "texto": "Explicar y andamiar en grupos donde las edades y los saberes difieren"
+        },
+        {
+          "partes": [
+            11
+          ],
+          "texto": "Reunir evidencia suficiente para retroalimentar, promover y certificar con justicia"
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            18
+          ],
+          "texto": "si enseñas a leer o a nivelar lectura, adaptando sus ejemplos a personas adultas"
+        },
+        {
+          "partes": [
+            5
+          ],
+          "texto": "si tu curso reúne adolescentes o jóvenes recién salidos de la jornada diurna"
+        }
+      ],
+      "especializacion": [
+        22,
+        23,
+        21,
+        26
+      ]
+    },
+    "analista-de-politica-educativa": {
+      "enlace": "⚖️ **[Analista de política educativa](rutas/analista-de-politica-educativa.md)**",
+      "artefacto": "Informe de decisión con alternativas y seguimiento",
+      "pasos": [
+        {
+          "partes": [
+            0,
+            1,
+            2
+          ],
+          "texto": "Fundamentos, ciencias del aprendizaje y desarrollo humano"
+        },
+        {
+          "partes": [
+            26
+          ],
+          "texto": "Analizar implementación, gobernanza, financiamiento, incentivos y actores de una política"
+        },
+        {
+          "partes": [
+            16
+          ],
+          "texto": "Juzgar qué permite afirmar cada diseño, muestra y análisis estadístico"
+        },
+        {
+          "partes": [
+            24
+          ],
+          "texto": "Comparar sistemas identificando mecanismos y condiciones de transferencia, no fachadas"
+        },
+        {
+          "partes": [
+            11
+          ],
+          "texto": "Entender validez y confiabilidad de los puntajes antes de usarlos para decidir"
+        },
+        {
+          "partes": [
+            15
+          ],
+          "texto": "Prever cómo una norma se traduce en prácticas dentro de cada institución"
+        }
+      ],
+      "opcionales": [
+        {
+          "partes": [
+            17
+          ],
+          "texto": "si necesitas modelos multinivel, meta-análisis o revisiones sistemáticas"
+        },
+        {
+          "partes": [
+            9
+          ],
+          "texto": "si analizas reformas curriculares o estándares de aprendizaje"
+        }
+      ],
+      "especializacion": [
+        22,
+        25,
+        21,
+        18
+      ]
+    }
+  }
+}

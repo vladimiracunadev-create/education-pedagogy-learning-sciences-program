@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Progresión: Docente universitario</title>
+<desc>Inicial: Hacer visible el razonamiento; hito: Unidad con preguntas conceptuales y carga estimada; Consolidado: Rediseñar y supervisar con acuerdos; hito: Asignatura sostenible y tesistas con hitos; Referente: Investigar la docencia y orientar pares; hito: Estudio propio de aula revisado por pares</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="299" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Progresión: Docente universitario</text>
+<rect x="30" y="150" width="270" height="130" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="174" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Inicial</text>
+<text x="165" y="198" font-size="13" fill="#12233a" text-anchor="middle">Hacer visible el razonamiento</text>
+<text x="165" y="228" font-size="12" fill="#55657a" text-anchor="middle">Unidad con preguntas conceptuales y</text>
+<text x="165" y="243" font-size="12" fill="#55657a" text-anchor="middle">carga estimada</text>
+<rect x="315" y="105" width="270" height="175" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="450" y="129" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Consolidado</text>
+<text x="450" y="153" font-size="13" fill="#12233a" text-anchor="middle">Rediseñar y supervisar con</text>
+<text x="450" y="169" font-size="13" fill="#12233a" text-anchor="middle">acuerdos</text>
+<text x="450" y="199" font-size="12" fill="#55657a" text-anchor="middle">Asignatura sostenible y tesistas con</text>
+<text x="450" y="214" font-size="12" fill="#55657a" text-anchor="middle">hitos</text>
+<rect x="600" y="60" width="270" height="220" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="84" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Referente</text>
+<text x="735" y="108" font-size="13" fill="#12233a" text-anchor="middle">Investigar la docencia y orientar</text>
+<text x="735" y="124" font-size="13" fill="#12233a" text-anchor="middle">pares</text>
+<text x="735" y="154" font-size="12" fill="#55657a" text-anchor="middle">Estudio propio de aula revisado por</text>
+<text x="735" y="169" font-size="12" fill="#55657a" text-anchor="middle">pares</text>
+</svg>

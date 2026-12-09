@@ -7,6 +7,30 @@ Versionado semántico: `MAYOR.MENOR.PARCHE`.
 - **MENOR:** se agrega contenido o material de apoyo sin romper la estructura.
 - **PARCHE:** correcciones de contenido, fuentes, enlaces o generadores.
 
+## [3.1.0] — 2026-12-09
+
+Rutas por rol con una sola fuente, más profundidad y gráficos propios.
+
+### Añadido
+
+- Cuatro roles nuevos, para un total de 18: orientación escolar, coordinación de convivencia
+  educativa, docencia de personas jóvenes y adultas, y análisis de política educativa.
+- En cada guía: competencias observables, tres situaciones de ensayo, plan de 90 días, indicadores,
+  límites del rol y progresión, con tres gráficos SVG por rol y una matriz de roles y partes.
+- `manifests/rutas.json` y `manifests/rutas/`, de donde se generan la tabla del README, el índice
+  de rutas y las guías.
+
+### Cambiado
+
+- **Ley 21.809** de convivencia escolar (abril de 2026) en el marco chileno, la parte 12 y las rutas.
+
+### Corregido
+
+- La tabla de rutas del README declaraba mal las clases en 12 de 14 roles, y la tabla, el índice y
+  las guías listaban partes distintas.
+- Cifras obsoletas en documentación: etapas, partes, horas, pruebas, estados de evidencia y la
+  rúbrica maestra, que no coincidía con el sistema de evaluación.
+
 ## [3.0.0] — 2026-12-09
 
 Tres partes nuevas y diagramas en SVG. El programa pasa a **28 partes y 336 clases**.

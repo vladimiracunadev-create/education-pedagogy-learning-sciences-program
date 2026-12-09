@@ -12,9 +12,9 @@ integrador.
 |---|---|---|
 | Clase | evidencia de aprendizaje + criterios de logro | 336 veces |
 | Clase | tres preguntas de comprobación, sin mirar el material | 336 veces |
-| Parte | proyecto integrador (clase 12 de cada parte) | 18 veces |
-| Parte | evidencia mínima declarada en el README de la parte | 18 veces |
-| Etapa | revisión del portafolio con la rúbrica maestra | 5 veces |
+| Parte | proyecto integrador (clase 12 de cada parte) | 28 veces |
+| Parte | evidencia mínima declarada en el README de la parte | 28 veces |
+| Etapa | revisión del portafolio con la rúbrica maestra | 6 veces |
 
 ## 2. Rúbrica maestra
 
@@ -65,6 +65,7 @@ exige a la investigación y la parte 17 a la revisión entre pares.
 | 🟣 C — Núcleo profesional | currículo, secuencia didáctica, sistema de evaluación, aula accesible y plan de gestión |
 | 🟠 D — Superior y liderazgo | una asignatura universitaria y un plan de mejora institucional |
 | 🔴 E — Investigación | una investigación completa y una propuesta doctoral defendible |
+| 🟤 F — Especialización | el proyecto integrador de cada parte elegida, con sus límites declarados |
 
 ## 6. Cómo usar estos instrumentos para evaluar a otros
 

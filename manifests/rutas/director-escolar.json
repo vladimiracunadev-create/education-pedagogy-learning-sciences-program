@@ -1,0 +1,171 @@
+{
+  "competencias": [
+    {
+      "nombre": "Fijar y sostener prioridades",
+      "inicial": "Reúne en el plan institucional todas las demandas del sostenedor, del equipo y de las familias, y reacciona a cada urgencia como si fuera prioritaria.",
+      "autonomo": "Elige pocas metas a partir de un diagnóstico, asigna recursos y tiempo en consecuencia, declara lo que no se hará y defiende esas renuncias ante el sostenedor y la comunidad.",
+      "evidencia": "Plan con tres metas, línea base, presupuesto asociado, renuncias explícitas y actas de seguimiento trimestral.",
+      "clases": [
+        186,
+        189,
+        181
+      ]
+    },
+    {
+      "nombre": "Asignar recursos y cargas con equidad",
+      "inicial": "Repite la distribución de cursos y horas del año anterior, y entrega las tareas extraordinarias a quienes nunca dicen que no, sin revisar a quién perjudica.",
+      "autonomo": "Decide dotación, horarios y jefaturas según necesidades de los estudiantes, publica los criterios, revisa quién absorbe el trabajo invisible y justifica el uso de cada recurso adicional.",
+      "evidencia": "Matriz de asignación de cursos y horas con criterios publicados y revisión de carga por persona.",
+      "clases": [
+        191,
+        275,
+        285
+      ]
+    },
+    {
+      "nombre": "Conducir convivencia y crisis",
+      "inicial": "Resuelve los incidentes conversando en su oficina según su criterio, registra de memoria varios días después y descubre los vacíos del protocolo en plena emergencia.",
+      "autonomo": "Asegura protocolos conocidos y ensayados, protege primero a los afectados, separa roles de contención, indagación y decisión, comunica lo necesario y revisa cada caso para prevenir.",
+      "evidencia": "Expediente anonimizado con cronología, medidas de resguardo, comunicaciones, resolución fundada y revisión posterior.",
+      "clases": [
+        155,
+        257,
+        264
+      ]
+    },
+    {
+      "nombre": "Cuidar la sostenibilidad del equipo",
+      "inicial": "Responde al agotamiento con actividades de autocuidado y mensajes de ánimo, y reconoce la magnitud del problema cuando ya hay licencias, renuncias o conflictos abiertos.",
+      "autonomo": "Mide carga y clima, elimina tareas sin valor, planifica reemplazos e inducción, respalda a quien sufre agresiones y trata el desgaste como un asunto de organización del trabajo.",
+      "evidencia": "Diagnóstico de carga, lista de tareas eliminadas o simplificadas y seguimiento semestral de sus efectos.",
+      "clases": [
+        286,
+        287,
+        260
+      ]
+    },
+    {
+      "nombre": "Rendir cuentas sin distorsionar",
+      "inicial": "Informa promedios y actividades realizadas, y traslada al equipo cada cifra externa como exigencia, sin explicar qué mide ni qué margen de error tiene la medición.",
+      "autonomo": "Presenta resultados desagregados con sus límites, distingue consecuencias de cada medición, orienta cada consulta al organismo competente y evita prácticas que mejoran la cifra excluyendo estudiantes.",
+      "evidencia": "Informe anual a la comunidad con resultados desagregados, límites de interpretación y decisiones adoptadas.",
+      "clases": [
+        188,
+        315,
+        319
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Un video de agresión circula antes de las nueve",
+      "situacion": "Una apoderada llega con un video grabado en el baño donde tres estudiantes de 8.º básico golpean a otro. Ya circula en grupos de familias y un medio local llamó. El agredido asistió hoy a clases. Uno de los señalados es hijo de una asistente del establecimiento, y el coordinador de convivencia está con licencia desde ayer por una operación.",
+      "decision": "Decidir en las primeras horas cómo resguardar a los involucrados, quién reemplaza al encargado, qué se denuncia y comunica, y cómo apartar el conflicto de interés, con el protocolo y la asesoría jurídica que esté disponible.",
+      "error_frecuente": "Emitir de inmediato un comunicado que anuncia expulsiones para calmar. Prejuzga sin escuchar, expone a menores, compromete el debido proceso y desplaza el resguardo del agredido.",
+      "clases": [
+        155,
+        257,
+        191
+      ]
+    },
+    {
+      "titulo": "La mejora del promedio depende de quién rinde",
+      "situacion": "A dos semanas de una medición externa, un jefe de nivel sugiere avisar a ciertas familias que sus hijos pueden quedarse en casa. Los resultados del año anterior dejaron al establecimiento bajo revisión y la matrícula está cayendo. Varios docentes han suspendido artes y educación física para hacer ensayos, y el sostenedor pide mostrar avances antes de fin de año.",
+      "decision": "Decidir qué instrucción dar al equipo y qué informar al sostenedor, considerando la participación de todos, lo que la prueba permite inferir, el currículum que se está sacrificando y las consecuencias éticas de cada alternativa.",
+      "error_frecuente": "Mirar hacia otro lado porque la instrucción no quedó escrita. La responsabilidad sigue siendo directiva, se falsea el diagnóstico y los estudiantes con más dificultad aprenden que sobran.",
+      "clases": [
+        319,
+        191,
+        188
+      ]
+    },
+    {
+      "titulo": "Tres licencias y nadie para cubrir matemática",
+      "situacion": "En mayo hay tres docentes con licencia, entre ellos las dos de matemática de media. Los reemplazos internos recaen en las mismas cinco personas, que pierden sus horas de preparación. Un 3.º medio lleva cuatro semanas con guías sin retroalimentación. El presupuesto permite una contratación temporal, pero no han llegado postulantes idóneos tras dos semanas de aviso publicado en distintos medios.",
+      "decision": "Decidir cómo priorizar cursos y redistribuir carga por un plazo definido, con datos de horas perdidas, capacidades disponibles, condiciones contractuales, alternativas de apoyo externo y comunicación honesta a las familias de los cursos que resulten afectados.",
+      "error_frecuente": "Pedir un esfuerzo más a los de siempre sin fecha de término. Cubre la semana, consume la preparación del resto y aumenta el riesgo de nuevas licencias.",
+      "clases": [
+        285,
+        286,
+        321
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Escuchar y mapear riesgos",
+      "acciones": [
+        "Entrevistar a docentes, asistentes, estudiantes y familias sobre qué funciona y qué no debería cambiarse.",
+        "Verificar protocolos, plazos legales pendientes, casos abiertos y quién subroga cada función crítica ante ausencias.",
+        "Revisar presupuesto, dotación y convenios vigentes con el sostenedor antes de comprometer cualquier iniciativa."
+      ],
+      "entregable": "Mapa de riesgos y compromisos heredados"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Ordenar el equipo directivo",
+      "acciones": [
+        "Distribuir por escrito responsabilidades, atribuciones y suplencias entre quienes integran el equipo directivo.",
+        "Bloquear en agenda las visitas a salas y reuniones técnicas, definiendo quién atiende urgencias en esos horarios.",
+        "Analizar con el equipo resultados, asistencia y convivencia desagregados para proponer dos o tres prioridades."
+      ],
+      "entregable": "Matriz de roles y prioridades propuestas"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Acordar metas y primer seguimiento",
+      "acciones": [
+        "Validar las prioridades con la comunidad y asignarles horas, presupuesto, responsables e indicadores.",
+        "Ensayar un protocolo crítico con todo el personal y corregir los puntos donde la respuesta se detuvo.",
+        "Informar al sostenedor y a la comunidad qué se hará, qué se postergará y cuándo se revisará."
+      ],
+      "entregable": "Plan de mejora acordado y calendarizado"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Asistencia e inasistencia grave por grupo",
+      "como_se_observa": "Reporte mensual desagregado por curso y condición relevante, con nombres bajo resguardo y una acción registrada para cada caso crítico.",
+      "mal_uso": "Dar de baja o presionar el retiro de quienes faltan para mejorar la tasa del establecimiento."
+    },
+    {
+      "senal": "Permanencia y rotación del personal",
+      "como_se_observa": "Seguimiento semestral de salidas, licencias y vacantes por área, complementado con entrevistas de egreso conducidas con confidencialidad.",
+      "mal_uso": "Tratar las licencias como falta de compromiso individual y presionar a quienes están enfermos."
+    },
+    {
+      "senal": "Medidas disciplinarias según grupo de estudiantes",
+      "como_se_observa": "Registro de sanciones por tipo, curso, género y apoyos, para detectar grupos sancionados desproporcionadamente ante hechos similares.",
+      "mal_uso": "Reducir anotaciones sin registrar los hechos, ocultando conflictos que continúan sin respuesta."
+    },
+    {
+      "senal": "Horas de enseñanza efectivamente realizadas",
+      "como_se_observa": "Cruce de horario planificado con clases suspendidas, sin reemplazo o cubiertas sin la asignatura, consolidado por curso cada mes.",
+      "mal_uso": "Registrar como clase realizada cualquier cuidado del curso, aunque no haya existido enseñanza."
+    }
+  ],
+  "limites": [
+    "No investigas delitos ni determinas culpabilidad penal: resguardas, registras y denuncias ante la autoridad competente según la normativa y el protocolo, con asesoría jurídica cuando haga falta.",
+    "No evalúas salud mental ni calificas licencias médicas: facilita la derivación y respeta la confidencialidad; la revisión de reposos corresponde a los organismos y profesionales competentes.",
+    "Las decisiones de inversión, contratación o término que exceden tus atribuciones pertenecen al sostenedor: presenta antecedentes y recomendación por escrito sin comprometer lo que no puedes autorizar.",
+    "No sustituyes el criterio técnico de jefatura pedagógica ni de especialistas en cada caso: exige fundamentos, resuelve dentro de tu competencia y deja registro de las discrepancias."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Resguardo, escucha y orden",
+      "hito": "Protocolos operativos y roles directivos claros"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Pocas metas sostenidas en el tiempo",
+      "hito": "Recursos y agenda siguen las prioridades"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Liderazgo distribuido y de red",
+      "hito": "La mejora continúa sin depender de su persona"
+    }
+  ]
+}

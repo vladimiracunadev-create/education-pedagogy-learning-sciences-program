@@ -11,7 +11,7 @@ repositorio.
 |---|---:|
 | Partes del currículo | 28 |
 | Clases | 336 |
-| Palabras en las clases | 1.333.144 |
+| Palabras en las clases | 1.333.175 |
 | Conceptos con definición operacional | 1.344 |
 | Señales observables exigidas | 1.008 |
 | Obras distintas citadas en clase | 549 |
@@ -21,12 +21,12 @@ repositorio.
 | Evidencias de aprendizaje | 336 |
 | Proyectos integradores de parte | 28 |
 | Proyectos integradores mayores | 5 |
-| Guías de carrera por rol | 14 |
+| Guías de carrera por rol | 18 |
 | Documentos transversales | 20 |
 | Casos profesionales | 8 |
 | Laboratorios | 10 |
 | Plantillas de trabajo | 4 |
-| Pruebas estructurales | 53 |
+| Pruebas estructurales | 56 |
 
 ## Estándar de clase
 

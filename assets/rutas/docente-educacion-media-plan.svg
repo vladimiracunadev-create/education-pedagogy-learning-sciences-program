@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 481" width="900" height="481" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Docente de educación media</title>
+<desc>Días 1–30: Leer a los cursos y fijar reglas, entregable Diagnóstico por curso y reglas publicadas; Días 31–60: Mejorar explicación y discusión, entregable Unidad rediseñada con errores anticipados; Días 61–90: Evaluación defendible y seguimiento, entregable Evaluación calibrada y mapa de casos en riesgo</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="480" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Docente de educación media</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Leer a los cursos y fijar reglas</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Aplicar un diagnóstico breve de</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">prerrequisitos y concepciones</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">previas en cada curso antes de la</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">primera unidad.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Acordar por escrito pocas normas,</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">la escala de intervención y los</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">usos permitidos de herramientas</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">generativas.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Conocer nombre, intereses y</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">señales de riesgo de cada</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">estudiante, y registrar</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">inasistencias reiteradas junto a</text>
+<text x="52" y="356" font-size="12" fill="#12233a" text-anchor="start">jefatura.</text>
+<rect x="30" y="381" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">Diagnóstico por curso y reglas</text>
+<text x="165" y="418" font-size="12" fill="#12233a" text-anchor="middle">publicadas</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Mejorar explicación y discusión</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Documentar los tres errores</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">conceptuales más repetidos y</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">rediseñar su explicación con</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">ejemplos y contraejemplos.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Probar una discusión estructurada</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">en dos cursos y comparar quiénes</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">participan y con qué calidad de</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">argumento.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Pedir a un colega del departamento</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">que observe una clase con foco en</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">las preguntas formuladas.</text>
+<rect x="315" y="381" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">Unidad rediseñada con errores</text>
+<text x="450" y="418" font-size="12" fill="#12233a" text-anchor="middle">anticipados</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Evaluación defendible y</text>
+<text x="735" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">seguimiento</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Calibrar una rúbrica con trabajos</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">reales y ajustar los descriptores</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">donde dos correctores discrepan.</text>
+<circle cx="610" cy="207" r="3" fill="#2f6fc4"/>
+<text x="622" y="211" font-size="12" fill="#12233a" text-anchor="start">Incorporar evidencia de proceso o</text>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">defensa oral en la evaluación más</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">expuesta a copia o delegación.</text>
+<circle cx="610" cy="262" r="3" fill="#2f6fc4"/>
+<text x="622" y="266" font-size="12" fill="#12233a" text-anchor="start">Revisar los casos de desenganche</text>
+<text x="622" y="281" font-size="12" fill="#12233a" text-anchor="start">detectados y acordar con jefatura</text>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">qué apoyo continúa el semestre</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">siguiente.</text>
+<rect x="600" y="381" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">Evaluación calibrada y mapa de</text>
+<text x="735" y="418" font-size="12" fill="#12233a" text-anchor="middle">casos en riesgo</text>
+</svg>

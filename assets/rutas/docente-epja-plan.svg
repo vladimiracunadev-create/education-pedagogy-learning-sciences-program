@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Docente de jóvenes y adultos</title>
+<desc>Días 1–30: Conocer al grupo y las reglas, entregable Perfil de grupo con trayectorias y reglas aplicables; Días 31–60: Rediseñar un módulo, entregable Módulo con puntos de reingreso y acuerdos; Días 61–90: Evaluar y ajustar con evidencia, entregable Informe de módulo con permanencia y logro</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Docente de jóvenes y adultos</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Conocer al grupo y las reglas</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Aplica un diagnóstico breve de</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">lectura y numeracidad, oral cuando</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">haga falta, explicando para qué se</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">usará.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Registra para qué quiere</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">certificar cada persona, sus</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">horarios reales y las condiciones</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">que podrían interrumpir.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Lee las bases de tu nivel, el</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">reglamento de evaluación vigente y</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">las normas de la institución</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">anfitriona.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Perfil de grupo con trayectorias y</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">reglas aplicables</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Rediseñar un módulo</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Elige los aprendizajes nucleares</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">del módulo siguiente y declara por</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">escrito qué quedará fuera.</text>
+<circle cx="325" cy="207" r="3" fill="#2f6fc4"/>
+<text x="337" y="211" font-size="12" fill="#12233a" text-anchor="start">Diseña sesiones que puedan</text>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">seguirse tras una ausencia y una</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">ficha de reenganche para cada dos</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">clases.</text>
+<circle cx="325" cy="277" r="3" fill="#2f6fc4"/>
+<text x="337" y="281" font-size="12" fill="#12233a" text-anchor="start">Acuerda con quienes trabajan o</text>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">cuidan entregas mínimas, contacto</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">consentido y fecha para revisar el</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">acuerdo.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Módulo con puntos de reingreso y</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">acuerdos</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Evaluar y ajustar con evidencia</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Reúne al menos dos evidencias</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">distintas por objetivo nuclear y</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">devuélvelas con indicaciones para</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">mejorar.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Analiza quién asistió, quién se</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">reenganchó y quién no volvió,</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">preguntando causas en vez de</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">suponerlas.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Comparte con el equipo qué cambio</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">mantendrás, qué apoyo falta y qué</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">situaciones requieren derivación.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informe de módulo con permanencia</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">y logro</text>
+</svg>

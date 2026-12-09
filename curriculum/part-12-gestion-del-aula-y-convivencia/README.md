@@ -13,7 +13,7 @@ La investigación sobre gestión de aula converge en un hallazgo poco intuitivo:
 
 El segundo eje es la distinción entre norma, límite y sanción. Una norma se enseña como se enseña cualquier contenido: se explica, se modela, se practica y se corrige. Un límite se sostiene sin escalada emocional. Una sanción, cuando corresponde, debe ser proporcional, previsible y reparadora. Los establecimientos que confunden estos tres niveles terminan con reglamentos extensos y prácticas arbitrarias, que es la combinación que más deteriora el clima.
 
-En Chile la convivencia escolar está regulada: hay obligación de contar con reglamento interno, protocolos de actuación ante situaciones específicas, encargado de convivencia y procedimientos con debido proceso. Conocer ese marco no es burocracia defensiva: es lo que permite actuar rápido sin vulnerar derechos, y lo que protege tanto al estudiante como al docente cuando una situación se vuelve grave.
+En Chile la convivencia escolar está regulada: hay obligación de contar con reglamento interno, protocolos de actuación ante situaciones específicas, un equipo a cargo con una persona coordinadora y procedimientos con debido proceso. Conocer ese marco no es burocracia defensiva: es lo que permite actuar rápido sin vulnerar derechos, y lo que protege tanto al estudiante como al docente cuando una situación se vuelve grave.
 
 ## 🏫 Caso de la parte
 
@@ -75,7 +75,7 @@ Al terminar esta parte podrás:
 - **Kounin, J. (1970). *Discipline and Group Management in Classrooms*.** — origen del hallazgo sobre prevención y percepción simultánea del grupo; sigue siendo la mejor descripción del mecanismo. **Localizar:** [ISBN 9780030782107](https://openlibrary.org/isbn/9780030782107) · [ficha](../../docs/REGISTRO_DE_FUENTES.md#kounin-1970-discipline-and-group-management-in-classrooms)
 - **Evertson, C. & Emmer, E. *Classroom Management for Elementary/Secondary Teachers* (edición vigente).** — el manual operativo más completo: rutinas, transiciones y comienzo del año escolar. **Localizar:** [ficha](../../docs/REGISTRO_DE_FUENTES.md#evertson-emmer-classroom-management-for-elementary-secondary-teachers) — sin localizador verificado todavía.
 - **Mineduc / Superintendencia de Educación. *Política Nacional de Convivencia Educativa* y normativa sobre reglamentos internos (edición vigente).** — marco chileno vigente: obligaciones, protocolos y debido proceso. **Localizar:** [fuente oficial](https://convivenciaparaciudadania.mineduc.cl/) · [ficha](../../docs/REGISTRO_DE_FUENTES.md#mineduc-superintendencia-de-educacion-politica-nacional-de-convivencia-educativa)
-- **Ley 20.536 sobre violencia escolar y su normativa asociada (edición vigente).** — define responsabilidades del establecimiento; verifica su versión consolidada antes de aplicarla. **Localizar:** [fuente oficial](https://www.bcn.cl/leychile/navegar?idNorma=1030087) · [ficha](../../docs/REGISTRO_DE_FUENTES.md#ley-20-536-sobre-violencia-escolar)
+- **Biblioteca del Congreso Nacional de Chile. *Ley 21.809 sobre convivencia, buen trato y bienestar de las comunidades educativas* (edición vigente).** — define responsabilidades del establecimiento; verifica su versión consolidada antes de aplicarla. **Localizar:** [ficha](../../docs/REGISTRO_DE_FUENTES.md#biblioteca-del-congreso-nacional-de-chile-ley-21-809-sobre-convivencia-buen) — sin localizador verificado todavía.
 
 ## ✅ Evidencia mínima para dar la parte por cerrada
 

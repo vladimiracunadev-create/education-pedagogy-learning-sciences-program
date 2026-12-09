@@ -21,7 +21,7 @@ documento declara qué cumple el repositorio, cómo se verifica y qué queda pen
 
 ```bash
 python scripts/validar_encoding.py      # UTF-8 sin BOM ni mojibake
-python scripts/validar_estructura.py    # jerarquía de encabezados y enlaces internos
+python scripts/validar_estructura.py    # secciones obligatorias y enlaces internos
 python scripts/generar_sitio.py         # el sitio falla si hay enlaces rotos
 ```
 

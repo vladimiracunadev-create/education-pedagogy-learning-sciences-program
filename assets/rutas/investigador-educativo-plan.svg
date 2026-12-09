@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Investigador educativo</title>
+<desc>Días 1–30: Recortar la pregunta y mapear el campo, entregable Pregunta delimitada y matriz de literatura; Días 31–60: Escribir el protocolo y probarlo, entregable Protocolo presentado al comité; Días 61–90: Recoger o ensayar sin atajos, entregable Informe de avance con desviaciones declaradas</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Investigador educativo</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Recortar la pregunta y mapear el</text>
+<text x="165" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">campo</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Escribir la pregunta con sus</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">respuestas posibles y discutirla</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">con alguien que tomaría decisiones</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">a partir de ellas.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Ejecutar una búsqueda registrada y</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">clasificar los estudios por</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">diseño, población y resultado</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">principal.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Consultar requisitos y plazos del</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">comité de ética y de los</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">establecimientos antes de fijar el</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">calendario.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Pregunta delimitada y matriz de</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">literatura</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Escribir el protocolo y probarlo</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Definir diseño, muestra y plan de</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">análisis, y someterlos a la</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">crítica de un metodólogo.</text>
+<circle cx="325" cy="207" r="3" fill="#2f6fc4"/>
+<text x="337" y="211" font-size="12" fill="#12233a" text-anchor="start">Pilotear instrumentos y</text>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">consentimiento con personas del</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">perfil real, registrando</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">confusiones y tiempo de respuesta.</text>
+<circle cx="325" cy="277" r="3" fill="#2f6fc4"/>
+<text x="337" y="281" font-size="12" fill="#12233a" text-anchor="start">Preparar el plan de datos con</text>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">codificación, accesos, respaldo y</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">fecha de destrucción.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Protocolo presentado al comité</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Recoger o ensayar sin atajos</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Iniciar recolección solo con</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">aprobaciones vigentes; si faltan,</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">ensayar el análisis completo con</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">datos simulados.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Llevar un diario fechado de</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">desviaciones, pérdidas de</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">participantes y decisiones tomadas</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">en terreno.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Redactar método y estructura de</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">resultados antes de conocer el</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">desenlace, y acordar la</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">devolución.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informe de avance con desviaciones</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">declaradas</text>
+</svg>

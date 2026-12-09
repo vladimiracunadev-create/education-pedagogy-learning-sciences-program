@@ -39,7 +39,7 @@ El paquete no se versiona: se regenera. La fuente sigue siendo `manifests/` y `c
 
 | En este programa | En la plataforma |
 |---|---|
-| Parte (18) | Módulo o unidad |
+| Parte (28) | Módulo o unidad |
 | Clase (336) | Lección |
 | Decisión que habilita | Objetivo de la lección |
 | Evidencia de aprendizaje | Tarea entregable |
@@ -55,7 +55,7 @@ formación profesional.
 ## 4. Carga horaria
 
 El paquete declara un supuesto explícito: **1 hora de trabajo con el material y 1,5 horas de
-práctica y producción de evidencia por clase**, es decir 2,5 horas por lección y 540 horas por el
+práctica y producción de evidencia por clase**, es decir 2,5 horas por lección y 840 horas por el
 programa completo.
 
 Es una estimación declarada, no una medición. Si tu contexto exige otra carga, ajusta las

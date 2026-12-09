@@ -66,6 +66,12 @@ una crisis o en un logro.
 
 ## 📚 Tu ruta en el programa
 
+<!-- resumen:inicio -->
+**Núcleo:** 8 partes · 96 clases · 240 horas de trabajo estimadas.
+
+![Mapa de la ruta de Especialista en evaluación](../assets/rutas/especialista-evaluacion-ruta.svg)
+<!-- resumen:fin -->
+
 1. 📚 [**Partes 00 a 02**](../CURRICULUM.md) (001–036), con foco en la clase 011: qué se está
    midiendo cuando se habla de calidad.
 2. 📚 [**Parte 11 — Evaluación y psicometría**](../curriculum/part-11-evaluacion-y-psicometria/README.md)
@@ -83,8 +89,70 @@ una crisis o en un logro.
 142 (análisis de ítems), 143 (teoría clásica e IRT), 139 (retroalimentación), 136 (amenazas a la
 validez en evaluación auténtica).
 
-**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **18** Alfabetización inicial y ciencia de la lectura · **24** Modelos educativos internacionales y evidencia comparada · **20** Estrategias pedagógicas para necesidades educativas específicas · **21** Desafíos actuales del aula. Entre las más recientes, súmale **26** Política, sociología y economía de la educación.
+<!-- especializacion:inicio -->
+**Especialización · etapa F.** Estas partes profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: [18 Alfabetización inicial y ciencia de la lectura](../curriculum/part-18-alfabetizacion-inicial-y-ciencia-de-la-lectura/README.md) · [24 Modelos educativos internacionales y evidencia comparada](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/README.md) · [20 Estrategias pedagógicas para necesidades educativas específicas](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/README.md) · [21 Desafíos actuales del aula](../curriculum/part-21-desafios-actuales-del-aula/README.md) · [26 Política, sociología y economía de la educación](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md).
+<!-- especializacion:fin -->
 La evaluación por componentes de la 18 y la lectura crítica de pruebas internacionales de la 24 son parte de tu oficio.
+
+<!-- profundidad:inicio -->
+## 🎯 Competencias observables
+
+| Competencia | Al empezar | Con dominio | Evidencia | Clases |
+|---|---|---|---|---|
+| **Delimitar el uso y el constructo** | Recibe el encargo de hacer una prueba y comienza a escribir preguntas sobre los temas del programa, sin precisar qué decisión se tomará con el puntaje. | Escribe la afirmación que el resultado debe sostener, define el constructo y su cobertura, identifica amenazas y rechaza usos para los que no habrá evidencia suficiente. | Argumento de validez con uso previsto, evidencias reunidas, amenazas abiertas y usos expresamente no autorizados. | [140](../curriculum/part-11-evaluacion-y-psicometria/class-08-validez/README.md) · [136](../curriculum/part-11-evaluacion-y-psicometria/class-04-evaluacion-autentica/README.md) |
+| **Construir instrumentos desde especificaciones** | Redacta ítems según lo fácil de preguntar, inventa distractores plausibles y revisa solo ortografía y clave antes de enviar el instrumento a aplicación, sin piloto previo. | Parte de una tabla de especificaciones, escoge formato según el desempeño, obtiene distractores de errores observados y hace revisar cada ítem por pares antes de pilotear. | Tabla de especificaciones, ítems con historial de cambios y registro de la revisión entre pares. | [137](../curriculum/part-11-evaluacion-y-psicometria/class-05-construccion-de-items/README.md) · [117](../curriculum/part-09-diseno-curricular/class-09-alineamiento-constructivo/README.md) · [112](../curriculum/part-09-diseno-curricular/class-04-resultados-de-aprendizaje/README.md) |
+| **Interpretar comportamiento de ítems** | Calcula porcentajes de acierto y un coeficiente global, elimina las preguntas difíciles sin mirar sus distractores y da por bueno el instrumento porque el coeficiente subió. | Combina dificultad, discriminación y distractores con el juicio de contenido, pondera el tamaño de la muestra y decide conservar, corregir o anular con fundamento escrito. | Informe de análisis de ítems con decisión por ítem, motivo y efecto sobre la cobertura. | [142](../curriculum/part-11-evaluacion-y-psicometria/class-10-analisis-de-dificultad-y-discriminacion/README.md) · [143](../curriculum/part-11-evaluacion-y-psicometria/class-11-introduccion-a-teoria-clasica-e-irt/README.md) |
+| **Controlar la consistencia del juicio** | Entrega la rúbrica a los correctores con una reunión explicativa, supone que juzgarán igual, promedia las diferencias cuando aparecen y no registra en qué criterio discrepan. | Calibra con trabajos de distinto nivel, mide el acuerdo, reescribe los descriptores conflictivos, monitorea la deriva durante la corrección y define cuándo un caso exige una segunda lectura. | Protocolo de calibración con trabajos ancla, acuerdos por criterio y reglas de doble corrección. | [138](../curriculum/part-11-evaluacion-y-psicometria/class-06-rubricas-y-escalas/README.md) · [141](../curriculum/part-11-evaluacion-y-psicometria/class-09-confiabilidad/README.md) |
+| **Comunicar márgenes y equidad** | Informa promedios y ordenamientos con dos decimales, compara grupos directamente y agrega recomendaciones que el diseño de la medición no permite respaldar, sin advertir márgenes ni límites. | Reporta con margen de error, revisa funcionamiento por subgrupo y accesibilidad, distingue diferencia observada de causa y redacta conclusiones que un directivo no pueda malinterpretar fácilmente. | Informe para no especialistas con márgenes, comparaciones permitidas y advertencias de uso. | [141](../curriculum/part-11-evaluacion-y-psicometria/class-09-confiabilidad/README.md) · [290](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-02-pruebas-internacionales-que-miden-y-que-no/README.md) · [143](../curriculum/part-11-evaluacion-y-psicometria/class-11-introduccion-a-teoria-clasica-e-irt/README.md) |
+
+## 🧩 Tres situaciones para ensayar el criterio
+
+Casos ficticios: sirven para razonar, no para copiar la respuesta.
+
+### 1. El corte que define quién va a reforzamiento
+
+Un colegio ficticio asigna a reforzamiento a quienes quedan bajo 60 puntos en una prueba de matemática de veinte preguntas, aplicada una vez. Hay veinticinco cupos. Muchos estudiantes quedan entre 55 y 65. Una familia reclama porque su hija quedó fuera por un punto y la dirección pide ratificar el corte como objetivo. El reforzamiento comienza el lunes y nadie ha revisado el comportamiento de las preguntas.
+
+- **Qué hay que decidir:** Decidir si el corte sostiene la asignación. Revisa error de medida alrededor del puntaje, cobertura de la prueba, otras evidencias disponibles, condiciones de aplicación y consecuencias de entrar o no al reforzamiento. Incluye cómo se revisará la asignación.
+- **La respuesta tentadora:** Ratificar el corte porque se aplicó igual a todos. La uniformidad no convierte en real una diferencia de un punto que probablemente cae dentro del error de medida.
+- **Clases que ayudan:** [141](../curriculum/part-11-evaluacion-y-psicometria/class-09-confiabilidad/README.md) · [140](../curriculum/part-11-evaluacion-y-psicometria/class-08-validez/README.md)
+
+### 2. Dos correctores, dos notas para el mismo portafolio
+
+En una carrera ficticia de pedagogía, el portafolio de práctica decide la aprobación. Dos correctoras discrepan en un nivel completo en casi un tercio de los casos, siempre en el criterio de reflexión pedagógica. La rúbrica describe sus niveles como superficial, adecuada y profunda. Faltan diez días para cerrar actas. Hay setenta portafolios, ambas ya corrigieron la mitad y los estudiantes conocen la rúbrica desde marzo.
+
+- **Qué hay que decidir:** Decidir cómo corregir con justicia dentro del plazo. Analiza trabajos discrepantes, redacta conductas observables, calibra con ejemplos, define doble lectura para casos limítrofes y consulta quién puede modificar plazos o criterios publicados. Define qué pasa con lo ya corregido.
+- **La respuesta tentadora:** Promediar las dos notas y cerrar. El promedio oculta que cada correctora evalúa un constructo distinto, y el estudiante no puede saber qué se le exigió.
+- **Clases que ayudan:** [138](../curriculum/part-11-evaluacion-y-psicometria/class-06-rubricas-y-escalas/README.md) · [141](../curriculum/part-11-evaluacion-y-psicometria/class-09-confiabilidad/README.md)
+
+### 3. Un ranking comunal con décimas de diferencia
+
+Una corporación educacional ficticia pide ordenar sus ocho escuelas según una prueba propia de lectura y premiar a las tres primeras. Las cohortes van de quince a ciento veinte estudiantes, la asistencia el día de aplicación fue desigual y la prueba cambió respecto del año anterior. Quieren publicar la tabla la próxima semana. Dos directores ya anticiparon que usarán la tabla en la matrícula.
+
+- **Qué hay que decidir:** Decidir qué se puede publicar. Necesitas cobertura por escuela, comparabilidad entre formas, tamaños de grupo, composición de estudiantes, márgenes de error y el uso que se dará al premio. Propón además qué informe sí entregarías a cada escuela.
+- **La respuesta tentadora:** Publicar el ranking con una nota al pie sobre sus limitaciones. Los lectores recordarán las posiciones, que pueden responder a azar, ausentismo o composición y no a la enseñanza.
+- **Clases que ayudan:** [143](../curriculum/part-11-evaluacion-y-psicometria/class-11-introduccion-a-teoria-clasica-e-irt/README.md) · [290](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/class-02-pruebas-internacionales-que-miden-y-que-no/README.md) · [188](../curriculum/part-15-gestion-y-liderazgo-educativo/class-08-indicadores-educativos/README.md)
+
+## 🗺️ Plan de los primeros 90 días
+
+![Plan de 90 días de Especialista en evaluación](../assets/rutas/especialista-evaluacion-plan.svg)
+
+## 📊 Cómo saber si vas bien
+
+| Señal | Cómo se observa | Cómo se distorsiona |
+|---|---|---|
+| **Evaluaciones de alta consecuencia con argumento escrito** | Del inventario se cuenta cuáles tienen uso declarado, evidencias, amenazas y fecha de revisión firmados por quien decide con ellas. | Llenar una plantilla genérica para cada prueba sin reunir ninguna evidencia real. |
+| **Acuerdo entre correctores por criterio** | Sobre una muestra doblemente corregida, se registra coincidencia y magnitud del desacuerdo en cada criterio, antes y después de calibrar. | Calibrar con casos fáciles o permitir que un corrector copie el puntaje del otro. |
+| **Decisiones cercanas al corte revisadas** | Se cuenta cuántos casos dentro del margen de error recibieron una segunda evidencia antes de la resolución final. | Usar la revisión solo cuando reclama una familia, dejando igual al resto. |
+| **Ítems corregidos o retirados con fundamento** | El historial del banco muestra qué dato o juicio motivó cada cambio y cómo se comportó el ítem en la aplicación siguiente. | Eliminar ítems hasta mejorar el coeficiente aunque desaparezcan contenidos esenciales de la tabla. |
+
+## 🚧 Límites del rol
+
+- No decide promoción, selección ni titulación; informa qué sostiene la evidencia y la resolución corresponde a la instancia que el reglamento institucional señale.
+- No aplica ni interpreta instrumentos psicológicos o diagnósticos clínicos; ante sospecha de una dificultad específica deriva al equipo de apoyo y a los profesionales habilitados.
+- No suple al especialista de la disciplina en la corrección de contenidos; pide su juicio sobre cobertura y claves antes de modificar o anular un ítem.
+- No entrega bases con datos identificables a terceros; solicita autorización al responsable de datos y, si hay modelos que exceden su dominio, consulta a un estadístico.
+<!-- profundidad:fin -->
 
 ## 🏛️ Credenciales y marco
 
@@ -98,6 +166,10 @@ La evaluación por componentes de la 18 y la lectura crítica de pruebas interna
 - La formación formal habitual es un **magíster en medición, evaluación o metodología**.
 
 ## 📈 Progresión
+
+<!-- progresion:inicio -->
+![Progresión de Especialista en evaluación](../assets/rutas/especialista-evaluacion-progresion.svg)
+<!-- progresion:fin -->
 
 | Etapa | Qué se espera | Qué construir |
 |---|---|---|

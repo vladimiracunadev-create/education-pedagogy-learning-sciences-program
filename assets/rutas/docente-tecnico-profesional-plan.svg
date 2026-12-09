@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Docente técnico-profesional</title>
+<desc>Días 1–30: Revisar taller, estándar y estudiantes, entregable Diagnóstico de taller y tareas críticas; Días 31–60: Secuenciar práctica y rúbricas, entregable Módulo secuenciado con rúbrica calibrada; Días 61–90: Conectar con empresas, entregable Plan de práctica y ajuste fundado del módulo</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Docente técnico-profesional</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Revisar taller, estándar y</text>
+<text x="165" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">estudiantes</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Recorrer el taller con el</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">responsable de prevención y dejar</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">por escrito peligros, controles y</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">equipos fuera de servicio.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Contrastar los módulos que</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">dictarás con el perfil de egreso y</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">marcar las tareas críticas de cada</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">uno.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Observar qué sabe ejecutar cada</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">estudiante con una tarea corta y</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">segura antes de planificar la</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">secuencia.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Diagnóstico de taller y tareas</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">críticas</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Secuenciar práctica y rúbricas</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Rediseñar un módulo con</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">demostración verbalizada, práctica</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">corregida, ejecución autónoma y</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">criterio de paso entre etapas.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Calibrar la rúbrica de una tarea</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">con otro especialista observando a</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">los mismos estudiantes por</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">separado.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Probar un sistema de rotación y</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">cronometrar la práctica efectiva</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">de cada integrante del curso.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Módulo secuenciado con rúbrica</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">calibrada</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Conectar con empresas</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Visitar dos empresas del rubro y</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">recoger qué desempeños esperan y</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">cuáles forman ellas mismas.</text>
+<circle cx="610" cy="207" r="3" fill="#2f6fc4"/>
+<text x="622" y="211" font-size="12" fill="#12233a" text-anchor="start">Redactar con un maestro guía un</text>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">plan de práctica con tareas,</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">hitos, supervisión y vía de</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">reclamo.</text>
+<circle cx="610" cy="277" r="3" fill="#2f6fc4"/>
+<text x="622" y="281" font-size="12" fill="#12233a" text-anchor="start">Consultar a egresados recientes</text>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">qué les faltó y decidir un ajuste</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">concreto para el próximo semestre.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Plan de práctica y ajuste fundado</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">del módulo</text>
+</svg>

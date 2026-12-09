@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import diagramas  # noqa: E402
+import rutas  # noqa: E402
 from fuentes import es_institucional  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -738,6 +739,8 @@ def main() -> int:
         transversales["mapa_etapas"], "Cómo se encadenan las etapas del programa")
     salidas[activos / "arquitectura.svg"] = diagramas.grafo(
         transversales["arquitectura"], "Arquitectura del repositorio")
+
+    salidas.update(rutas.construir(curriculo))
 
     if args.check:
         desviados = [r.name for r, c in salidas.items()

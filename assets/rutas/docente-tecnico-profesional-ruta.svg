@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 611" width="900" height="611" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Ruta: Docente técnico-profesional</title>
+<desc>1: Partes 00–02, Fundamentos de la educación, Ciencias del aprendizaje, Desarrollo humano; 2: Parte 06, Educación técnico-profesional; 3: Partes 08–12, Las 5 partes del programa; ?: Parte 07, Educación de adultos y andragogía; especialización: Metodologías y enfoques pedagógicos, Estrategias pedagógicas para necesidades educativas específicas, Desafíos actuales del aula, Modelos educativos internacionales y evidencia comparada, Educación de personas jóvenes y adultas y contextos especiales, Política, sociología y economía de la educación</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="610" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="19" fill="#12233a" text-anchor="start" font-weight="600">Ruta: Docente técnico-profesional</text>
+<rect x="84" y="58" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="92" r="17" fill="#2f6fc4"/>
+<text x="46" y="98" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="102" y="80" font-size="12" fill="#55657a" text-anchor="start">Partes 00–02 · 36 clases</text>
+<text x="102" y="100" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Fundamentos de la educación · Ciencias del aprendizaje ·</text>
+<text x="102" y="117" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Desarrollo humano</text>
+<text x="600" y="84" font-size="12" fill="#55657a" text-anchor="start">El cimiento común: qué es educar,</text>
+<text x="600" y="99" font-size="12" fill="#55657a" text-anchor="start">cómo se aprende y cómo se desarrolla</text>
+<text x="600" y="114" font-size="12" fill="#55657a" text-anchor="start">una persona.</text>
+<path d="M46 127 L46 157" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="145" width="786" height="62" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="176" r="17" fill="#2f6fc4"/>
+<text x="46" y="181" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="102" y="167" font-size="12" fill="#55657a" text-anchor="start">Parte 06 · 12 clases</text>
+<text x="102" y="187" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación técnico-profesional</text>
+<text x="600" y="171" font-size="12" fill="#55657a" text-anchor="start">El núcleo del rol, de las</text>
+<text x="600" y="186" font-size="12" fill="#55657a" text-anchor="start">competencias a la empleabilidad.</text>
+<path d="M46 207 L46 237" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="225" width="786" height="62" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="256" r="17" fill="#2f6fc4"/>
+<text x="46" y="261" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<text x="102" y="247" font-size="12" fill="#55657a" text-anchor="start">Partes 08–12 · 60 clases</text>
+<text x="102" y="267" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Las 5 partes del programa</text>
+<text x="600" y="251" font-size="12" fill="#55657a" text-anchor="start">Núcleo profesional docente</text>
+<rect x="84" y="305" width="786" height="62" rx="10" fill="#f4f6f9" stroke="#8a9bb0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="46" cy="336" r="17" fill="#8a9bb0"/>
+<text x="46" y="341" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">?</text>
+<text x="102" y="327" font-size="12" fill="#55657a" text-anchor="start">Parte 07 · 12 clases</text>
+<text x="102" y="347" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación de adultos y andragogía</text>
+<text x="600" y="331" font-size="12" fill="#55657a" text-anchor="start">si formas a trabajadores adultos</text>
+<text x="30" y="401" font-size="14" fill="#12233a" text-anchor="start" font-weight="600">Especialización sugerida, en este orden</text>
+<rect x="30" y="415" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="446" font-size="12" fill="#12233a" text-anchor="start">19 · Metodologías y enfoques pedagógicos</text>
+<rect x="457" y="415" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="437" font-size="12" fill="#12233a" text-anchor="start">20 · Estrategias pedagógicas para necesidades educativas</text>
+<text x="471" y="452" font-size="12" fill="#12233a" text-anchor="start">específicas</text>
+<rect x="30" y="477" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="508" font-size="12" fill="#12233a" text-anchor="start">21 · Desafíos actuales del aula</text>
+<rect x="457" y="477" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="499" font-size="12" fill="#12233a" text-anchor="start">24 · Modelos educativos internacionales y evidencia</text>
+<text x="471" y="514" font-size="12" fill="#12233a" text-anchor="start">comparada</text>
+<rect x="30" y="539" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="561" font-size="12" fill="#12233a" text-anchor="start">25 · Educación de personas jóvenes y adultas y contextos</text>
+<text x="44" y="576" font-size="12" fill="#12233a" text-anchor="start">especiales</text>
+<rect x="457" y="539" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="570" font-size="12" fill="#12233a" text-anchor="start">26 · Política, sociología y economía de la educación</text>
+</svg>

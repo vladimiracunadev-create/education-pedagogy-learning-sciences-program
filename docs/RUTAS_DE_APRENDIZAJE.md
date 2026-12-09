@@ -13,7 +13,7 @@ rutas ordenan el recorrido según lo que vas a hacer. Todas parten igual, porque
 `00 → 01 → 02 → 03/04/05 (según nivel) → 08 → 09 → 10 → 11 → 12 → 13`
 
 Para quien enseña o va a enseñar en aula escolar. Después del tronco común, elige la parte de tu
-nivel y continúa con el núcleo profesional completo. **156 clases** si haces un solo nivel.
+nivel y continúa con el núcleo profesional completo. **120 clases** si haces un solo nivel.
 
 **Salida esperada:** planificar una unidad completa, enseñarla con técnicas fundadas, evaluarla
 con instrumentos defendibles y gestionar el aula por prevención.
@@ -23,7 +23,7 @@ con instrumentos defendibles y gestionar el aula por prevención.
 `00 → 01 → 02 → 06 → 08 → 09 → 10 → 11 → 12 → 13`
 
 La parte 06 reemplaza a las de ciclo escolar y aporta competencias, talleres, seguridad,
-portafolio y vínculo con empresa. **144 clases.**
+portafolio y vínculo con empresa. **120 clases.**
 
 **Salida esperada:** un módulo TP completo con competencias evaluables, seguridad integrada al
 criterio de desempeño y evidencia suficiente para certificar.
@@ -33,7 +33,7 @@ criterio de desempeño y evidencia suficiente para certificar.
 `00 → 01 → 02 → 03 → 08 → 09 → 11 → 12 → 13`
 
 Con foco en el nivel inicial. La parte 11 se trabaja en su lógica de observación y documentación
-antes que de instrumentos escritos. **120 clases.**
+antes que de instrumentos escritos. **108 clases.**
 
 **Salida esperada:** experiencias con intención pedagógica, ambiente diseñado, documentación
 sistemática y alianza real con familias.

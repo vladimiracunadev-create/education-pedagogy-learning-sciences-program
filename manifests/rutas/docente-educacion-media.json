@@ -1,0 +1,171 @@
+{
+  "competencias": [
+    {
+      "nombre": "Transformar la disciplina en enseñable",
+      "inicial": "Explica el contenido como lo aprendió en su formación, avanza según el índice del programa y se sorprende cuando el curso repite el mismo error conceptual en la prueba.",
+      "autonomo": "Anticipa la concepción alternativa de cada tema, selecciona ejemplos y contraejemplos que la ponen en crisis, ordena los casos por dificultad y reformula la explicación según las respuestas que recibe.",
+      "evidencia": "Ficha por tema con concepciones frecuentes, ejemplos probados y respuestas de estudiantes que muestran el cambio.",
+      "clases": [
+        121,
+        122,
+        123
+      ]
+    },
+    {
+      "nombre": "Dirigir discusión y argumentación",
+      "inicial": "Hace preguntas abiertas al curso, responden siempre los mismos tres y la discusión deriva en opiniones sueltas que el docente cierra entregando la respuesta correcta.",
+      "autonomo": "Prepara una pregunta disciplinar discutible, exige tesis y evidencia, distribuye turnos sin exponer a nadie y cierra explicitando qué se resolvió, qué sigue abierto y con qué criterios.",
+      "evidencia": "Secuencia de debate con pregunta, roles, pauta de argumentación y producciones individuales escritas antes y después.",
+      "clases": [
+        67,
+        124,
+        125
+      ]
+    },
+    {
+      "nombre": "Evaluar desempeños complejos",
+      "inicial": "Asigna proyectos y ensayos con una pauta de presentación genérica; la nota depende del formato y del grupo, y le cuesta justificarla cuando un estudiante reclama.",
+      "autonomo": "Declara qué quiere inferir sobre cada estudiante, diseña la tarea y los descriptores en función de ello, calibra con un colega y separa el aporte individual del producto colectivo.",
+      "evidencia": "Tarea auténtica con rúbrica calibrada, trabajos ancla comentados y argumento de validez de una página.",
+      "clases": [
+        71,
+        138,
+        140
+      ]
+    },
+    {
+      "nombre": "Reenganchar a quien se está yendo",
+      "inicial": "Interpreta las inasistencias y la falta de trabajo como desinterés, aplica descuentos o anotaciones y se entera de la deserción cuando el estudiante ya dejó de venir.",
+      "autonomo": "Lee asistencia y entregas como alertas tempranas, conversa en privado, ajusta la tarea para que haya una vía alcanzable de éxito y coordina con jefatura antes de que sea tarde.",
+      "evidencia": "Registro de seguimiento de casos con señal detectada, conversación, ajuste acordado y resultado a las semanas.",
+      "clases": [
+        62,
+        253,
+        254
+      ]
+    },
+    {
+      "nombre": "Evaluar con IA generativa presente",
+      "inicial": "Prohíbe el uso de herramientas generativas sin definir qué se considera aporte propio y sospecha de los textos bien escritos sin tener cómo sostener la acusación.",
+      "autonomo": "Decide por tarea qué uso se permite, lo enseña y lo declara, exige evidencia del proceso y defensa oral breve, y resuelve las faltas con reglas conocidas y debido proceso.",
+      "evidencia": "Evaluación rediseñada con política de uso por tarea, evidencias de proceso y pauta de defensa oral.",
+      "clases": [
+        152,
+        164,
+        70
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El ensayo impecable que no parece suyo",
+      "situacion": "En 3.º medio, Benjamín entrega un ensayo de historia con vocabulario y estructura muy superiores a sus trabajos anteriores. Un detector en línea marca alta probabilidad de texto generado. Él asegura haberlo escrito con ayuda de su hermana. La instrucción de la tarea no decía nada sobre herramientas ni ayudas. El plazo para ingresar notas vence el viernes y dos compañeros ya comentan el caso.",
+      "decision": "Decidir si el trabajo permite inferir lo que se quería evaluar, usando una conversación privada sobre sus argumentos, borradores disponibles, trabajos previos, las reglas efectivamente comunicadas y el reglamento de evaluación del establecimiento sobre uso de herramientas.",
+      "error_frecuente": "Poner la nota mínima basándose en el detector. Su resultado no es prueba, la instrucción no fijó la regla y una acusación pública daña la relación sin aclarar qué sabe.",
+      "clases": [
+        152,
+        140,
+        164
+      ]
+    },
+    {
+      "titulo": "El proyecto grupal donde trabajó una sola persona",
+      "situacion": "En un 2.º medio, un grupo de ciencias presenta una maqueta y un informe sobresalientes. Después de la exposición, Javiera escribe en privado que hizo casi todo y pide que los demás no se enteren. La rúbrica asignaba una nota única al grupo y no hubo hitos intermedios. Dos integrantes respondieron con dificultad las preguntas sobre sus propios gráficos durante la presentación.",
+      "decision": "Decidir cómo recoger evidencia individual sin exponer a Javiera ni cambiar las reglas a escondidas, y qué modificar para el proyecto siguiente, considerando lo anunciado, el reglamento y lo observable de cada integrante durante el trabajo.",
+      "error_frecuente": "Confrontar al grupo citando la denuncia o subirle la nota solo a ella. Rompe la confidencialidad, altera criterios conocidos y no entrega evidencia sobre lo que aprendió cada uno.",
+      "clases": [
+        65,
+        71,
+        138
+      ]
+    },
+    {
+      "titulo": "Un curso entero deja de entregar en octubre",
+      "situacion": "El 4.º medio B, que trabajaba bien en matemática, entrega ahora menos de la mitad de las guías. Varios dicen que ya postularán a carreras donde no la necesitan; otros, que no van a continuar estudios. En consejo, un colega propone anotaciones masivas y otro eximir las últimas evaluaciones. Quedan siete semanas y dos unidades del programa sin comenzar a trabajar.",
+      "decision": "Decidir qué se prioriza y cómo se reconstruye el sentido de la tarea, consultando intereses y planes del curso, revisando dificultad y utilidad percibida de las guías, y acordando criterios con jefatura técnica y con profesor jefe.",
+      "error_frecuente": "Responder con sanciones masivas o regalando el cierre. Una sube el costo de participar y la otra confirma que el trabajo carecía de valor; ninguna revisa la tarea.",
+      "clases": [
+        254,
+        22,
+        69
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Leer a los cursos y fijar reglas",
+      "acciones": [
+        "Aplicar un diagnóstico breve de prerrequisitos y concepciones previas en cada curso antes de la primera unidad.",
+        "Acordar por escrito pocas normas, la escala de intervención y los usos permitidos de herramientas generativas.",
+        "Conocer nombre, intereses y señales de riesgo de cada estudiante, y registrar inasistencias reiteradas junto a jefatura."
+      ],
+      "entregable": "Diagnóstico por curso y reglas publicadas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Mejorar explicación y discusión",
+      "acciones": [
+        "Documentar los tres errores conceptuales más repetidos y rediseñar su explicación con ejemplos y contraejemplos.",
+        "Probar una discusión estructurada en dos cursos y comparar quiénes participan y con qué calidad de argumento.",
+        "Pedir a un colega del departamento que observe una clase con foco en las preguntas formuladas."
+      ],
+      "entregable": "Unidad rediseñada con errores anticipados"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Evaluación defendible y seguimiento",
+      "acciones": [
+        "Calibrar una rúbrica con trabajos reales y ajustar los descriptores donde dos correctores discrepan.",
+        "Incorporar evidencia de proceso o defensa oral en la evaluación más expuesta a copia o delegación.",
+        "Revisar los casos de desenganche detectados y acordar con jefatura qué apoyo continúa el semestre siguiente."
+      ],
+      "entregable": "Evaluación calibrada y mapa de casos en riesgo"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Asistencia a tu asignatura por estudiante",
+      "como_se_observa": "Cruce semanal entre inasistencias a las horas propias y la asistencia general, para detectar ausencias selectivas antes de que se acumulen.",
+      "mal_uso": "Usarla solo para castigar o descontar, sin preguntar qué hace evitable esa hora en particular."
+    },
+    {
+      "senal": "Persistencia de concepciones erróneas",
+      "como_se_observa": "Preguntas conceptuales paralelas al inicio, al cierre y semanas después, contando por curso cuántos mantienen la misma idea equivocada.",
+      "mal_uso": "Repetir idénticas preguntas hasta que se memorizan y presentar el alza como cambio conceptual."
+    },
+    {
+      "senal": "Participación argumentada distribuida",
+      "como_se_observa": "Registro en lista de quién interviene, si aporta evidencia o responde a otro, en dos o tres clases de cada curso por mes.",
+      "mal_uso": "Calificar cada intervención, lo que premia hablar mucho y silencia a quien teme exponerse."
+    },
+    {
+      "senal": "Acuerdo entre correctores en trabajos abiertos",
+      "como_se_observa": "Corrección independiente de una muestra de trabajos por dos docentes del departamento y comparación de niveles asignados criterio por criterio.",
+      "mal_uso": "Simplificar la rúbrica a rasgos de formato para coincidir siempre, perdiendo lo disciplinar."
+    }
+  ],
+  "limites": [
+    "Ante ideación suicida, autolesión o crisis emocional no hagas terapia ni prometas secreto: permanece con el estudiante y avisa de inmediato según el protocolo a orientación o dirección.",
+    "Sospechas de consumo problemático, violencia en el hogar o explotación se informan al coordinador de convivencia u orientación; revisar mochilas, teléfonos o interrogar no es tu función.",
+    "La falta grave de integridad académica no se sanciona a criterio personal: documenta la evidencia y sigue el reglamento, que define quién resuelve y cómo se escucha al estudiante.",
+    "La orientación vocacional especializada corresponde a orientación: puedes mostrar caminos de tu disciplina, sin pronosticar quién sirve o no para continuar estudios."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Autoridad consistente y reglas claras",
+      "hito": "Sostiene cinco cursos sin escalar conflictos"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Didáctica propia de la disciplina",
+      "hito": "Anticipa errores y evalúa con calibración"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Conducción del departamento",
+      "hito": "Instala criterios compartidos de evaluación"
+    }
+  ]
+}

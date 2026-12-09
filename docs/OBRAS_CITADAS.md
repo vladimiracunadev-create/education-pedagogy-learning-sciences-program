@@ -2573,6 +2573,11 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 - *Aporta:* norma supletoria y base del contrato en el sector particular.
 - *Citada en:* [321](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-09-derechos-y-deberes-laborales-docentes/README.md)
 
+### Biblioteca del Congreso Nacional de Chile. *Ley 21.809 sobre convivencia, buen trato y bienestar de las comunidades educativas* (edición vigente)
+
+- *Aporta:* define responsabilidades del establecimiento; verifica su versión consolidada antes de aplicarla.
+- *Citada en:* lectura de parte, no de clase individual
+
 ### Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente)
 
 - *Aporta:* texto consolidado y vigente; consulta siempre la versión a la fecha en que aplicarás la medida.
@@ -2726,11 +2731,6 @@ Marcos, leyes y orientaciones oficiales. Cambian con el tiempo: la versión vige
 
 - *Aporta:* define organismos, funciones, ordenación de establecimientos y consecuencias del sistema.
 - *Citada en:* [315](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/class-03-gobernanza-y-aseguramiento-de-la-calidad-en-chile/README.md)
-
-### Ley 20.536 sobre violencia escolar y su normativa asociada (edición vigente)
-
-- *Aporta:* define responsabilidades del establecimiento; verifica su versión consolidada antes de aplicarla.
-- *Citada en:* lectura de parte, no de clase individual
 
 ### Ley 20.845 de Inclusión Escolar (Chile) y normativa asociada (edición vigente)
 

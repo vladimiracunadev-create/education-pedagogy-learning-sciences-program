@@ -63,15 +63,6 @@
       ],
       "autoridad": "Biblioteca del Congreso Nacional de Chile"
     },
-    "ley-20-536-sobre-violencia-escolar": {
-      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1030087",
-      "comprobar": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1030087",
-      "marcas": [
-        "20.536",
-        "violencia escolar"
-      ],
-      "autoridad": "Biblioteca del Congreso Nacional de Chile"
-    },
     "ley-20-845-de-inclusion-escolar": {
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1078172",
       "comprobar": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1078172",

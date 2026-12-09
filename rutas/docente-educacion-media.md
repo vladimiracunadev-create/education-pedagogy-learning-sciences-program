@@ -68,6 +68,12 @@ saber qué error aparece siempre, qué analogía funciona y en qué orden convie
 
 ## 📚 Tu ruta en el programa
 
+<!-- resumen:inicio -->
+**Núcleo:** 10 partes · 120 clases · 300 horas de trabajo estimadas.
+
+![Mapa de la ruta de Docente de educación media](../assets/rutas/docente-educacion-media-ruta.svg)
+<!-- resumen:fin -->
+
 1. 📚 [**Partes 00 a 02**](../CURRICULUM.md) (001–036). Fundamentos, aprendizaje y desarrollo,
    con foco en la clase 032 (adolescencia).
 2. 📚 [**Parte 05 — Educación media y adolescencia**](../curriculum/part-05-educacion-media-y-adolescencia/README.md)
@@ -87,8 +93,70 @@ saber qué error aparece siempre, qué analogía funciona y en qué orden convie
 064 (intervención graduada), 071 (evaluación auténtica), 121 (conocimiento pedagógico del
 contenido), 139 (retroalimentación).
 
-**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **21** Desafíos actuales del aula · **23** Bienestar, salud mental y sostenibilidad del oficio · **22** Diversidad cultural, lingüística y territorial. Entre las más recientes, súmale **27** Ciudadanía, sostenibilidad y medios · **25** Educación de personas jóvenes y adultas y contextos especiales · **26** Política, sociología y economía de la educación.
+<!-- especializacion:inicio -->
+**Especialización · etapa F.** Estas partes profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: [19 Metodologías y enfoques pedagógicos](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/README.md) · [21 Desafíos actuales del aula](../curriculum/part-21-desafios-actuales-del-aula/README.md) · [23 Bienestar, salud mental y sostenibilidad del oficio](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) · [22 Diversidad cultural, lingüística y territorial](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/README.md) · [27 Ciudadanía, sostenibilidad y medios](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md) · [25 Educación de personas jóvenes y adultas y contextos especiales](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) · [26 Política, sociología y economía de la educación](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md).
+<!-- especializacion:fin -->
 El desenganche, la convivencia y la salud mental adolescente son el trabajo real; la 19 te da criterio para elegir método.
+
+<!-- profundidad:inicio -->
+## 🎯 Competencias observables
+
+| Competencia | Al empezar | Con dominio | Evidencia | Clases |
+|---|---|---|---|---|
+| **Transformar la disciplina en enseñable** | Explica el contenido como lo aprendió en su formación, avanza según el índice del programa y se sorprende cuando el curso repite el mismo error conceptual en la prueba. | Anticipa la concepción alternativa de cada tema, selecciona ejemplos y contraejemplos que la ponen en crisis, ordena los casos por dificultad y reformula la explicación según las respuestas que recibe. | Ficha por tema con concepciones frecuentes, ejemplos probados y respuestas de estudiantes que muestran el cambio. | [121](../curriculum/part-10-didactica-avanzada/class-01-conocimiento-pedagogico-del-contenido/README.md) · [122](../curriculum/part-10-didactica-avanzada/class-02-explicaciones-efectivas/README.md) · [123](../curriculum/part-10-didactica-avanzada/class-03-ejemplos-y-contraejemplos/README.md) |
+| **Dirigir discusión y argumentación** | Hace preguntas abiertas al curso, responden siempre los mismos tres y la discusión deriva en opiniones sueltas que el docente cierra entregando la respuesta correcta. | Prepara una pregunta disciplinar discutible, exige tesis y evidencia, distribuye turnos sin exponer a nadie y cierra explicitando qué se resolvió, qué sigue abierto y con qué criterios. | Secuencia de debate con pregunta, roles, pauta de argumentación y producciones individuales escritas antes y después. | [067](../curriculum/part-05-educacion-media-y-adolescencia/class-07-debate-y-argumentacion/README.md) · [124](../curriculum/part-10-didactica-avanzada/class-04-preguntas-de-alto-nivel/README.md) · [125](../curriculum/part-10-didactica-avanzada/class-05-dialogo-socratico/README.md) |
+| **Evaluar desempeños complejos** | Asigna proyectos y ensayos con una pauta de presentación genérica; la nota depende del formato y del grupo, y le cuesta justificarla cuando un estudiante reclama. | Declara qué quiere inferir sobre cada estudiante, diseña la tarea y los descriptores en función de ello, calibra con un colega y separa el aporte individual del producto colectivo. | Tarea auténtica con rúbrica calibrada, trabajos ancla comentados y argumento de validez de una página. | [071](../curriculum/part-05-educacion-media-y-adolescencia/class-11-evaluacion-autentica/README.md) · [138](../curriculum/part-11-evaluacion-y-psicometria/class-06-rubricas-y-escalas/README.md) · [140](../curriculum/part-11-evaluacion-y-psicometria/class-08-validez/README.md) |
+| **Reenganchar a quien se está yendo** | Interpreta las inasistencias y la falta de trabajo como desinterés, aplica descuentos o anotaciones y se entera de la deserción cuando el estudiante ya dejó de venir. | Lee asistencia y entregas como alertas tempranas, conversa en privado, ajusta la tarea para que haya una vía alcanzable de éxito y coordina con jefatura antes de que sea tarde. | Registro de seguimiento de casos con señal detectada, conversación, ajuste acordado y resultado a las semanas. | [062](../curriculum/part-05-educacion-media-y-adolescencia/class-02-identidad-pertenencia-y-motivacion/README.md) · [253](../curriculum/part-21-desafios-actuales-del-aula/class-01-desenganche-escolar-y-ausentismo-cronico/README.md) · [254](../curriculum/part-21-desafios-actuales-del-aula/class-02-falta-de-sentido-por-que-estudiar-dejo-de-ser-evidente/README.md) |
+| **Evaluar con IA generativa presente** | Prohíbe el uso de herramientas generativas sin definir qué se considera aporte propio y sospecha de los textos bien escritos sin tener cómo sostener la acusación. | Decide por tarea qué uso se permite, lo enseña y lo declara, exige evidencia del proceso y defensa oral breve, y resuelve las faltas con reglas conocidas y debido proceso. | Evaluación rediseñada con política de uso por tarea, evidencias de proceso y pauta de defensa oral. | [152](../curriculum/part-12-gestion-del-aula-y-convivencia/class-08-copias-plagio-e-integridad/README.md) · [164](../curriculum/part-13-tecnologia-e-ia-educativa/class-08-llm-y-generacion-de-contenidos/README.md) · [070](../curriculum/part-05-educacion-media-y-adolescencia/class-10-ciudadania-digital/README.md) |
+
+## 🧩 Tres situaciones para ensayar el criterio
+
+Casos ficticios: sirven para razonar, no para copiar la respuesta.
+
+### 1. El ensayo impecable que no parece suyo
+
+En 3.º medio, Benjamín entrega un ensayo de historia con vocabulario y estructura muy superiores a sus trabajos anteriores. Un detector en línea marca alta probabilidad de texto generado. Él asegura haberlo escrito con ayuda de su hermana. La instrucción de la tarea no decía nada sobre herramientas ni ayudas. El plazo para ingresar notas vence el viernes y dos compañeros ya comentan el caso.
+
+- **Qué hay que decidir:** Decidir si el trabajo permite inferir lo que se quería evaluar, usando una conversación privada sobre sus argumentos, borradores disponibles, trabajos previos, las reglas efectivamente comunicadas y el reglamento de evaluación del establecimiento sobre uso de herramientas.
+- **La respuesta tentadora:** Poner la nota mínima basándose en el detector. Su resultado no es prueba, la instrucción no fijó la regla y una acusación pública daña la relación sin aclarar qué sabe.
+- **Clases que ayudan:** [152](../curriculum/part-12-gestion-del-aula-y-convivencia/class-08-copias-plagio-e-integridad/README.md) · [140](../curriculum/part-11-evaluacion-y-psicometria/class-08-validez/README.md) · [164](../curriculum/part-13-tecnologia-e-ia-educativa/class-08-llm-y-generacion-de-contenidos/README.md)
+
+### 2. El proyecto grupal donde trabajó una sola persona
+
+En un 2.º medio, un grupo de ciencias presenta una maqueta y un informe sobresalientes. Después de la exposición, Javiera escribe en privado que hizo casi todo y pide que los demás no se enteren. La rúbrica asignaba una nota única al grupo y no hubo hitos intermedios. Dos integrantes respondieron con dificultad las preguntas sobre sus propios gráficos durante la presentación.
+
+- **Qué hay que decidir:** Decidir cómo recoger evidencia individual sin exponer a Javiera ni cambiar las reglas a escondidas, y qué modificar para el proyecto siguiente, considerando lo anunciado, el reglamento y lo observable de cada integrante durante el trabajo.
+- **La respuesta tentadora:** Confrontar al grupo citando la denuncia o subirle la nota solo a ella. Rompe la confidencialidad, altera criterios conocidos y no entrega evidencia sobre lo que aprendió cada uno.
+- **Clases que ayudan:** [065](../curriculum/part-05-educacion-media-y-adolescencia/class-05-aprendizaje-basado-en-proyectos/README.md) · [071](../curriculum/part-05-educacion-media-y-adolescencia/class-11-evaluacion-autentica/README.md) · [138](../curriculum/part-11-evaluacion-y-psicometria/class-06-rubricas-y-escalas/README.md)
+
+### 3. Un curso entero deja de entregar en octubre
+
+El 4.º medio B, que trabajaba bien en matemática, entrega ahora menos de la mitad de las guías. Varios dicen que ya postularán a carreras donde no la necesitan; otros, que no van a continuar estudios. En consejo, un colega propone anotaciones masivas y otro eximir las últimas evaluaciones. Quedan siete semanas y dos unidades del programa sin comenzar a trabajar.
+
+- **Qué hay que decidir:** Decidir qué se prioriza y cómo se reconstruye el sentido de la tarea, consultando intereses y planes del curso, revisando dificultad y utilidad percibida de las guías, y acordando criterios con jefatura técnica y con profesor jefe.
+- **La respuesta tentadora:** Responder con sanciones masivas o regalando el cierre. Una sube el costo de participar y la otra confirma que el trabajo carecía de valor; ninguna revisa la tarea.
+- **Clases que ayudan:** [254](../curriculum/part-21-desafios-actuales-del-aula/class-02-falta-de-sentido-por-que-estudiar-dejo-de-ser-evidente/README.md) · [022](../curriculum/part-01-ciencias-del-aprendizaje/class-10-motivacion-y-autodeterminacion/README.md) · [069](../curriculum/part-05-educacion-media-y-adolescencia/class-09-orientacion-vocacional/README.md)
+
+## 🗺️ Plan de los primeros 90 días
+
+![Plan de 90 días de Docente de educación media](../assets/rutas/docente-educacion-media-plan.svg)
+
+## 📊 Cómo saber si vas bien
+
+| Señal | Cómo se observa | Cómo se distorsiona |
+|---|---|---|
+| **Asistencia a tu asignatura por estudiante** | Cruce semanal entre inasistencias a las horas propias y la asistencia general, para detectar ausencias selectivas antes de que se acumulen. | Usarla solo para castigar o descontar, sin preguntar qué hace evitable esa hora en particular. |
+| **Persistencia de concepciones erróneas** | Preguntas conceptuales paralelas al inicio, al cierre y semanas después, contando por curso cuántos mantienen la misma idea equivocada. | Repetir idénticas preguntas hasta que se memorizan y presentar el alza como cambio conceptual. |
+| **Participación argumentada distribuida** | Registro en lista de quién interviene, si aporta evidencia o responde a otro, en dos o tres clases de cada curso por mes. | Calificar cada intervención, lo que premia hablar mucho y silencia a quien teme exponerse. |
+| **Acuerdo entre correctores en trabajos abiertos** | Corrección independiente de una muestra de trabajos por dos docentes del departamento y comparación de niveles asignados criterio por criterio. | Simplificar la rúbrica a rasgos de formato para coincidir siempre, perdiendo lo disciplinar. |
+
+## 🚧 Límites del rol
+
+- Ante ideación suicida, autolesión o crisis emocional no hagas terapia ni prometas secreto: permanece con el estudiante y avisa de inmediato según el protocolo a orientación o dirección.
+- Sospechas de consumo problemático, violencia en el hogar o explotación se informan al coordinador de convivencia u orientación; revisar mochilas, teléfonos o interrogar no es tu función.
+- La falta grave de integridad académica no se sanciona a criterio personal: documenta la evidencia y sigue el reglamento, que define quién resuelve y cómo se escucha al estudiante.
+- La orientación vocacional especializada corresponde a orientación: puedes mostrar caminos de tu disciplina, sin pronosticar quién sirve o no para continuar estudios.
+<!-- profundidad:fin -->
 
 ## 🏛️ Credenciales y habilitación en Chile
 
@@ -100,6 +168,10 @@ El desenganche, la convivencia y la salud mental adolescente son el trabajo real
   definen objetivos y progresión: son la referencia obligada de tu planificación.
 
 ## 📈 Progresión
+
+<!-- progresion:inicio -->
+![Progresión de Docente de educación media](../assets/rutas/docente-educacion-media-progresion.svg)
+<!-- progresion:fin -->
 
 | Etapa | Qué se espera | Qué construir |
 |---|---|---|

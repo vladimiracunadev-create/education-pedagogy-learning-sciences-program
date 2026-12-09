@@ -63,8 +63,14 @@ eficaces.
 
 ## 📚 Tu ruta en el programa
 
-1. 📚 [**Parte 01 — Ciencias del aprendizaje**](../curriculum/part-01-ciencias-del-aprendizaje/README.md)
-   (013–024). Es tu base técnica; nada rinde más en este rol.
+<!-- resumen:inicio -->
+**Núcleo:** 9 partes · 108 clases · 270 horas de trabajo estimadas.
+
+![Mapa de la ruta de Diseñador instruccional](../assets/rutas/disenador-instruccional-ruta.svg)
+<!-- resumen:fin -->
+
+1. 📚 [**Partes 00 a 02**](../CURRICULUM.md) (001–036). Fundamentos, aprendizaje y desarrollo; la parte 01
+   es tu base técnica y nada rinde más en este rol.
 2. 📚 [**Parte 09 — Diseño curricular**](../curriculum/part-09-diseno-curricular/README.md)
    (109–120). Diseño inverso, resultados verificables y mapas curriculares.
 3. 📚 [**Parte 10 — Didáctica avanzada**](../curriculum/part-10-didactica-avanzada/README.md)
@@ -81,8 +87,70 @@ eficaces.
 112 (resultados de aprendizaje), 116 (diseño inverso), 117 (auditoría de alineamiento),
 137 (construcción de ítems), 159 (principios multimedia).
 
-**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **18** Alfabetización inicial y ciencia de la lectura · **20** Estrategias pedagógicas para necesidades educativas específicas · **22** Diversidad cultural, lingüística y territorial. Entre las más recientes, súmale **25** Educación de personas jóvenes y adultas y contextos especiales · **27** Ciudadanía, sostenibilidad y medios.
+<!-- especializacion:inicio -->
+**Especialización · etapa F.** Estas partes profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: [19 Metodologías y enfoques pedagógicos](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/README.md) · [18 Alfabetización inicial y ciencia de la lectura](../curriculum/part-18-alfabetizacion-inicial-y-ciencia-de-la-lectura/README.md) · [20 Estrategias pedagógicas para necesidades educativas específicas](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/README.md) · [22 Diversidad cultural, lingüística y territorial](../curriculum/part-22-diversidad-cultural-linguistica-y-territorial/README.md) · [25 Educación de personas jóvenes y adultas y contextos especiales](../curriculum/part-25-educacion-de-personas-jovenes-y-adultas-y-contextos-especiales/README.md) · [27 Ciudadanía, sostenibilidad y medios](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md).
+<!-- especializacion:fin -->
 Sin criterios de comparación de enfoques, el diseño instruccional se vuelve moda; la 20 y la 22 fijan la accesibilidad real.
+
+<!-- profundidad:inicio -->
+## 🎯 Competencias observables
+
+| Competencia | Al empezar | Con dominio | Evidencia | Clases |
+|---|---|---|---|---|
+| **Extraer desempeño del experto de contenido** | Pide al especialista sus presentaciones, las ordena por tema y le consulta qué más debería incluirse, de modo que el curso crece en cada reunión. | Entrevista sobre decisiones y errores de casos concretos, reconstruye pasos que el experto omite sin notarlo y acuerda qué queda fuera porque no sirve al desempeño comprometido. | Mapa de tareas, decisiones críticas y errores típicos, validado por el experto con exclusiones anotadas. | [121](../curriculum/part-10-didactica-avanzada/class-01-conocimiento-pedagogico-del-contenido/README.md) · [126](../curriculum/part-10-didactica-avanzada/class-06-modelamiento-y-think-aloud/README.md) · [116](../curriculum/part-09-diseno-curricular/class-08-backward-design/README.md) |
+| **Alinear resultado, evidencia y actividad** | Redacta objetivos con verbos como conocer o comprender, diseña actividades atractivas y agrega al final un cuestionario de selección múltiple igual para todo, sin comprobar qué demuestra. | Escribe resultados con condición y criterio, define la evidencia aceptable antes de producir y audita que cada actividad practique el mismo nivel cognitivo que luego se evalúa. | Matriz de alineamiento con brechas detectadas, decisiones tomadas y versión fechada para el cliente. | [112](../curriculum/part-09-diseno-curricular/class-04-resultados-de-aprendizaje/README.md) · [116](../curriculum/part-09-diseno-curricular/class-08-backward-design/README.md) · [117](../curriculum/part-09-diseno-curricular/class-09-alineamiento-constructivo/README.md) |
+| **Dosificar carga y práctica** | Reparte el contenido en módulos de duración parecida, con la teoría al principio y los ejercicios al final, sin distinguir entre quien empieza y quien ya sabe. | Secuencia ejemplos trabajados, práctica guiada e independiente con criterio de paso, retira apoyos según el desempeño y programa recuperación espaciada de lo que debe mantenerse. | Secuencia anotada con el propósito de cada actividad, criterio de avance y momentos de repaso. | [019](../curriculum/part-01-ciencias-del-aprendizaje/class-07-carga-cognitiva/README.md) · [020](../curriculum/part-01-ciencias-del-aprendizaje/class-08-practica-de-recuperacion-y-espaciado/README.md) · [128](../curriculum/part-10-didactica-avanzada/class-08-practica-guiada-e-independiente/README.md) · [127](../curriculum/part-10-didactica-avanzada/class-07-scaffolding/README.md) |
+| **Producir recursos sin ruido y accesibles** | Entrega láminas densas leídas por una locución, imágenes decorativas y videos sin subtítulos; revisa la accesibilidad solo cuando alguien reclama, con el curso ya publicado. | Justifica cada elemento por un principio multimedia, escribe alternativas textuales y subtítulos desde el guion y prueba navegación con teclado y lector antes de entregar a producción. | Guion gráfico con decisiones de diseño y lista de verificación de accesibilidad probada. | [159](../curriculum/part-13-tecnologia-e-ia-educativa/class-03-diseno-de-recursos-digitales/README.md) · [099](../curriculum/part-08-inclusion-y-educacion-especial/class-03-diseno-universal-para-el-aprendizaje/README.md) · [105](../curriculum/part-08-inclusion-y-educacion-especial/class-09-discapacidad-sensorial-y-motora/README.md) |
+| **Revisar el curso con datos de uso** | Informa inscritos, avance y satisfacción desde la plataforma, y corrige redacción o estética de los módulos según los comentarios más insistentes, sin mirar dónde se traban las personas. | Cruza abandono, respuestas por ítem y entregas para formular hipótesis sobre qué falla, prueba con usuarios del perfil real y versiona los cambios con su razón. | Bitácora de revisión con dato observado, hipótesis, cambio aplicado y resultado en la versión siguiente. | [161](../curriculum/part-13-tecnologia-e-ia-educativa/class-05-analitica-de-aprendizaje/README.md) · [142](../curriculum/part-11-evaluacion-y-psicometria/class-10-analisis-de-dificultad-y-discriminacion/README.md) · [158](../curriculum/part-13-tecnologia-e-ia-educativa/class-02-lms-y-aulas-virtuales/README.md) |
+
+## 🧩 Tres situaciones para ensayar el criterio
+
+Casos ficticios: sirven para razonar, no para copiar la respuesta.
+
+### 1. El curso de cincuenta láminas que debe quedar en una hora
+
+Una especialista ficticia en prevención entrega cincuenta láminas y pide convertirlas en un curso en línea de una hora, completo y sin recortes. Todo le parece importante. El área que encarga quiere que bodegueros nuevos sepan detener una faena insegura. La publicación está fijada en tres semanas y no se ha definido cómo se evaluará. La especialista solo dispone de dos reuniones para revisar.
+
+- **Qué hay que decidir:** Decidir qué entra y con qué evidencia. Necesitas las situaciones en que hay que detenerse, quién puede hacerlo, errores observados, el perfil y dispositivo del usuario, y quién tiene autoridad para aprobar recortes. Deja además por escrito lo descartado.
+- **La respuesta tentadora:** Comprimir las cincuenta láminas con animaciones y un cuestionario. Cumple el plazo y deja sin practicar la única decisión que importaba: reconocer el momento de detenerse.
+- **Clases que ayudan:** [116](../curriculum/part-09-diseno-curricular/class-08-backward-design/README.md) · [019](../curriculum/part-01-ciencias-del-aprendizaje/class-07-carga-cognitiva/README.md) · [112](../curriculum/part-09-diseno-curricular/class-04-resultados-de-aprendizaje/README.md)
+
+### 2. El módulo que todos aprueban al tercer intento
+
+En un programa ficticio de atención al usuario, casi nadie aprueba el cuestionario del módulo dos al primer intento y casi todos aprueban al tercero. El cliente considera exitoso el resultado. Al revisar, las preguntas muestran la alternativa correcta como la más larga, se repiten entre intentos y la retroalimentación solo indica correcto o incorrecto. El contrato incluye replicar el formato en cinco módulos más.
+
+- **Qué hay que decidir:** Decidir qué reemplazar y cómo comprobar aprendizaje. Revisa respuestas por ítem e intento, el desempeño que el módulo promete, errores reales en la atención y si la plataforma admite variantes y retroalimentación por distractor. Estima también el costo de rehacer.
+- **La respuesta tentadora:** Subir el puntaje de aprobación o limitar los intentos. Endurece un instrumento que mide memoria de la clave, y no informa si la persona atiende mejor.
+- **Clases que ayudan:** [137](../curriculum/part-11-evaluacion-y-psicometria/class-05-construccion-de-items/README.md) · [142](../curriculum/part-11-evaluacion-y-psicometria/class-10-analisis-de-dificultad-y-discriminacion/README.md) · [117](../curriculum/part-09-diseno-curricular/class-09-alineamiento-constructivo/README.md)
+
+### 3. Una versión para teléfono y con conexión mala
+
+Un organismo ficticio lanzará un curso para asistentes de aula de zonas rurales. El prototipo usa videos largos, arrastrar y soltar y un simulador que exige computador. En la consulta previa, la mayoría dice que estudiará desde el teléfono, de noche, con datos limitados; dos personas usan lector de pantalla. El simulador ya está pagado. El lanzamiento no puede moverse del inicio del semestre.
+
+- **Qué hay que decidir:** Decidir qué formato conserva el desempeño sin excluir. Prueba el prototipo en teléfonos y con lector de pantalla, estima el consumo de datos, identifica qué actividad requiere realmente simulación y cuánto cuesta cada alternativa. Define qué se explicará al cliente.
+- **La respuesta tentadora:** Mantener el diseño y ofrecer un documento descargable a quien no pueda usarlo. Esa vía paralela entrega contenido sin práctica ni retroalimentación, justamente a quienes tienen más barreras.
+- **Clases que ayudan:** [099](../curriculum/part-08-inclusion-y-educacion-especial/class-03-diseno-universal-para-el-aprendizaje/README.md) · [159](../curriculum/part-13-tecnologia-e-ia-educativa/class-03-diseno-de-recursos-digitales/README.md) · [158](../curriculum/part-13-tecnologia-e-ia-educativa/class-02-lms-y-aulas-virtuales/README.md)
+
+## 🗺️ Plan de los primeros 90 días
+
+![Plan de 90 días de Diseñador instruccional](../assets/rutas/disenador-instruccional-plan.svg)
+
+## 📊 Cómo saber si vas bien
+
+| Señal | Cómo se observa | Cómo se distorsiona |
+|---|---|---|
+| **Desempeño en la tarea final con criterios** | Producto o simulación evaluada con rúbrica, comparado con una tarea equivalente resuelta antes de iniciar el módulo. | Simplificar la tarea final hasta que reproduzca el ejemplo mostrado y cualquiera la apruebe. |
+| **Punto exacto de abandono dentro del curso** | Se identifica por pantalla o actividad dónde se detienen las personas y se contrasta con pruebas de uso y contacto directo. | Quitar la práctica exigente porque ahí se detienen, sin indagar si faltaba apoyo. |
+| **Ítems que fallan o que nadie falla** | Proporción de aciertos y frecuencia de cada distractor por versión, revisada junto con el experto de contenido. | Borrar todo ítem difícil para subir la aprobación que se informa al cliente. |
+| **Barreras de acceso resueltas antes de publicar** | Lista de pruebas con teclado, lector de pantalla, subtítulos y teléfono, con fallas, responsable y estado de corrección. | Marcar la lista por revisión automática sin que ninguna persona haya recorrido el curso. |
+
+## 🚧 Límites del rol
+
+- No decide la veracidad ni la vigencia del contenido especializado; la valida el experto designado, y las dudas normativas o de seguridad se derivan a quien responde por ellas.
+- No resuelve con un curso problemas de proceso, dotación o herramientas; cuando el levantamiento los muestra, los informa a quien encargó antes de seguir produciendo.
+- No autoriza el uso de datos personales de participantes ni de materiales de terceros; consulta al responsable de datos y al área legal antes de incorporarlos.
+- No administra la plataforma ni sus integraciones técnicas; entrega especificaciones verificables al equipo de soporte y reporta fallas con pasos para reproducirlas.
+<!-- profundidad:fin -->
 
 ## 🏛️ Credenciales y marco
 
@@ -95,6 +163,10 @@ Sin criterios de comparación de enfoques, el diseño instruccional se vuelve mo
   verificación que condicionan el formato del programa.
 
 ## 📈 Progresión
+
+<!-- progresion:inicio -->
+![Progresión de Diseñador instruccional](../assets/rutas/disenador-instruccional-progresion.svg)
+<!-- progresion:fin -->
 
 | Etapa | Qué se espera | Qué construir |
 |---|---|---|

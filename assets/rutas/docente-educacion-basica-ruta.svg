@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 704" width="900" height="704" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Ruta: Docente de educación básica</title>
+<desc>1: Partes 00–02, Fundamentos de la educación, Ciencias del aprendizaje, Desarrollo humano; 2: Parte 04, Educación básica; 3: Parte 08, Inclusión y educación especial; 4: Partes 09–12, Diseño curricular, Didáctica avanzada, Evaluación y psicometría, Gestión del aula y convivencia; 5: Parte 13, Tecnología e IA educativa; especialización: Alfabetización inicial y ciencia de la lectura, Metodologías y enfoques pedagógicos, Estrategias pedagógicas para necesidades educativas específicas, Desafíos actuales del aula, Ciudadanía, sostenibilidad y medios, Política, sociología y economía de la educación</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="703" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="19" fill="#12233a" text-anchor="start" font-weight="600">Ruta: Docente de educación básica</text>
+<rect x="84" y="58" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="92" r="17" fill="#2f6fc4"/>
+<text x="46" y="98" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="102" y="80" font-size="12" fill="#55657a" text-anchor="start">Partes 00–02 · 36 clases</text>
+<text x="102" y="100" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Fundamentos de la educación · Ciencias del aprendizaje ·</text>
+<text x="102" y="117" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Desarrollo humano</text>
+<text x="600" y="84" font-size="12" fill="#55657a" text-anchor="start">El cimiento común: qué es educar,</text>
+<text x="600" y="99" font-size="12" fill="#55657a" text-anchor="start">cómo se aprende y cómo se desarrolla</text>
+<text x="600" y="114" font-size="12" fill="#55657a" text-anchor="start">una persona.</text>
+<path d="M46 127 L46 157" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="145" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="180" r="17" fill="#2f6fc4"/>
+<text x="46" y="184" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="102" y="167" font-size="12" fill="#55657a" text-anchor="start">Parte 04 · 12 clases</text>
+<text x="102" y="187" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación básica</text>
+<text x="600" y="171" font-size="12" fill="#55657a" text-anchor="start">El núcleo del rol: lectura,</text>
+<text x="600" y="186" font-size="12" fill="#55657a" text-anchor="start">escritura, matemática, ciencias y</text>
+<text x="600" y="201" font-size="12" fill="#55657a" text-anchor="start">evaluación formativa.</text>
+<path d="M46 214 L46 244" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="232" width="786" height="62" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="263" r="17" fill="#2f6fc4"/>
+<text x="46" y="268" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<text x="102" y="254" font-size="12" fill="#55657a" text-anchor="start">Parte 08 · 12 clases</text>
+<text x="102" y="274" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Inclusión y educación especial</text>
+<text x="600" y="258" font-size="12" fill="#55657a" text-anchor="start">Tu curso tiene barreras que no ves</text>
+<text x="600" y="273" font-size="12" fill="#55657a" text-anchor="start">hasta que las buscas.</text>
+<path d="M46 294 L46 324" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="312" width="786" height="68" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="346" r="17" fill="#2f6fc4"/>
+<text x="46" y="351" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="102" y="334" font-size="12" fill="#55657a" text-anchor="start">Partes 09–12 · 48 clases</text>
+<text x="102" y="354" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Diseño curricular · Didáctica avanzada · Evaluación y psicometría</text>
+<text x="102" y="371" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">· Gestión del aula y convivencia</text>
+<text x="600" y="338" font-size="12" fill="#55657a" text-anchor="start">Currículum, didáctica, evaluación y</text>
+<text x="600" y="353" font-size="12" fill="#55657a" text-anchor="start">gestión de aula</text>
+<path d="M46 380 L46 410" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="398" width="786" height="62" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="429" r="17" fill="#2f6fc4"/>
+<text x="46" y="434" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">5</text>
+<text x="102" y="420" font-size="12" fill="#55657a" text-anchor="start">Parte 13 · 12 clases</text>
+<text x="102" y="440" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Tecnología e IA educativa</text>
+<text x="600" y="424" font-size="12" fill="#55657a" text-anchor="start">Para decidir con criterio y no por</text>
+<text x="600" y="439" font-size="12" fill="#55657a" text-anchor="start">novedad.</text>
+<text x="30" y="494" font-size="14" fill="#12233a" text-anchor="start" font-weight="600">Especialización sugerida, en este orden</text>
+<rect x="30" y="508" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="539" font-size="12" fill="#12233a" text-anchor="start">18 · Alfabetización inicial y ciencia de la lectura</text>
+<rect x="457" y="508" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="539" font-size="12" fill="#12233a" text-anchor="start">19 · Metodologías y enfoques pedagógicos</text>
+<rect x="30" y="570" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="592" font-size="12" fill="#12233a" text-anchor="start">20 · Estrategias pedagógicas para necesidades educativas</text>
+<text x="44" y="607" font-size="12" fill="#12233a" text-anchor="start">específicas</text>
+<rect x="457" y="570" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="601" font-size="12" fill="#12233a" text-anchor="start">21 · Desafíos actuales del aula</text>
+<rect x="30" y="632" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="663" font-size="12" fill="#12233a" text-anchor="start">27 · Ciudadanía, sostenibilidad y medios</text>
+<rect x="457" y="632" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="663" font-size="12" fill="#12233a" text-anchor="start">26 · Política, sociología y economía de la educación</text>
+</svg>

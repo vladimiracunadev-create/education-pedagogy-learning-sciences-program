@@ -125,7 +125,7 @@ jobs:
         run: |
           guias=$(find site/rutas -name '*.html' | wc -l)
           echo "Guías de rol publicadas: $guias"
-          test "$guias" -ge 15
+          test "$guias" -ge 19
           test -f site/rutas/index.html
 
       - name: Verificar que los diagramas llegaron al sitio

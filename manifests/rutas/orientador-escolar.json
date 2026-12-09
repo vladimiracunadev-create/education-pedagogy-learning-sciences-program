@@ -1,0 +1,172 @@
+{
+  "competencias": [
+    {
+      "nombre": "Orientar decisiones de trayectoria",
+      "inicial": "Entrega listas de carreras y aplica un test de intereses; presenta su resultado como recomendación y rara vez registra qué información recibió cada estudiante o qué quedó pendiente de verificar.",
+      "autonomo": "Combina exploración, desempeño e información verificada con fecha; hace explícitos costos, requisitos y alternativas, y deja que la decisión la tome el estudiante con su familia.",
+      "evidencia": "Ficha de trayectoria con opciones exploradas, fuentes consultadas con fecha, decisión del estudiante y próximo paso.",
+      "clases": [
+        69,
+        62,
+        313
+      ]
+    },
+    {
+      "nombre": "Detectar riesgo y derivar con seguimiento",
+      "inicial": "Reacciona cuando el caso estalla, escucha solo y deriva por correo sin antecedentes ordenados; no confirma si hubo atención ni informa al equipo qué sostener mientras tanto.",
+      "autonomo": "Aplica umbrales escritos, activa el protocolo sin demora, entrega hechos observados a la instancia competente y revisa en una fecha fijada de antemano que la atención efectivamente haya ocurrido.",
+      "evidencia": "Registro de derivación con hechos, instancia, fecha de envío, confirmación de recepción y revisiones posteriores.",
+      "clases": [
+        277,
+        279,
+        155,
+        263
+      ]
+    },
+    {
+      "nombre": "Diseñar el programa de orientación",
+      "inicial": "Reparte actividades sueltas para la hora de orientación según la contingencia, sin progresión entre niveles, sin coordinar con las jefaturas ni tener manera de saber si alguien aprendió algo.",
+      "autonomo": "Secuencia objetivos por nivel con las jefaturas, incluye afectividad y habilidades socioemocionales con expectativas realistas y define de antemano qué evidencia revisará con el equipo al cierre.",
+      "evidencia": "Plan anual de orientación por nivel, con objetivos, sesiones, responsables y evidencia de logro revisada.",
+      "clases": [
+        280,
+        283,
+        119
+      ]
+    },
+    {
+      "nombre": "Conducir entrevistas con familias",
+      "inicial": "Convoca para informar un problema, habla desde impresiones generales y cierra la reunión con recomendaciones amplias que nadie sabe cómo cumplir, quién hará ni cuándo revisar.",
+      "autonomo": "Prepara objetivo y evidencia, parte de lo que el estudiante sí hace, escucha las condiciones reales del hogar y acuerda con la familia pocas acciones verificables, con responsable y fecha de revisión.",
+      "evidencia": "Guion y acta de entrevista con acuerdos, responsables, fecha de seguimiento y resguardo de la información sensible.",
+      "clases": [
+        154,
+        10
+      ]
+    },
+    {
+      "nombre": "Seguir trayectorias en riesgo",
+      "inicial": "Se entera tarde de las ausencias, a veces por comentarios de pasillo o al cierre del semestre, y responde con citaciones iguales para causas completamente distintas.",
+      "autonomo": "Revisa la asistencia con frecuencia acordada, distingue causas conversando con cada estudiante, asigna un adulto de contacto y ajusta el apoyo según lo que observa en las semanas siguientes.",
+      "evidencia": "Nómina reservada de estudiantes en seguimiento, con causa probable, acción asignada y resultado a las seis semanas.",
+      "clases": [
+        253,
+        302,
+        188
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "La confidencia que llega con una condición",
+      "situacion": "Antonia, de segundo medio, se queda después del taller y pide que prometas no contarle a nadie antes de hablar. Cuando insistes en que no puedes prometerlo todo, igual continúa: menciona que lleva semanas durmiendo mal, que se ha hecho daño en los brazos y que en su casa «ya hay demasiados problemas». Faltan veinte minutos para que termine la jornada y la encargada habitual de estos casos está en una reunión fuera del establecimiento.",
+      "decision": "Decidir qué activar antes de que salga del colegio, quién la acompaña mientras tanto, cómo explicarle que no habrá secreto y a quién avisar sin demora ni rodeos. Se necesita el protocolo vigente, las señales relatadas y los contactos de la red de salud.",
+      "error_frecuente": "Prometer reserva para que siga hablando, o postergar la activación hasta tener otra conversación. Ambas dejan el riesgo sin respuesta y cargan sola a quien escucha.",
+      "clases": [
+        279,
+        155,
+        277
+      ]
+    },
+    {
+      "titulo": "La familia que pide un test que decida",
+      "situacion": "El padre de Joaquín, de cuarto medio, solicita por correo una prueba vocacional porque, según dice, su hijo «tiene que estudiar algo seguro y no perder el año». Joaquín dice querer una carrera técnica del área audiovisual, tiene buen desempeño en proyectos, pero nunca ha revisado un plan de estudios ni conversado con alguien que trabaje en el rubro. Las fechas de postulación se acercan y la familia espera de ti una respuesta clara esta misma semana.",
+      "decision": "Decidir qué información y qué experiencias de exploración necesita Joaquín antes de elegir, cómo encuadrar la entrevista conjunta con el padre y qué datos de duración, costo, requisitos y titulación conviene verificar en fuentes oficiales.",
+      "error_frecuente": "Aplicar el test y leer su perfil como veredicto. Resuelve la ansiedad de la reunión, pero reemplaza la exploración por una etiqueta con poco valor predictivo.",
+      "clases": [
+        69,
+        313,
+        154
+      ]
+    },
+    {
+      "titulo": "Las faltas de los lunes y viernes",
+      "situacion": "Benjamín, de primero medio, acumula desde hace dos meses inasistencias concentradas en los días lunes y viernes. El reglamento prevé citar al apoderado y advertir sobre la repitencia. En una conversación breve en el patio te cuenta que cuida a dos hermanos menores cuando su madre cambia de turno, y pide que no se informe porque teme que «les quiten a los niños».",
+      "decision": "Decidir si hay vulneración de derechos que obligue a activar la protección, qué apoyos escolares caben ya y cómo conversar con la madre. Todavía falta saber edades, frecuencia, adultos disponibles y riesgo para los hermanos.",
+      "error_frecuente": "Aplicar la citación estándar por inasistencia, o guardar silencio para conservar la confianza. La primera ignora la causa; la segunda omite evaluar un posible riesgo.",
+      "clases": [
+        253,
+        304,
+        154,
+        155
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Saber qué está abierto",
+      "acciones": [
+        "Inventaria derivaciones y casos en curso, anotando cuáles no tienen confirmación de atención ni fecha de revisión.",
+        "Lee el reglamento interno y los protocolos, y verifica con la dirección quién activa cada paso y quién reemplaza.",
+        "Contacta las instancias de la red local y registra requisitos de ingreso, tiempos de respuesta y persona de enlace."
+      ],
+      "entregable": "Mapa de derivación y estado de casos abiertos"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Instalar seguimiento regular",
+      "acciones": [
+        "Acuerda con jefaturas una revisión quincenal de asistencia y alertas, con acciones asignadas y registro de resultados.",
+        "Diagnostica con estudiantes de un nivel qué saben y qué suponen sobre sus alternativas al egresar o continuar.",
+        "Revisa el programa de orientación vigente y marca sesiones sin objetivo, sin responsable o sin evidencia posible."
+      ],
+      "entregable": "Rutina de alertas y diagnóstico de un nivel"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Rediseñar una parte del programa",
+      "acciones": [
+        "Rediseña con dos jefaturas una unidad de orientación a partir del diagnóstico y define cómo se evaluará.",
+        "Aplica la unidad, recoge evidencia antes y después, y anota qué no puede atribuirse a la intervención.",
+        "Presenta a la dirección resultados, vacíos de la red de apoyo y una decisión concreta sobre tiempos protegidos."
+      ],
+      "entregable": "Unidad aplicada con informe de resultados y límites"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Derivaciones con atención confirmada",
+      "como_se_observa": "Proporción de derivaciones del periodo con respuesta documentada de la instancia receptora, revisada mensualmente junto al tiempo transcurrido desde el envío.",
+      "mal_uso": "Cerrar casos al enviar el correo, o dejar de derivar situaciones difíciles para que el porcentaje mejore."
+    },
+    {
+      "senal": "Estudiantes en riesgo con adulto asignado",
+      "como_se_observa": "Cruce entre la nómina de asistencia crítica y el registro de seguimiento: cuántos tienen contacto designado, última conversación fechada y acción en curso.",
+      "mal_uso": "Asignar nombres en una planilla sin tiempo real para contactar, y presentar la cobertura como acompañamiento efectivo."
+    },
+    {
+      "senal": "Egresados con plan informado",
+      "como_se_observa": "Estudiantes del último nivel cuya ficha registra al menos dos alternativas exploradas, requisitos verificados y un próximo paso definido por ellos mismos.",
+      "mal_uso": "Empujar a todos hacia una postulación universitaria para exhibir resultados, desvalorizando rutas técnicas o laborales."
+    },
+    {
+      "senal": "Sesiones de orientación realizadas con objetivo",
+      "como_se_observa": "Revisión de planificaciones y registros de curso: cuántas sesiones programadas ocurrieron, con qué objetivo declarado y qué evidencia quedó.",
+      "mal_uso": "Contar horas bloqueadas en el horario aunque se hayan usado para tareas administrativas o recuperar otras asignaturas."
+    }
+  ],
+  "limites": [
+    "No diagnostica ni trata trastornos de salud mental: ante señales de riesgo o interferencia sostenida activa el protocolo y deriva a un profesional o servicio de salud.",
+    "No investiga delitos ni interroga sobre un posible abuso: registra el relato tal como surgió, avisa a la dirección y se activa la denuncia ante la autoridad competente.",
+    "No decide la carrera, el establecimiento ni el retiro de nadie: aporta información y criterios, y la decisión pertenece al estudiante y a quien lo representa legalmente.",
+    "No determina necesidades educativas especiales ni adecuaciones curriculares por sí solo: coordina con educación diferencial, el equipo técnico-pedagógico y los profesionales habilitados para evaluar."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Respuesta segura y registro",
+      "hito": "Mapa de derivación vigente y casos con seguimiento"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Programa articulado con jefaturas",
+      "hito": "Plan por nivel con evidencia revisada cada año"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Sistema de trayectorias",
+      "hito": "Red de apoyo y formación de jefaturas institucionalizada"
+    }
+  ]
+}

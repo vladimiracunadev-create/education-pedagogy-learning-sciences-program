@@ -1,0 +1,167 @@
+{
+  "competencias": [
+    {
+      "nombre": "Delimitar una pregunta que cambie algo",
+      "inicial": "Parte de un tema que le interesa, como motivación o clima, formula una pregunta amplia y busca después qué instrumento y participantes podría conseguir, sin anticipar respuestas.",
+      "autonomo": "Parte de una decisión o vacío, anticipa respuestas posibles y sus consecuencias, declara supuestos y recorta alcance según acceso, tiempo y competencias reales antes de comprometerse.",
+      "evidencia": "Ficha de pregunta con respuestas posibles, consecuencias, supuestos y prueba de factibilidad fechada.",
+      "clases": [
+        194,
+        193
+      ]
+    },
+    {
+      "nombre": "Sintetizar lo que ya se sabe",
+      "inicial": "Reúne los artículos que encuentra primero, resume uno por autor sin evaluar su calidad y concluye que existe poca investigación, sin haber registrado dónde ni cómo buscó.",
+      "autonomo": "Documenta términos, fuentes y criterios, extrae cada estudio con la misma plantilla, pondera calidad y sesgo de publicación y sintetiza por hallazgos, incluidos los contradictorios.",
+      "evidencia": "Bitácora de búsqueda, tabla de extracción y síntesis que distingue lo establecido de lo discutido.",
+      "clases": [
+        195,
+        209
+      ]
+    },
+    {
+      "nombre": "Elegir diseño y muestra defendibles",
+      "inicial": "Escoge encuesta o entrevistas por familiaridad, trabaja con los cursos que tiene disponibles y promete explicar causas o generalizar sin examinar explicaciones alternativas ni prever abandonos.",
+      "autonomo": "Justifica el diseño según la afirmación buscada, enumera explicaciones rivales, planifica muestra y potencia o selección de casos, y ajusta la conclusión a lo que queda controlado.",
+      "evidencia": "Protocolo con diseño, muestreo, amenazas, controles previstos y afirmaciones que no podrá hacer.",
+      "clases": [
+        197,
+        198,
+        200
+      ]
+    },
+    {
+      "nombre": "Analizar con rastro verificable",
+      "inicial": "Prueba cruces hasta encontrar diferencias significativas o selecciona citas expresivas, sin plan previo ni registro de los datos que dejó fuera y de por qué.",
+      "autonomo": "Fija el plan antes de mirar resultados, describe y examina faltantes y anidamiento, reporta magnitudes con intervalos, busca evidencia discrepante y etiqueta lo exploratorio como tal.",
+      "evidencia": "Plan fechado, código o libro de códigos y registro de decisiones y exclusiones.",
+      "clases": [
+        201,
+        202,
+        208
+      ]
+    },
+    {
+      "nombre": "Proteger participantes y comunicar límites",
+      "inicial": "Usa un consentimiento copiado, guarda nombres junto a las respuestas y escribe que los resultados demuestran la eficacia, dejando las limitaciones para el final, si es que caben.",
+      "autonomo": "Diseña consentimiento y asentimiento comprensibles, resuelve el rol dual, separa identificadores, devuelve resultados a la comunidad y gradúa cada verbo según la fuerza de la evidencia.",
+      "evidencia": "Protocolo ético aprobado, plan de datos e informe de devolución comprensible para participantes.",
+      "clases": [
+        203,
+        212
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Investigar con el propio curso",
+      "situacion": "Una profesora ficticia que inicia su magíster quiere comparar dos formas de retroalimentación en sus dos octavos básicos, usar las notas como resultado y entrevistar estudiantes. Ella enseña, califica e investigará. Quiere comenzar el lunes y pedir las autorizaciones cuando tenga resultados que mostrar. Un curso rinde históricamente más que el otro, varios apoderados son colegas suyos y la dirección ya la anunció como innovación del colegio.",
+      "decision": "Decidir qué puede hacerse y cuándo. Revisa exigencias del comité, autorización del establecimiento, consentimiento y asentimiento, quién recogerá datos sin presión, equivalencia de los cursos y qué recibe quien no participa. Evalúa además si el diseño responde la pregunta.",
+      "error_frecuente": "Aplicarlo como actividad normal de clase y decidir después si publica. Los estudiantes no pudieron negarse a investigar y la autorización retroactiva no repara ese problema.",
+      "clases": [
+        203,
+        197
+      ]
+    },
+    {
+      "titulo": "Un resultado favorable justo para quien financia",
+      "situacion": "Una fundación ficticia encarga evaluar su programa de tutorías. Los participantes mejoran más que los no participantes, pero se inscribieron voluntariamente y un tercio abandonó antes de la medición final. La fundación quiere titular que las tutorías elevan el aprendizaje y presentarlo para ampliar el programa a toda la región. El convenio permite a la fundación revisar el informe antes de publicarlo y el segundo pago depende de su aprobación.",
+      "decision": "Decidir qué afirmar y qué recomendar. Compara línea de base, características de quienes abandonaron, asistencia, análisis incluyendo a todos los inscritos cuando sea posible y las condiciones de independencia pactadas en el encargo. Anticipa cómo explicarlo al directorio.",
+      "error_frecuente": "Mantener el titular y mencionar la autoselección en las limitaciones. La advertencia no deshace una afirmación causal que el diseño no sostiene y que moverá recursos.",
+      "clases": [
+        197,
+        200,
+        212
+      ]
+    },
+    {
+      "titulo": "Las entrevistas que contradicen la hipótesis",
+      "situacion": "En una tesis ficticia sobre trabajo colaborativo docente, el investigador esperaba que las reuniones se valoraran como apoyo. Once entrevistas lo confirman a medias; tres las describen como control de la dirección, incluida una muy extensa. El plazo vence en seis semanas y el capítulo de resultados ya tiene su estructura armada. Tu profesora guía sugiere no complicar el relato a estas alturas.",
+      "decision": "Decidir cómo tratar los casos discrepantes. Vuelve al libro de códigos y a todo el material, examina en qué difieren esas escuelas o personas, considera una segunda codificación y resguarda el anonimato. Registra qué cambia en la interpretación y negocia el plazo si es necesario.",
+      "error_frecuente": "Tratar las tres entrevistas como excepciones y citar las confirmatorias. Los casos discrepantes pueden mostrar la condición bajo la cual el mecanismo propuesto no opera.",
+      "clases": [
+        198,
+        202,
+        193
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Recortar la pregunta y mapear el campo",
+      "acciones": [
+        "Escribir la pregunta con sus respuestas posibles y discutirla con alguien que tomaría decisiones a partir de ellas.",
+        "Ejecutar una búsqueda registrada y clasificar los estudios por diseño, población y resultado principal.",
+        "Consultar requisitos y plazos del comité de ética y de los establecimientos antes de fijar el calendario."
+      ],
+      "entregable": "Pregunta delimitada y matriz de literatura"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Escribir el protocolo y probarlo",
+      "acciones": [
+        "Definir diseño, muestra y plan de análisis, y someterlos a la crítica de un metodólogo.",
+        "Pilotear instrumentos y consentimiento con personas del perfil real, registrando confusiones y tiempo de respuesta.",
+        "Preparar el plan de datos con codificación, accesos, respaldo y fecha de destrucción."
+      ],
+      "entregable": "Protocolo presentado al comité"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Recoger o ensayar sin atajos",
+      "acciones": [
+        "Iniciar recolección solo con aprobaciones vigentes; si faltan, ensayar el análisis completo con datos simulados.",
+        "Llevar un diario fechado de desviaciones, pérdidas de participantes y decisiones tomadas en terreno.",
+        "Redactar método y estructura de resultados antes de conocer el desenlace, y acordar la devolución."
+      ],
+      "entregable": "Informe de avance con desviaciones declaradas"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Participantes retenidos y perfil de quienes salen",
+      "como_se_observa": "Flujo desde invitados hasta analizados, con motivos de salida disponibles y comparación inicial entre quienes siguen y quienes abandonan.",
+      "mal_uso": "Presionar para que nadie se retire o redefinir la muestra después para ocultar pérdidas."
+    },
+    {
+      "senal": "Desviaciones respecto del plan registrado",
+      "como_se_observa": "Se coteja el informe con el protocolo fechado y cada cambio aparece con motivo, momento y efecto sobre la inferencia.",
+      "mal_uso": "Reescribir el plan tras ver los resultados para que todo parezca confirmatorio."
+    },
+    {
+      "senal": "Análisis reproducible por otra persona",
+      "como_se_observa": "Un colega, con acceso autorizado a datos anonimizados y documentación, reconstruye tablas o codificación y registra dónde difiere.",
+      "mal_uso": "Compartir datos identificables en nombre de la apertura, sin consentimiento ni resguardo."
+    },
+    {
+      "senal": "Resultados devueltos y utilizados",
+      "como_se_observa": "Se documenta la devolución a participantes e instituciones y qué decisiones o preguntas surgieron, también cuando no hubo efecto.",
+      "mal_uso": "Entregar solo hallazgos favorables o contar la asistencia a la presentación como uso."
+    }
+  ],
+  "limites": [
+    "No inicia recolección sin las aprobaciones y consentimientos que correspondan; las dudas sobre exigencias o riesgos se resuelven con el comité de ética institucional.",
+    "No actúa como terapeuta ni investiga a solas una denuncia surgida en una entrevista; activa el protocolo del establecimiento y avisa según lo informado en el consentimiento.",
+    "No ejecuta modelos o métodos que no domina como si lo hiciera; incorpora a un estadístico o especialista cualitativo y declara su contribución.",
+    "No decide la continuidad de programas ni evalúa personas con datos recogidos para investigar; entrega hallazgos y la decisión queda en la institución."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Preguntar y proteger bien",
+      "hito": "Protocolo aprobado con pregunta delimitada"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Ejecutar y reportar con rastro",
+      "hito": "Estudio completo devuelto a la comunidad"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Dirigir y aportar al campo",
+      "hito": "Publicación arbitrada y tesistas acompañados"
+    }
+  ]
+}

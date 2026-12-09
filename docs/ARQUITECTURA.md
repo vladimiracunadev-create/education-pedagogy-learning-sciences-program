@@ -14,9 +14,10 @@ currículo, y si alguien edita una clase directamente, la validación del CI fal
 ```text
 manifests/
 ├── curriculum.json          336 registros: parte, clase, número global, título, slug
-├── etapas.json              5 etapas con sus partes y su salida
-├── parts/parts-NN-NN.json   18 packs de parte: narrativa, mapa, marco, riesgos, lecturas
+├── etapas.json              6 etapas con sus partes y su salida
+├── parts/parts-NN-NN.json   28 packs de parte: narrativa, mapa, marco, riesgos, lecturas
 ├── classes/part-NN.json     336 registros de contenido: conceptos, desarrollo, límites…
+├── rutas.json, rutas/       partes y profundidad de cada ruta por rol
 └── pedagogia/marco.json     ciclo pedagógico, estados de evidencia, criterios comunes
 
 curriculum/
@@ -28,7 +29,11 @@ curriculum/
 scripts/
 ├── generar_clases.py        manifiestos → curriculum/
 ├── generar_indice.py        manifiestos → STATUS, SYLLABUS, FILE_INDEX, GLOSARIO, catalog
-├── generar_sitio.py         markdown → site/ (HTML, buscador, tema, diagramas)
+├── diagramas.py, rutas.py   diagramas SVG y vistas de las rutas por rol
+├── generar_actividades.py   manifiestos → actividades/
+├── verificar_fuentes.py     registro de fuentes, sin red (usa fuentes.py)
+├── refrescar_fuentes.py     localizadores desde OpenLibrary, Crossref y sitios oficiales
+├── generar_sitio.py         markdown → site/ (HTML, buscador, tema)
 ├── exportar_capacitacion.py curriculum/ → capacitacion/ (paquete para LMS)
 ├── validar_estructura.py    conteos, secciones obligatorias, enlaces, manifiestos
 └── validar_encoding.py      UTF-8 sin BOM ni mojibake

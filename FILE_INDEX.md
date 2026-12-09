@@ -38,12 +38,12 @@
 | `docs/` | 20 | documentos transversales: metodología, guías, bibliografía, marcos y protocolos |
 | `international-education/` | 1 | comparación internacional de sistemas educativos |
 | `labs/` | 13 | laboratorios y simuladores de práctica |
-| `manifests/` | 42 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
+| `manifests/` | 61 | fuente única de verdad del currículo: nada se edita a mano en `curriculum/` |
 | `notebooks/` | 1 | actividades analíticas reproducibles |
 | `papers/` | 1 | plantilla de revisión crítica de artículos |
 | `projects/` | 6 | proyectos integradores mayores del programa |
-| `rutas/` | 15 | guías de carrera por rol: qué es, día a día, ruta en el programa y credenciales |
-| `scripts/` | 11 | generadores y validadores; todo lo publicado se reconstruye con ellos |
+| `rutas/` | 19 | guías de carrera por rol: qué es, día a día, ruta en el programa y credenciales |
+| `scripts/` | 12 | generadores y validadores; todo lo publicado se reconstruye con ellos |
 | `sources/` | 2 | registro de fuentes: cada obra citada con su ISBN-13, su DOI o su URL oficial |
 | `templates/` | 5 | plantillas de trabajo reutilizables |
 | `tests/` | 2 | pruebas estructurales del repositorio |

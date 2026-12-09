@@ -13,7 +13,7 @@ evidence/P08-C099-diseno-universal-para-el-aprendizaje/
 
 ## Por qué importa
 
-El programa no evalúa lectura: evalúa evidencia. Un portafolio con 216 decisiones documentadas
+El programa no evalúa lectura: evalúa evidencia. Un portafolio con 336 decisiones documentadas
 —con su fundamento, su indicador y lo que ocurrió después— muestra tu competencia mejor que
 cualquier certificado, y es lo que permite revisar tu progreso con otra persona.
 

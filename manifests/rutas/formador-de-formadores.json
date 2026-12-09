@@ -1,0 +1,167 @@
+{
+  "competencias": [
+    {
+      "nombre": "Diagnosticar la práctica que debe cambiar",
+      "inicial": "Consulta a la dirección qué taller quiere y a los docentes qué temas les interesan, y arma el programa con la lista que reúne más votos.",
+      "autonomo": "Cruza observaciones, trabajos de estudiantes y relato docente para elegir una práctica específica de una asignatura, distinguiendo vacíos de saber de falta de tiempo o materiales.",
+      "evidencia": "Diagnóstico con práctica focal, evidencia por fuente, condiciones institucionales y lo que no abordará.",
+      "clases": [
+        215,
+        183,
+        121
+      ]
+    },
+    {
+      "nombre": "Modelar la clase y su razonamiento",
+      "inicial": "Explica la estrategia con diapositivas y ejemplos genéricos, sin hacer la clase ni pedir ensayos; si preguntan cómo funcionaría con su curso, responde con principios generales.",
+      "autonomo": "Enseña el contenido real ante el grupo, verbaliza sus decisiones y errores, adapta frente a objeciones del nivel y luego hace ensayar a cada participante con retroalimentación.",
+      "evidencia": "Guion de modelamiento con decisiones explícitas, variantes por nivel y registro del ensayo docente.",
+      "clases": [
+        126,
+        121,
+        215
+      ]
+    },
+    {
+      "nombre": "Observar y conversar para mejorar",
+      "inicial": "Entra al aula con una pauta extensa, entrega una lista de fortalezas y debilidades según su estilo preferido, no registra acuerdos y promete volver cuando pueda.",
+      "autonomo": "Acuerda foco y uso de la información, describe lo ocurrido, pregunta por las razones, pacta un cambio pequeño y vuelve a observar en la fecha comprometida.",
+      "evidencia": "Ciclos de acompañamiento fechados, con evidencia observada, acuerdo, segunda observación y resguardos.",
+      "clases": [
+        183,
+        184,
+        93
+      ]
+    },
+    {
+      "nombre": "Instalar trabajo colectivo que perdure",
+      "inicial": "Reúne a los docentes para comentar experiencias, resuelve él las dudas y la conversación termina cuando se acaba el tiempo, sin acuerdos que probar ni responsables.",
+      "autonomo": "Facilita ciclos centrados en trabajos de estudiantes, forma a un par para conducirlos, negocia tiempo dentro de la jornada y se retira gradualmente sin que el ciclo se detenga.",
+      "evidencia": "Actas con evidencia revisada, prueba acordada, resultado y relevo de la facilitación.",
+      "clases": [
+        185,
+        189
+      ]
+    },
+    {
+      "nombre": "Formar a quienes formarán",
+      "inicial": "Entrega sus presentaciones a nuevos mentores y supone que, siendo buenos docentes, sabrán retroalimentar a colegas y adaptar el programa, sin observarlos ni acordar criterios.",
+      "autonomo": "Selecciona con criterios claros, hace practicar conversaciones difíciles, observa a los mentores en acción, calibra juicios entre ellos y revisa qué se distorsiona al escalar.",
+      "evidencia": "Programa de mentores con criterios, observación de su desempeño y reglas de fidelidad y adaptación.",
+      "clases": [
+        92,
+        215
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Doscientos docentes y presupuesto para un taller",
+      "situacion": "Un sostenedor ficticio pide capacitar a doscientos profesores en enseñanza de la escritura antes de marzo. Hay recursos para una jornada masiva y dos formadores. Las escuelas no han definido horas de reunión. Un piloto anterior con acompañamiento en cuatro cursos mostró cambios, pero nadie estimó lo que costaría extenderlo. El sostenedor quiere anunciar el alcance total ante su consejo la próxima semana.",
+      "decision": "Decidir alcance y secuencia. Calcula horas de acompañamiento por docente, identifica pares que podrían formarse, tiempo protegido por escuela, qué práctica será común y qué resultado puede prometerse en cada etapa. Presenta al menos dos escenarios con sus renuncias.",
+      "error_frecuente": "Hacer la jornada masiva y llamarla primera fase sin financiar las siguientes. Se consume el presupuesto y la disposición docente en un formato que difícilmente cambiará la práctica.",
+      "clases": [
+        215,
+        189
+      ]
+    },
+    {
+      "titulo": "La dirección pide el registro de las observaciones",
+      "situacion": "Acompañas a una docente ficticia que accedió a ser observada bajo acuerdo de uso formativo. Su segunda clase tuvo problemas serios de organización. La directora, que prepara la evaluación anual y las renovaciones, pide tus notas completas porque tú sí estuviste en el aula. La docente aún no sabe de la solicitud. La directora es además quien aprobó y financia tu programa.",
+      "decision": "Decidir qué entregar y a quién informar. Revisa el acuerdo escrito, quién lo firmó, si hay riesgo para estudiantes que obligue a actuar y qué vía propia tiene la dirección para evaluar. Anticipa cómo sostendrás la relación con ambas.",
+      "error_frecuente": "Entregar un resumen suavizado como favor puntual. Rompe el acuerdo igual que las notas completas y deja a todo el equipo actuando frente a cualquier observador.",
+      "clases": [
+        183,
+        184
+      ]
+    },
+    {
+      "titulo": "El profesor veterano que desarma la sesión",
+      "situacion": "En un programa ficticio de didáctica de la matemática, un docente con larga trayectoria dice que la estrategia presentada no funciona con cuarenta estudiantes y que ya la probó hace años. Varios asienten. Tú la ensayaste solo en cursos pequeños y la actividad siguiente depende de que el grupo acepte probarla. Quedan veinte minutos de sesión y hay otros veinticinco participantes.",
+      "decision": "Decidir cómo responder y qué ajustar. Pide que describa qué ocurrió, distingue condiciones de curso numeroso, reconoce lo que no has probado y acuerda una prueba acotada con criterios para ambos. Define qué harás con la actividad prevista.",
+      "error_frecuente": "Citar la investigación para zanjar la discusión. Sin examinar sus condiciones, pierdes un dato válido y el grupo concluye que la formación ignora la realidad del aula.",
+      "clases": [
+        86,
+        126,
+        215
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Ganar acuerdos y mirar aulas",
+      "acciones": [
+        "Pactar por escrito con dirección y docentes qué observaciones serán formativas y quién accederá a los registros.",
+        "Observar clases voluntarias de una misma asignatura y revisar trabajos de estudiantes para elegir un foco.",
+        "Calcular horas disponibles para sesiones, acompañamiento y reuniones, y declarar cuántos docentes pueden atenderse."
+      ],
+      "entregable": "Acuerdo de resguardo y diagnóstico focal"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Modelar, ensayar y acompañar",
+      "acciones": [
+        "Dictar o demostrar una clase con el contenido focal en condiciones reales y abrirla a objeciones.",
+        "Conducir ensayos breves donde cada docente practique la decisión nueva y reciba retroalimentación.",
+        "Completar al menos un ciclo de observación, conversación y segunda observación con cada participante inicial."
+      ],
+      "entregable": "Primer ciclo de cambio documentado"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Traspasar y medir persistencia",
+      "acciones": [
+        "Preparar a dos pares facilitadores y observarlos conduciendo una conversación y una reunión de análisis.",
+        "Volver a observar la práctica focal tras reducir tu presencia y comparar con el diagnóstico.",
+        "Informar cambios, docentes no alcanzados y condiciones institucionales pendientes, sin identificar desempeños individuales."
+      ],
+      "entregable": "Plan de relevo e informe de programa"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Práctica focal observada de forma sostenida",
+      "como_se_observa": "Misma pauta acotada antes, después y tras un periodo sin acompañamiento, con varias observaciones por docente cuando sea posible.",
+      "mal_uso": "Convertir la pauta en calificación, con lo que aparecen clases preparadas solo para la visita."
+    },
+    {
+      "senal": "Acuerdos que llegan a una segunda observación",
+      "como_se_observa": "Proporción de acuerdos con fecha cumplida por docente y formador, registrando qué impidió cerrar los restantes.",
+      "mal_uso": "Pactar cambios triviales solo para mostrar que todos los acompañamientos se cumplieron."
+    },
+    {
+      "senal": "Evidencia de estudiantes en la reunión docente",
+      "como_se_observa": "Actas muestran trabajos o registros analizados, hipótesis probada y lo que se observó en la sesión siguiente.",
+      "mal_uso": "Exhibir trabajos escogidos por su calidad para demostrar que el programa funciona."
+    },
+    {
+      "senal": "Pares que conducen sin el formador",
+      "como_se_observa": "Se observa a cada facilitador con criterios acordados y se verifica que los ciclos continúan cuando disminuye el apoyo externo.",
+      "mal_uso": "Nombrar facilitadores sin tiempo ni práctica y contar el nombramiento como capacidad instalada."
+    }
+  ],
+  "limites": [
+    "No califica ni decide contratos de los docentes que acompaña; la evaluación del desempeño sigue su propia vía, a cargo de la dirección o la instancia competente.",
+    "No ofrece terapia ni resuelve conflictos laborales que surjan en coaching; escucha lo necesario, nombra el límite y deriva a salud, convivencia o gestión de personas.",
+    "No promete mejoras de resultados estudiantiles que el diseño no puede atribuir; si se exige esa evidencia, convoca a un investigador antes de comenzar.",
+    "No sustituye al especialista de una asignatura o nivel que no domina; co-diseña con alguien que sí la enseñe y declara hasta dónde llega su experiencia."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Acompañar pares con resguardo",
+      "hito": "Dos ciclos de observación cerrados"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Sostener un programa en la escuela",
+      "hito": "Cambio de práctica que persiste sin apoyo"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Formar formadores y generar saber",
+      "hito": "Red de mentores calibrada y estudiada"
+    }
+  ]
+}

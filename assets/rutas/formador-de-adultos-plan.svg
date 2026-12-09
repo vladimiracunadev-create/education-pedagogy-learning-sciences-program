@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Formador de adultos</title>
+<desc>Días 1–30: Entender el puesto antes del curso, entregable Mapa de desempeño y causas del puesto elegido; Días 31–60: Pilotear con un grupo pequeño, entregable Guion piloto y acuerdo de transferencia firmado; Días 61–90: Verificar en el puesto y traspasar, entregable Informe de piloto y guion ejecutable por terceros</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Formador de adultos</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Entender el puesto antes del curso</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Acompañar tres turnos o jornadas</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">del puesto objetivo y registrar</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">tareas, errores frecuentes y</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">restricciones que ningún temario</text>
+<text x="52" y="216" font-size="12" fill="#12233a" text-anchor="start">menciona.</text>
+<circle cx="40" cy="237" r="3" fill="#2f6fc4"/>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">Entrevistar a jefaturas y</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">participantes por separado sobre</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">qué debería hacerse distinto y qué</text>
+<text x="52" y="286" font-size="12" fill="#12233a" text-anchor="start">hoy lo impide.</text>
+<circle cx="40" cy="307" r="3" fill="#2f6fc4"/>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">Revisar los programas anteriores y</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">anotar qué se midió, qué se</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">reportó y qué quedó sin evidencia.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Mapa de desempeño y causas del</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">puesto elegido</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Pilotear con un grupo pequeño</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Diseñar dos sesiones desde la</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">tarea crítica, con casos del</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">propio lugar y práctica con</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">retroalimentación inmediata.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Acordar con la jefatura una</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">conducta observable, el momento de</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">aplicarla y la persona que</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">acompañará.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Aplicar el piloto, anotar</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">objeciones y atrasos, y ajustar el</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">guion antes de la segunda edición.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Guion piloto y acuerdo de</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">transferencia firmado</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Verificar en el puesto y traspasar</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Observar la conducta acordada en</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">el trabajo y compararla con el</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">punto de partida registrado antes</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">del piloto.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Entregar el guion a otra persona</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">para que dicte una sesión y anotar</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">dónde necesitó explicaciones.</text>
+<circle cx="610" cy="277" r="3" fill="#2f6fc4"/>
+<text x="622" y="281" font-size="12" fill="#12233a" text-anchor="start">Presentar resultados a quien</text>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">encargó el programa, separando</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">aprendizaje, aplicación y</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">condiciones que no se cumplieron.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informe de piloto y guion</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">ejecutable por terceros</text>
+</svg>

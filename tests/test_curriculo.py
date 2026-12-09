@@ -384,3 +384,38 @@ class PruebaDocumentacion(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PruebaRutas(unittest.TestCase):
+    """Las rutas se declaran una vez y ninguna vista puede contradecirla."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.rutas = json.loads((MANIFIESTOS / "rutas.json").read_text(encoding="utf-8"))["rutas"]
+
+    def test_cada_ruta_tiene_guia_y_cada_guia_ruta(self) -> None:
+        guias = {p.stem for p in (RAIZ / "rutas").glob("*.md")} - {"README"}
+        self.assertEqual(guias, set(self.rutas))
+
+    def test_la_lista_de_cada_guia_cubre_su_nucleo(self) -> None:
+        for rol, ruta in self.rutas.items():
+            partes = {p for paso in ruta["pasos"] + ruta["opcionales"] for p in paso["partes"]}
+            if len(partes) == PARTES:
+                continue
+            texto = (RAIZ / "rutas" / f"{rol}.md").read_text(encoding="utf-8")
+            lista = texto.split("<!-- resumen:fin -->")[1].split("<!-- especializacion:inicio -->")[0]
+            citadas = {int(n) for n in re.findall(r"curriculum/part-(\d\d)", lista)}
+            for a, b in re.findall(r"\*\*Partes? (\d\d) (?:a|y Parte) (\d\d)\*\*", lista):
+                citadas |= set(range(int(a), int(b) + 1))
+            with self.subTest(rol=rol):
+                self.assertEqual(partes - citadas, set())
+
+    def test_las_rutas_por_objetivo_cuentan_bien_sus_clases(self) -> None:
+        texto = (RAIZ / "docs" / "RUTAS_DE_APRENDIZAJE.md").read_text(encoding="utf-8")
+        for seccion in texto.split("\n## "):
+            secuencia = re.search(r"^`(00 →[^`]*)`", seccion, re.M)
+            declaradas = re.search(r"\*\*(\d+) clases", seccion)
+            if secuencia and declaradas:
+                pasos = secuencia.group(1).split("→")
+                with self.subTest(ruta=seccion.split("\n")[0]):
+                    self.assertEqual(int(declaradas.group(1)), len(pasos) * 12)

@@ -109,7 +109,7 @@ su trabajo.
 
 ### 4. Cómo se traduce en decisiones de enseñanza
 
-El protocolo personal debe conocer el institucional y la normativa: quién es el encargado de convivencia, qué plazos corren, qué situaciones exigen denuncia y ante quién. Tener esa información antes de necesitarla es lo que permite actuar en minutos. Y el registro debe describir hechos observados con fecha, sin interpretaciones ni juicios sobre las personas.
+El protocolo personal debe conocer el institucional y la normativa: quién es el coordinador de convivencia educativa, qué plazos corren, qué situaciones exigen denuncia y ante quién. Tener esa información antes de necesitarla es lo que permite actuar en minutos. Y el registro debe describir hechos observados con fecha, sin interpretaciones ni juicios sobre las personas. Desde la Ley 21.809 (publicada en abril de 2026) el reglamento interno debe fijar los protocolos de investigación y, cuando involucran a estudiantes, el plazo no puede superar dos meses.
 
 ### 5. Qué sostiene la evidencia y qué no
 
@@ -253,7 +253,7 @@ Esta evidencia alimenta el artefacto de la parte: **plan de gestión de aula con
 
 ## 🏆 Reto verificable
 
-Contrasta tu protocolo con la normativa vigente y con el encargado de convivencia. Corrige los puntos donde tu procedimiento no coincide con el institucional.
+Contrasta tu protocolo con la normativa vigente y con el coordinador de convivencia educativa. Corrige los puntos donde tu procedimiento no coincide con el institucional.
 
 ## ✅ Evaluación de la clase
 
@@ -317,7 +317,7 @@ norma cambió después de la fecha de esta clase, gana la norma.
 ## ❓ Preguntas de comprobación
 
 1. ¿Qué haces en los primeros cinco minutos de una situación de riesgo?
-2. ¿Quién es el encargado de convivencia de tu establecimiento y qué plazo corre?
+2. ¿Quién coordina la convivencia educativa en tu establecimiento y qué plazo corre?
 3. ¿Cómo verificas que tu derivación llegó y fue atendida?
 
 ## 📗 Fuentes y verificación

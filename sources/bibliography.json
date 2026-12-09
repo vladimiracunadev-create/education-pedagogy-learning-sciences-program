@@ -11235,6 +11235,24 @@
       "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
     },
     {
+      "id": "biblioteca-del-congreso-nacional-de-chile-ley-21-809-sobre-convivencia-buen",
+      "type": "standard",
+      "cita": "Biblioteca del Congreso Nacional de Chile. *Ley 21.809 sobre convivencia, buen trato y bienestar de las comunidades educativas* (edición vigente).",
+      "authors": [
+        "Biblioteca del Congreso Nacional de Chile"
+      ],
+      "title": "Ley 21.809 sobre convivencia, buen trato y bienestar de las comunidades educativas",
+      "published": "",
+      "locator": "",
+      "authority": "",
+      "accessed": "",
+      "used_in": [
+        "curriculum/part-12-gestion-del-aula-y-convivencia/README.md"
+      ],
+      "status": "pendiente",
+      "nota": "hay URL oficial propuesta (https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/01/44415/01/2791088.pdf) en sources/candidatos-normativos.json, pero el sitio no respondió al verificador desde este entorno; queda pendiente de comprobación manual"
+    },
+    {
       "id": "biblioteca-del-congreso-nacional-de-chile-ley-general-de-educacion",
       "type": "standard",
       "cita": "Biblioteca del Congreso Nacional de Chile. *Ley General de Educación* y *Ley de Inclusión Escolar* (edición vigente).",
@@ -11723,29 +11741,6 @@
       ],
       "status": "pendiente",
       "nota": "documento oficial sin URL estable comprobada: se cita la edición vigente y hay que localizarla en el sitio del organismo"
-    },
-    {
-      "id": "ley-20-536-sobre-violencia-escolar",
-      "type": "standard",
-      "cita": "Ley 20.536 sobre violencia escolar y su normativa asociada (edición vigente).",
-      "authors": [],
-      "title": "Ley 20.536 sobre violencia escolar y su normativa asociada",
-      "published": "",
-      "locator": "https://www.bcn.cl/leychile/navegar?idNorma=1030087",
-      "authority": "Biblioteca del Congreso Nacional de Chile",
-      "accessed": "2026-08-19",
-      "used_in": [
-        "curriculum/part-12-gestion-del-aula-y-convivencia/README.md"
-      ],
-      "status": "verificada",
-      "resolucion": {
-        "fuente": "sitio-oficial",
-        "comprobado_en": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1030087",
-        "marcas_comprobadas": [
-          "20.536",
-          "violencia escolar"
-        ]
-      }
     },
     {
       "id": "ley-20-845-de-inclusion-escolar",

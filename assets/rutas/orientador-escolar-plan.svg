@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Orientación escolar</title>
+<desc>Días 1–30: Saber qué está abierto, entregable Mapa de derivación y estado de casos abiertos; Días 31–60: Instalar seguimiento regular, entregable Rutina de alertas y diagnóstico de un nivel; Días 61–90: Rediseñar una parte del programa, entregable Unidad aplicada con informe de resultados y límites</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Orientación escolar</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Saber qué está abierto</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Inventaria derivaciones y casos en</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">curso, anotando cuáles no tienen</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">confirmación de atención ni fecha</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">de revisión.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Lee el reglamento interno y los</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">protocolos, y verifica con la</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">dirección quién activa cada paso y</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">quién reemplaza.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Contacta las instancias de la red</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">local y registra requisitos de</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">ingreso, tiempos de respuesta y</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">persona de enlace.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Mapa de derivación y estado de</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">casos abiertos</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Instalar seguimiento regular</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Acuerda con jefaturas una revisión</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">quincenal de asistencia y alertas,</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">con acciones asignadas y registro</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">de resultados.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Diagnostica con estudiantes de un</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">nivel qué saben y qué suponen</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">sobre sus alternativas al egresar</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">o continuar.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Revisa el programa de orientación</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">vigente y marca sesiones sin</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">objetivo, sin responsable o sin</text>
+<text x="337" y="341" font-size="12" fill="#12233a" text-anchor="start">evidencia posible.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Rutina de alertas y diagnóstico de</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">un nivel</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Rediseñar una parte del programa</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Rediseña con dos jefaturas una</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">unidad de orientación a partir del</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">diagnóstico y define cómo se</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">evaluará.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Aplica la unidad, recoge evidencia</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">antes y después, y anota qué no</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">puede atribuirse a la</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">intervención.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Presenta a la dirección</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">resultados, vacíos de la red de</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">apoyo y una decisión concreta</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">sobre tiempos protegidos.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Unidad aplicada con informe de</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">resultados y límites</text>
+</svg>

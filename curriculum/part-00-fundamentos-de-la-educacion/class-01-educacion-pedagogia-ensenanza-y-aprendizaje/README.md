@@ -336,7 +336,7 @@ Catálogo completo: [registro de fuentes con localizador](../../../docs/REGISTRO
 
 ## 🔗 Conexión con el resto del programa
 
-Esta clase fija el vocabulario que usan las 215 restantes. La distinción entre enseñanza y aprendizaje reaparece con toda su fuerza en la parte 09 (alineamiento constructivo) y en la parte 11 (validez de la inferencia evaluativa).
+Esta clase fija el vocabulario que usan las 335 restantes. La distinción entre enseñanza y aprendizaje reaparece con toda su fuerza en la parte 09 (alineamiento constructivo) y en la parte 11 (validez de la inferencia evaluativa).
 
 > [!IMPORTANT]
 > Material de formación profesional. No reemplaza un título de pedagogía, una habilitación

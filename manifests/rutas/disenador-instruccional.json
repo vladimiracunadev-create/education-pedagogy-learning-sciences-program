@@ -1,0 +1,172 @@
+{
+  "competencias": [
+    {
+      "nombre": "Extraer desempeño del experto de contenido",
+      "inicial": "Pide al especialista sus presentaciones, las ordena por tema y le consulta qué más debería incluirse, de modo que el curso crece en cada reunión.",
+      "autonomo": "Entrevista sobre decisiones y errores de casos concretos, reconstruye pasos que el experto omite sin notarlo y acuerda qué queda fuera porque no sirve al desempeño comprometido.",
+      "evidencia": "Mapa de tareas, decisiones críticas y errores típicos, validado por el experto con exclusiones anotadas.",
+      "clases": [
+        121,
+        126,
+        116
+      ]
+    },
+    {
+      "nombre": "Alinear resultado, evidencia y actividad",
+      "inicial": "Redacta objetivos con verbos como conocer o comprender, diseña actividades atractivas y agrega al final un cuestionario de selección múltiple igual para todo, sin comprobar qué demuestra.",
+      "autonomo": "Escribe resultados con condición y criterio, define la evidencia aceptable antes de producir y audita que cada actividad practique el mismo nivel cognitivo que luego se evalúa.",
+      "evidencia": "Matriz de alineamiento con brechas detectadas, decisiones tomadas y versión fechada para el cliente.",
+      "clases": [
+        112,
+        116,
+        117
+      ]
+    },
+    {
+      "nombre": "Dosificar carga y práctica",
+      "inicial": "Reparte el contenido en módulos de duración parecida, con la teoría al principio y los ejercicios al final, sin distinguir entre quien empieza y quien ya sabe.",
+      "autonomo": "Secuencia ejemplos trabajados, práctica guiada e independiente con criterio de paso, retira apoyos según el desempeño y programa recuperación espaciada de lo que debe mantenerse.",
+      "evidencia": "Secuencia anotada con el propósito de cada actividad, criterio de avance y momentos de repaso.",
+      "clases": [
+        19,
+        20,
+        128,
+        127
+      ]
+    },
+    {
+      "nombre": "Producir recursos sin ruido y accesibles",
+      "inicial": "Entrega láminas densas leídas por una locución, imágenes decorativas y videos sin subtítulos; revisa la accesibilidad solo cuando alguien reclama, con el curso ya publicado.",
+      "autonomo": "Justifica cada elemento por un principio multimedia, escribe alternativas textuales y subtítulos desde el guion y prueba navegación con teclado y lector antes de entregar a producción.",
+      "evidencia": "Guion gráfico con decisiones de diseño y lista de verificación de accesibilidad probada.",
+      "clases": [
+        159,
+        99,
+        105
+      ]
+    },
+    {
+      "nombre": "Revisar el curso con datos de uso",
+      "inicial": "Informa inscritos, avance y satisfacción desde la plataforma, y corrige redacción o estética de los módulos según los comentarios más insistentes, sin mirar dónde se traban las personas.",
+      "autonomo": "Cruza abandono, respuestas por ítem y entregas para formular hipótesis sobre qué falla, prueba con usuarios del perfil real y versiona los cambios con su razón.",
+      "evidencia": "Bitácora de revisión con dato observado, hipótesis, cambio aplicado y resultado en la versión siguiente.",
+      "clases": [
+        161,
+        142,
+        158
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El curso de cincuenta láminas que debe quedar en una hora",
+      "situacion": "Una especialista ficticia en prevención entrega cincuenta láminas y pide convertirlas en un curso en línea de una hora, completo y sin recortes. Todo le parece importante. El área que encarga quiere que bodegueros nuevos sepan detener una faena insegura. La publicación está fijada en tres semanas y no se ha definido cómo se evaluará. La especialista solo dispone de dos reuniones para revisar.",
+      "decision": "Decidir qué entra y con qué evidencia. Necesitas las situaciones en que hay que detenerse, quién puede hacerlo, errores observados, el perfil y dispositivo del usuario, y quién tiene autoridad para aprobar recortes. Deja además por escrito lo descartado.",
+      "error_frecuente": "Comprimir las cincuenta láminas con animaciones y un cuestionario. Cumple el plazo y deja sin practicar la única decisión que importaba: reconocer el momento de detenerse.",
+      "clases": [
+        116,
+        19,
+        112
+      ]
+    },
+    {
+      "titulo": "El módulo que todos aprueban al tercer intento",
+      "situacion": "En un programa ficticio de atención al usuario, casi nadie aprueba el cuestionario del módulo dos al primer intento y casi todos aprueban al tercero. El cliente considera exitoso el resultado. Al revisar, las preguntas muestran la alternativa correcta como la más larga, se repiten entre intentos y la retroalimentación solo indica correcto o incorrecto. El contrato incluye replicar el formato en cinco módulos más.",
+      "decision": "Decidir qué reemplazar y cómo comprobar aprendizaje. Revisa respuestas por ítem e intento, el desempeño que el módulo promete, errores reales en la atención y si la plataforma admite variantes y retroalimentación por distractor. Estima también el costo de rehacer.",
+      "error_frecuente": "Subir el puntaje de aprobación o limitar los intentos. Endurece un instrumento que mide memoria de la clave, y no informa si la persona atiende mejor.",
+      "clases": [
+        137,
+        142,
+        117
+      ]
+    },
+    {
+      "titulo": "Una versión para teléfono y con conexión mala",
+      "situacion": "Un organismo ficticio lanzará un curso para asistentes de aula de zonas rurales. El prototipo usa videos largos, arrastrar y soltar y un simulador que exige computador. En la consulta previa, la mayoría dice que estudiará desde el teléfono, de noche, con datos limitados; dos personas usan lector de pantalla. El simulador ya está pagado. El lanzamiento no puede moverse del inicio del semestre.",
+      "decision": "Decidir qué formato conserva el desempeño sin excluir. Prueba el prototipo en teléfonos y con lector de pantalla, estima el consumo de datos, identifica qué actividad requiere realmente simulación y cuánto cuesta cada alternativa. Define qué se explicará al cliente.",
+      "error_frecuente": "Mantener el diseño y ofrecer un documento descargable a quien no pueda usarlo. Esa vía paralela entrega contenido sin práctica ni retroalimentación, justamente a quienes tienen más barreras.",
+      "clases": [
+        99,
+        159,
+        158
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Auditar antes de producir",
+      "acciones": [
+        "Elegir un curso en uso y reconstruir su matriz de resultados, actividades e instrumentos con las brechas marcadas.",
+        "Probar el curso con dos usuarios del perfil real, observando dónde se pierden sin ayudarlos.",
+        "Documentar plantillas, estándares de accesibilidad, límites de la plataforma y circuito de aprobación existentes."
+      ],
+      "entregable": "Auditoría de un curso y brechas priorizadas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Prototipar un módulo completo",
+      "acciones": [
+        "Entrevistar al experto con casos reales y obtener su acuerdo escrito sobre resultados, evidencia y exclusiones.",
+        "Construir un prototipo de baja producción con práctica, retroalimentación por error y evaluación alineada.",
+        "Someter el prototipo a prueba de uso y accesibilidad antes de grabar o programar nada definitivo."
+      ],
+      "entregable": "Prototipo probado y guion aprobado"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Publicar, medir y fijar estándar",
+      "acciones": [
+        "Exportar el módulo a la plataforma y verificar registro de intentos, navegación móvil y subtítulos funcionando.",
+        "Revisar respuestas por ítem y abandonos del primer grupo y corregir los puntos con peor desempeño.",
+        "Redactar la guía de decisiones reutilizable para que otro diseñador produzca el módulo siguiente."
+      ],
+      "entregable": "Módulo publicado con bitácora de revisión"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Desempeño en la tarea final con criterios",
+      "como_se_observa": "Producto o simulación evaluada con rúbrica, comparado con una tarea equivalente resuelta antes de iniciar el módulo.",
+      "mal_uso": "Simplificar la tarea final hasta que reproduzca el ejemplo mostrado y cualquiera la apruebe."
+    },
+    {
+      "senal": "Punto exacto de abandono dentro del curso",
+      "como_se_observa": "Se identifica por pantalla o actividad dónde se detienen las personas y se contrasta con pruebas de uso y contacto directo.",
+      "mal_uso": "Quitar la práctica exigente porque ahí se detienen, sin indagar si faltaba apoyo."
+    },
+    {
+      "senal": "Ítems que fallan o que nadie falla",
+      "como_se_observa": "Proporción de aciertos y frecuencia de cada distractor por versión, revisada junto con el experto de contenido.",
+      "mal_uso": "Borrar todo ítem difícil para subir la aprobación que se informa al cliente."
+    },
+    {
+      "senal": "Barreras de acceso resueltas antes de publicar",
+      "como_se_observa": "Lista de pruebas con teclado, lector de pantalla, subtítulos y teléfono, con fallas, responsable y estado de corrección.",
+      "mal_uso": "Marcar la lista por revisión automática sin que ninguna persona haya recorrido el curso."
+    }
+  ],
+  "limites": [
+    "No decide la veracidad ni la vigencia del contenido especializado; la valida el experto designado, y las dudas normativas o de seguridad se derivan a quien responde por ellas.",
+    "No resuelve con un curso problemas de proceso, dotación o herramientas; cuando el levantamiento los muestra, los informa a quien encargó antes de seguir produciendo.",
+    "No autoriza el uso de datos personales de participantes ni de materiales de terceros; consulta al responsable de datos y al área legal antes de incorporarlos.",
+    "No administra la plataforma ni sus integraciones técnicas; entrega especificaciones verificables al equipo de soporte y reporta fallas con pasos para reproducirlas."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Alinear y producir con criterio",
+      "hito": "Módulo propio probado con usuarios reales"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Conducir el proyecto completo",
+      "hito": "Programa revisado con datos en dos versiones"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Fijar estándares del equipo",
+      "hito": "Auditorías y plantillas adoptadas por otros"
+    }
+  ]
+}

@@ -57,7 +57,16 @@ Cuerpo normativo que la parte 08 trabaja en detalle:
 
 ## 5. Convivencia escolar y protección
 
-- **Ley 20.536** sobre violencia escolar y normativa asociada.
+- **Ley 21.809** sobre convivencia, buen trato y bienestar (Diario Oficial del 1 de abril de 2026,
+  en vigencia tres meses después). Modifica la Ley General de Educación, cuyas normas de convivencia
+  provenían de la Ley 20.536 sobre violencia escolar:
+  - exige un equipo de convivencia y un **coordinador de convivencia educativa**, como regla con
+    jornada completa y dedicación exclusiva (hay excepciones: contextos de encierro, ruralidad, aulas
+    hospitalarias, parvularia y matrícula menor a 150);
+  - exige un **Plan de Gestión de Convivencia Educativa** y fija en dos meses el plazo máximo de
+    investigación cuando involucra a estudiantes;
+  - los establecimientos subvencionados tienen nueve meses desde la vigencia para implementar sus
+    artículos 16 D a 16 H.
 - **Política Nacional de Convivencia Educativa** y orientaciones vigentes.
 - **Obligación de reglamento interno con protocolos** ante situaciones específicas.
 - **Deber de denuncia** de hechos que puedan constituir delito contra un menor, con plazos legales.

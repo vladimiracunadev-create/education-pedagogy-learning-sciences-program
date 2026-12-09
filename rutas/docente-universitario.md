@@ -67,6 +67,12 @@ produjo el diseño.
 
 ## 📚 Tu ruta en el programa
 
+<!-- resumen:inicio -->
+**Núcleo:** 9 partes · 108 clases · 270 horas de trabajo estimadas.
+
+![Mapa de la ruta de Docente universitario](../assets/rutas/docente-universitario-ruta.svg)
+<!-- resumen:fin -->
+
 1. 📚 [**Partes 00 a 02**](../CURRICULUM.md) (001–036). Los mecanismos del aprendizaje; la parte
    01 es la que más cambia una clase universitaria.
 2. 📚 [**Parte 14 — Docencia universitaria**](../curriculum/part-14-docencia-universitaria/README.md)
@@ -85,8 +91,70 @@ produjo el diseño.
 asignatura y carga), 172 (cátedra con procesamiento activo), 176 (evaluación sostenible),
 177 (integridad académica), 179 (supervisión de investigación).
 
-**Especialización · etapa F.** Las partes 18 a 27 profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: **19** Metodologías y enfoques pedagógicos · **24** Modelos educativos internacionales y evidencia comparada · **23** Bienestar, salud mental y sostenibilidad del oficio · **20** Estrategias pedagógicas para necesidades educativas específicas. Entre las más recientes, súmale **26** Política, sociología y economía de la educación · **27** Ciudadanía, sostenibilidad y medios.
+<!-- especializacion:inicio -->
+**Especialización · etapa F.** Estas partes profundizan donde el oficio se juega en la práctica. Para este rol, en este orden: [19 Metodologías y enfoques pedagógicos](../curriculum/part-19-metodologias-y-enfoques-pedagogicos/README.md) · [24 Modelos educativos internacionales y evidencia comparada](../curriculum/part-24-modelos-educativos-internacionales-y-evidencia-comparada/README.md) · [23 Bienestar, salud mental y sostenibilidad del oficio](../curriculum/part-23-bienestar-salud-mental-y-sostenibilidad-del-oficio/README.md) · [20 Estrategias pedagógicas para necesidades educativas específicas](../curriculum/part-20-estrategias-pedagogicas-para-necesidades-educativas-especificas/README.md) · [26 Política, sociología y economía de la educación](../curriculum/part-26-politica-sociologia-y-economia-de-la-educacion/README.md) · [27 Ciudadanía, sostenibilidad y medios](../curriculum/part-27-ciudadania-sostenibilidad-y-medios/README.md).
+<!-- especializacion:fin -->
 La 19 fundamenta tu decisión metodológica y la 24 te da el marco comparado para la docencia superior.
+
+<!-- profundidad:inicio -->
+## 🎯 Competencias observables
+
+| Competencia | Al empezar | Con dominio | Evidencia | Clases |
+|---|---|---|---|---|
+| **Presupuestar la carga de la asignatura** | Hereda el programa anterior, agrega una lectura y un trabajo, y calcula la carga contando horas de sala sin estimar lectura, preparación ni escritura fuera de ella. | Estima tiempos por tarea, los contrasta con registros de estudiantes, recorta contenido según la contribución al perfil de egreso y reparte las entregas considerando las otras asignaturas del semestre. | Presupuesto semanal de horas por actividad, contrastado con créditos declarados y con los recortes justificados. | [170](../curriculum/part-14-docencia-universitaria/class-02-diseno-de-asignaturas/README.md) · [118](../curriculum/part-09-diseno-curricular/class-10-diseno-de-syllabus/README.md) · [110](../curriculum/part-09-diseno-curricular/class-02-perfil-de-egreso/README.md) |
+| **Convertir la cátedra en razonamiento** | Expone con claridad desde la lógica de la disciplina, pregunta si hay dudas al final y toma el silencio como señal de que el grupo siguió el argumento. | Intercala preguntas conceptuales construidas desde errores reales, hace votar y discutir, y decide en el momento si avanza o reexplica según la distribución de respuestas del curso. | Banco de preguntas conceptuales con el error que detecta cada distractor y las votaciones registradas. | [172](../curriculum/part-14-docencia-universitaria/class-04-clase-magistral-efectiva/README.md) · [121](../curriculum/part-10-didactica-avanzada/class-01-conocimiento-pedagogico-del-contenido/README.md) · [126](../curriculum/part-10-didactica-avanzada/class-06-modelamiento-y-think-aloud/README.md) |
+| **Distribuir evaluación que sea corregible** | Programa dos pruebas y un examen, devuelve comentarios junto con la nota cuando alcanza a corregir y descubre la carga real al acumularse los trabajos. | Fija primero las horas de corrección disponibles, combina instancias breves y extensas, entrega comentarios antes de la calificación y exige una acción del estudiante sobre ellos. | Plan de evaluación con horas de corrección por instancia, fechas de devolución y uso del comentario. | [176](../curriculum/part-14-docencia-universitaria/class-08-evaluacion-universitaria/README.md) · [139](../curriculum/part-11-evaluacion-y-psicometria/class-07-retroalimentacion-efectiva/README.md) · [138](../curriculum/part-11-evaluacion-y-psicometria/class-06-rubricas-y-escalas/README.md) |
+| **Sostener la autoría del trabajo** | Mantiene el ensayo domiciliario de siempre, confía en un detector automático cuando sospecha y declara las reglas de uso de herramientas recién cuando aparece un caso. | Identifica qué evaluaciones ya no prueban aprendizaje, agrega proceso, defensa oral o datos propios, declara usos permitidos con ejemplos y conduce las sospechas con debido proceso. | Política de asignatura y mapa de evaluaciones con su vulnerabilidad, control aplicado y procedimiento ante sospecha. | [177](../curriculum/part-14-docencia-universitaria/class-09-integridad-academica/README.md) · [136](../curriculum/part-11-evaluacion-y-psicometria/class-04-evaluacion-autentica/README.md) |
+| **Dirigir trabajos con autonomía creciente** | Se reúne cuando el estudiante lo pide, corrige reescribiendo párrafos y comunica los criterios de aprobación cuando el borrador completo ya está sobre su escritorio. | Acota el alcance por escrito, pacta frecuencia y plazos de respuesta, fija hitos con señal de alerta y traspasa decisiones por etapas hasta comentar solo resultados. | Acuerdo de supervisión firmado, cronograma de hitos y registro de reuniones con compromisos. | [178](../curriculum/part-14-docencia-universitaria/class-10-proyectos-de-titulo/README.md) · [179](../curriculum/part-14-docencia-universitaria/class-11-supervision-inicial-de-investigacion/README.md) · [214](../curriculum/part-17-investigacion-doctoral-y-formacion-de-formadores/class-10-direccion-y-evaluacion-de-tesis/README.md) |
+
+## 🧩 Tres situaciones para ensayar el criterio
+
+Casos ficticios: sirven para razonar, no para copiar la respuesta.
+
+### 1. Reprobación alta en un curso de primer año
+
+En una carrera ficticia de ingeniería, la mitad de la sección reprueba el primer certamen de estática. Las clases son ordenadas y muy bien evaluadas. En las respuestas se repite el mismo diagrama de cuerpo libre mal planteado, aunque el contenido se explicó dos veces. El comité de carrera propone ayudantías extra y subir la asistencia obligatoria. Quedan cinco semanas, son noventa estudiantes y cuentas con un solo ayudante.
+
+- **Qué hay que decidir:** Decidir qué cambiar antes del segundo certamen. Necesitas clasificar los errores por tipo, revisar qué se practicó en clase y con qué corrección, estimar horas de estudio reales y ver qué preguntaba exactamente la evaluación.
+- **La respuesta tentadora:** Repetir la explicación más despacio y sumar ejercicios. Quien escucha puede reconocer el procedimiento sin saber ejecutarlo, y practicar sin corrección consolida precisamente el diagrama equivocado.
+- **Clases que ayudan:** [172](../curriculum/part-14-docencia-universitaria/class-04-clase-magistral-efectiva/README.md) · [128](../curriculum/part-10-didactica-avanzada/class-08-practica-guiada-e-independiente/README.md) · [169](../curriculum/part-14-docencia-universitaria/class-01-aprendizaje-en-educacion-superior/README.md)
+
+### 2. El informe impecable que su autor no puede explicar
+
+En un seminario ficticio de historia, un estudiante entrega un informe muy superior a sus escritos anteriores, con dos referencias que no encuentras. Un detector automático lo marca como probablemente generado. El curso no declaró reglas sobre herramientas generativas y la nota define si el estudiante mantiene un beneficio. Otro docente te aconseja reprobarlo de inmediato. Faltan cuatro días para cerrar las actas del semestre.
+
+- **Qué hay que decidir:** Decidir cómo proceder con garantías. Revisa el reglamento institucional, verifica las referencias, conversa sobre el proceso de trabajo, pide borradores o notas y define quién resuelve. Considera que no hubo regla declarada. Fija además qué evidencia aclararía la duda.
+- **La respuesta tentadora:** Usar el porcentaje del detector como prueba. No permite sostener una acusación, puede perjudicar injustamente y deja intacta la evaluación que volverá a producir el mismo conflicto.
+- **Clases que ayudan:** [177](../curriculum/part-14-docencia-universitaria/class-09-integridad-academica/README.md) · [136](../curriculum/part-11-evaluacion-y-psicometria/class-04-evaluacion-autentica/README.md)
+
+### 3. La tesis que lleva tres meses sin avanzar
+
+Una estudiante ficticia de magíster envió su marco teórico en marzo; respondiste en mayo con muchas correcciones sobre el texto. Desde entonces no escribe. Trabaja jornada completa, el plazo de entrega vence en cuatro meses y su pregunta sigue abarcando tres niveles educativos. Ella dice que está avanzando y pide solo más tiempo. Diriges otras seis tesis ese semestre y de esta no existe ningún registro de reuniones.
+
+- **Qué hay que decidir:** Decidir si acotar, reprogramar o escalar. Reúne qué se acordó sobre plazos, el estado real del texto y de los datos, su disponibilidad semanal, el reglamento de prórroga y tu propia capacidad de responder. Define qué se revisará primero.
+- **La respuesta tentadora:** Concederle tiempo y esperar el próximo borrador. Sin alcance recortado, hitos y plazos de respuesta de ambas partes, la prórroga solo desplaza el mismo bloqueo.
+- **Clases que ayudan:** [178](../curriculum/part-14-docencia-universitaria/class-10-proyectos-de-titulo/README.md) · [179](../curriculum/part-14-docencia-universitaria/class-11-supervision-inicial-de-investigacion/README.md) · [194](../curriculum/part-16-investigacion-educativa/class-02-pregunta-y-problema-de-investigacion/README.md)
+
+## 🗺️ Plan de los primeros 90 días
+
+![Plan de 90 días de Docente universitario](../assets/rutas/docente-universitario-plan.svg)
+
+## 📊 Cómo saber si vas bien
+
+| Señal | Cómo se observa | Cómo se distorsiona |
+|---|---|---|
+| **Errores conceptuales que persisten al cierre** | Se clasifican respuestas a preguntas equivalentes al inicio y al final, identificando qué concepciones erróneas siguen apareciendo en la sección. | Entrenar la pregunta exacta del certamen y presentar la mejora como comprensión del concepto. |
+| **Horas reales de estudio frente a las declaradas** | Registro breve y voluntario por actividad durante semanas representativas, comparado con la carga que corresponde a los créditos de la asignatura. | Usar el registro para juzgar el esfuerzo individual en vez de corregir el diseño del curso. |
+| **Comentarios que el estudiante efectivamente usa** | En la entrega siguiente se revisa si las observaciones previas fueron incorporadas, sobre una muestra de trabajos y con criterio explícito. | Pedir una respuesta formal obligatoria que se completa sin modificar el trabajo ni la estrategia. |
+| **Hitos de titulación cumplidos en plazo** | Tablero por tesista con fecha pactada, fecha de entrega, fecha de devolución del supervisor y alertas por dos incumplimientos. | Aprobar hitos incompletos o elegir solo tesistas rápidos para mejorar la cifra de titulación. |
+
+## 🚧 Límites del rol
+
+- No cambia por sí solo créditos, prerrequisitos ni perfil de egreso; propone con evidencia al comité curricular o a la jefatura de carrera, que decide.
+- No diagnostica ni trata problemas de salud mental de sus estudiantes; escucha, registra lo pertinente y deriva a la unidad de bienestar o apoyo psicológico de la institución.
+- No determina adecuaciones por discapacidad según su criterio personal; coordina con la unidad de inclusión, que acredita necesidades, y ajusta la evaluación sin alterar el resultado esperado.
+- No sanciona faltas a la integridad por cuenta propia; reúne antecedentes y los entrega a la instancia que el reglamento señale, resguardando el derecho a descargos.
+<!-- profundidad:fin -->
 
 ## 🏛️ Credenciales y marco en Chile
 
@@ -100,6 +168,10 @@ La 19 fundamenta tu decisión metodológica y la 24 te da el marco comparado par
   encuesta estudiantil mide satisfacción y no aprendizaje, y conviene decirlo con datos.
 
 ## 📈 Progresión
+
+<!-- progresion:inicio -->
+![Progresión de Docente universitario](../assets/rutas/docente-universitario-progresion.svg)
+<!-- progresion:fin -->
 
 | Etapa | Qué se espera | Qué construir |
 |---|---|---|

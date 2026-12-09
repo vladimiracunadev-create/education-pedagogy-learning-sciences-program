@@ -1,0 +1,170 @@
+{
+  "competencias": [
+    {
+      "nombre": "Clasificar la situación antes de actuar",
+      "inicial": "Nombra casi todo como conflicto o como bullying según quién haya reclamado primero, y elige la respuesta antes de reunir hechos sobre poder, reiteración y daño.",
+      "autonomo": "Distingue conflicto, acoso, agresión, discriminación y vulneración con criterios escritos, declara por escrito lo que todavía no sabe, resguarda mientras tanto y reclasifica sin demora cuando aparecen antecedentes nuevos.",
+      "evidencia": "Ficha de clasificación con hechos, criterios aplicados, resguardos inmediatos, tipo asignado y condición para revisarlo.",
+      "clases": [
+        150,
+        256,
+        257
+      ]
+    },
+    {
+      "nombre": "Conducir procedimientos justos",
+      "inicial": "Entrevista a los involucrados juntos, mezcla los relatos con sus conclusiones, pierde los plazos y comunica la medida sin que los afectados hayan podido presentar antecedentes.",
+      "autonomo": "Aplica el reglamento paso a paso, escucha por separado, protege sin prejuzgar, respeta los plazos y la reserva, fundamenta cada medida en hechos acreditados y deja abierta la vía de reconsideración.",
+      "evidencia": "Expediente completo con cronología, notificaciones, descargos, medidas de apoyo, resolución fundada y vía de reconsideración.",
+      "clases": [
+        155,
+        256,
+        315
+      ]
+    },
+    {
+      "nombre": "Reparar el daño y el vínculo",
+      "inicial": "Pide disculpas obligadas y apretones de manos, o convoca de inmediato una mediación sin preguntar si ambas partes quieren participar ni si existe asimetría de poder.",
+      "autonomo": "Evalúa voluntariedad y riesgo, prepara a cada parte, acuerda una reparación concreta, sin reemplazar las medidas que correspondan, y verifica con la persona dañada que se haya cumplido.",
+      "evidencia": "Acta restaurativa con condiciones evaluadas, acuerdo de reparación, plazo, fecha de verificación y resultado observado.",
+      "clases": [
+        261,
+        150
+      ]
+    },
+    {
+      "nombre": "Gestionar el plan de convivencia",
+      "inicial": "Redacta un plan con valores y efemérides, sin metas ni responsables, que se archiva una vez aprobado y no orienta ninguna decisión cotidiana del establecimiento.",
+      "autonomo": "Diagnostica, prioriza pocas metas con la comunidad, calendariza acciones, revisa los indicadores cada mes junto a la dirección y corrige o descarta las acciones que no muestran efecto.",
+      "evidencia": "Plan vigente con diagnóstico, metas, responsables, calendario, tres indicadores y registro de ajustes decididos.",
+      "clases": [
+        264,
+        189,
+        327
+      ]
+    },
+    {
+      "nombre": "Proteger y asesorar al equipo",
+      "inicial": "Atiende solo el caso que le derivan; deja al docente agredido o desbordado resolver por su cuenta y no registra patrones entre cursos o espacios.",
+      "autonomo": "Acompaña con secuencias de intervención ensayadas, activa apoyo ante agresiones al personal, analiza patrones sin buscar culpables y propone a la dirección cambios en las condiciones institucionales.",
+      "evidencia": "Protocolo de agresión y desregulación ensayado, con roles, acompañamiento posterior y análisis de patrones.",
+      "clases": [
+        259,
+        260,
+        287
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El «problema entre dos» que lleva meses",
+      "situacion": "La madre de Tomás, de sexto básico, relata que su hijo no quiere ir a clases. El profesor jefe sostiene que es una pelea recíproca con Vicente porque ambos se insultan, y propone juntarlos para que se arreglen. Dos compañeros comentan que casi todo el curso se ríe cuando Vicente imita a Tomás y que lo sacaron del grupo de juego.",
+      "decision": "Decidir cómo clasificar, qué resguardar desde hoy y qué rol tiene el grupo. Se necesita reconstruir desde cuándo ocurre, con qué frecuencia, desequilibrio de poder, participación de testigos y efecto en la asistencia mediante entrevistas separadas.",
+      "error_frecuente": "Mediar de inmediato porque ambos se insultan. Una reacción defensiva no vuelve simétrica la relación, y sentarlos juntos puede exponer más a quien es hostigado.",
+      "clases": [
+        150,
+        257,
+        261
+      ]
+    },
+    {
+      "titulo": "La captura que circuló un sábado",
+      "situacion": "El lunes a primera hora, tres apoderados envían al establecimiento capturas de un grupo de mensajería de octavo donde circula una foto editada de una estudiante, publicada el sábado desde teléfonos personales. Algunos piden revisar los celulares de todo el curso y expulsar a quien la creó. La estudiante afectada todavía no llega a clases y nadie sabe con certeza quién la creó ni quiénes la reenviaron.",
+      "decision": "Decidir qué compete a la escuela, cómo resguardar a la estudiante y la evidencia sin redistribuir la imagen, y qué derivar u orientar a denunciar según la gravedad, los antecedentes disponibles y la edad de los involucrados.",
+      "error_frecuente": "Revisar teléfonos o reenviar la foto para documentarla. Excede las atribuciones escolares, expone a otros estudiantes y amplía el daño; declararse incompetente porque ocurrió el sábado también falla.",
+      "clases": [
+        258,
+        284,
+        155
+      ]
+    },
+    {
+      "titulo": "Una silla lanzada y una profesora afectada",
+      "situacion": "Durante la clase, un estudiante de quinto básico con apoyos del equipo de inclusión lanza una silla tras una corrección pública; roza a la profesora, que queda afectada. Un grupo de docentes exige suspensión inmediata y anuncia que no volverá al curso sin ella. La familia del estudiante, en cambio, atribuye todo lo ocurrido a que no se respetó su plan de apoyo individual.",
+      "decision": "Decidir las medidas de seguridad, el acompañamiento a la docente y el procedimiento aplicable al estudiante. Falta contrastar el plan de apoyo, los antecedentes del episodio, el reglamento y los límites legales a las medidas.",
+      "error_frecuente": "Elegir un bando: sancionar para calmar al equipo, o excusar todo por el diagnóstico. En ambos casos quedan sin cambiar las condiciones que permitieron la escalada.",
+      "clases": [
+        259,
+        260,
+        98
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Ordenar casos y obligaciones",
+      "acciones": [
+        "Revisa cada caso abierto: clasificación, resguardos vigentes, plazos corriendo y compromisos pendientes de verificar.",
+        "Contrasta reglamento interno, protocolos y plan con la Ley 21.809 y registra brechas con responsable y fecha.",
+        "Confirma con la dirección quién reemplaza, quién denuncia y cuál es el canal confidencial para recibir reportes."
+      ],
+      "entregable": "Estado de casos y matriz de brechas normativas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Escuchar y medir el punto de partida",
+      "acciones": [
+        "Consulta a estudiantes, docentes, asistentes y familias sobre lugares, momentos y situaciones donde no se sienten seguros.",
+        "Analiza registros del último año distinguiendo tipos de situación, reincidencia y vacíos de información.",
+        "Ensaya con el equipo docente una secuencia de intervención ante desregulación y ajusta lo que no resulte aplicable."
+      ],
+      "entregable": "Diagnóstico de convivencia con línea base"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Intervenir en una prioridad",
+      "acciones": [
+        "Prioriza con el consejo escolar o comité un problema acotado, con hipótesis sobre su causa y meta observable.",
+        "Implementa una acción preventiva en el espacio o curso identificado y registra su fidelidad semana a semana.",
+        "Presenta resultados, límites y efectos no previstos, y decide si la acción se mantiene, cambia o se detiene."
+      ],
+      "entregable": "Ciclo de mejora documentado e indicadores definidos"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Casos resueltos dentro del plazo reglamentario",
+      "como_se_observa": "Revisión mensual de expedientes con fecha de denuncia, resguardos, resolución y notificación, separando los que exceden el plazo y la razón registrada.",
+      "mal_uso": "Cerrar investigaciones apresuradas o no ingresar denuncias formalmente para que ningún caso aparezca atrasado."
+    },
+    {
+      "senal": "Percepción de seguridad por curso y espacio",
+      "como_se_observa": "Consulta breve y anónima en momentos fijos del año, comparada por curso, lugar y grupo, junto con comentarios abiertos de estudiantes.",
+      "mal_uso": "Aplicarla después de una actividad celebratoria o con docentes mirando las respuestas, y publicar solo el promedio."
+    },
+    {
+      "senal": "Reiteración entre los mismos involucrados",
+      "como_se_observa": "Seguimiento de los casos cerrados durante las semanas acordadas, con conversación directa con la persona afectada sobre lo ocurrido después.",
+      "mal_uso": "Dar por inexistente la reiteración porque no hubo nueva denuncia, sin preguntar a quien fue agredido."
+    },
+    {
+      "senal": "Acuerdos de reparación cumplidos",
+      "como_se_observa": "Proporción de acuerdos verificados en su fecha, con evidencia de la acción comprometida y la apreciación de la persona dañada.",
+      "mal_uso": "Pactar reparaciones simbólicas fáciles de cumplir, o firmar acuerdos bajo presión para cerrar el expediente."
+    }
+  ],
+  "limites": [
+    "No investiga delitos ni determina responsabilidad penal: preserva antecedentes, informa a la dirección y asegura la denuncia ante la autoridad competente dentro del plazo legal.",
+    "No hace psicoterapia a víctimas ni agresores: contiene, activa apoyos y deriva a salud o a la red de protección cuando hay riesgo o afectación sostenida.",
+    "No aplica medidas disciplinarias fuera del reglamento ni de sus atribuciones; expulsión y cancelación de matrícula siguen el procedimiento legal y las resuelve la dirección.",
+    "No reemplaza a profesores jefes ni asistentes en la convivencia diaria: asesora, coordina y toma los casos que superan lo que puede resolverse en el aula."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Clasificar y proteger bien",
+      "hito": "Expedientes completos y plazos controlados"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Prevenir con datos",
+      "hito": "Plan revisado mensualmente con metas verificables"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Cultura de buen trato",
+      "hito": "Equipo y comunidad sostienen el plan sin personalismos"
+    }
+  ]
+}

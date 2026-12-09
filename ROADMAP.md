@@ -97,9 +97,8 @@ política educativa y la formación ciudadana. No exige hacerse completa: cada r
 
 
 - [ ] Revisión experta de las partes 25 a 27 y localizadores pendientes del registro de fuentes.
-- [ ] Ampliar `cases/` a 18 casos, uno por parte, con pauta de resolución y solución comentada.
-- [ ] Plantillas de trabajo en `templates/`: planificación, rúbrica, plan de apoyo, protocolo de
-      observación, plan de mejora y syllabus.
+- [ ] Ampliar `cases/` a 28 casos, uno por parte, con pauta de resolución y solución comentada.
+- [ ] Plantillas de trabajo en `templates/`: plan de apoyo, plan de mejora y syllabus.
 - [ ] Notebooks reproducibles para las partes 11 y 16, con los datos sintéticos de `datasets/`.
 - [ ] Una evaluación por parte con bloques ponderados, y un caso extendido por parte.
 - [ ] Laboratorios con rúbrica de 100 puntos y escenario adverso obligatorio.
@@ -107,14 +106,14 @@ política educativa y la formación ciudadana. No exige hacerse completa: cada r
 - [ ] Panel de progreso local que lea `catalog.json` y registre evidencia producida.
 - [ ] Guía de lectura por parte en `books/`, con orden sugerido y nivel de dificultad.
 
-### v1.4 — planificado
+### Pendiente de contenido
 
 - [ ] Versión en lectura fácil de las clases del tronco común.
 - [ ] Descripciones de diagramas redactadas en prosa (hoy el SVG enumera sus relaciones).
 - [ ] Manual completo en PDF, generado desde la misma fuente.
 - [ ] Banco de ítems calibrados para autoevaluación por parte.
 
-### v2.0 — en estudio
+### En estudio
 
 - [ ] Adaptaciones normativas para otros países de la región, manteniendo la capa de evidencia.
 - [ ] Trayectorias de especialización con más profundidad por área.

@@ -8,12 +8,12 @@ coincidiendo con lo publicado.
 
 | Métrica | Valor |
 |---|---:|
-| Versión | 3.0.0 |
+| Versión | 3.1.0 |
 | Etapas | 6 |
 | Partes | 28 |
 | Clases | 336 |
 | Clases por parte | 12 |
-| Palabras en las 336 clases | 1.333.144 |
+| Palabras en las 336 clases | 1.333.175 |
 | Palabras por clase | 3793–4326 (mediana 3939) |
 | Diagramas SVG | 364 (uno por clase y uno por parte) |
 | Conceptos con definición operacional | 1.344 |
@@ -22,8 +22,8 @@ coincidiendo con lo publicado.
 | Preguntas de comprobación | 1.008 |
 | Referencias bibliográficas citadas en clases | 729 |
 | Obras en el registro de fuentes | 594 |
-| Obras con localizador verificado (ISBN-13, DOI o URL oficial) | 439 (73%) |
-| Obras pendientes de localizador, declaradas y no borradas | 155 |
+| Obras con localizador verificado (ISBN-13, DOI o URL oficial) | 438 (73%) |
+| Obras pendientes de localizador, declaradas y no borradas | 156 |
 | Documentos transversales (`docs/`) | 20 |
 | Casos profesionales (`cases/`) | 9 |
 | Proyectos integradores mayores (`projects/`) | 6 |

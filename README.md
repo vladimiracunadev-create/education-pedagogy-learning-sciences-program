@@ -18,10 +18,10 @@ política educativa, y ciudadanía, sostenibilidad y medios.**
 [![Seguridad](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/security.yml)
 [![CodeQL](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program/actions/workflows/codeql.yml)
 
-[![Versión](https://img.shields.io/badge/versión-3.0.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-3.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Clases](https://img.shields.io/badge/clases-336%20·%2028%20partes-7c5cff?style=for-the-badge)](CURRICULUM.md)
 [![Contenido](https://img.shields.io/badge/contenido-1.333.144%20palabras-2e8b57?style=for-the-badge)](MANIFEST.md)
-[![Rutas](https://img.shields.io/badge/rutas%20por%20rol-14-007c83?style=for-the-badge)](rutas/README.md)
+[![Rutas](https://img.shields.io/badge/rutas%20por%20rol-18-007c83?style=for-the-badge)](rutas/README.md)
 [![Licencia](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=for-the-badge)](LICENSE-CONTENT.md)
 
 [![Python](https://img.shields.io/badge/Python-3.11%20·%203.12%20·%203.13-3776AB?style=flat-square&logo=python&logoColor=white)](scripts/)
@@ -39,7 +39,7 @@ política educativa, y ciudadanía, sostenibilidad y medios.**
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [🧰 Banco de actividades](actividades/README.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
-[📚 Bibliografía (594 obras · 439 con localizador)](docs/BIBLIOGRAFIA.md) ·
+[📚 Bibliografía (594 obras · 438 con localizador)](docs/BIBLIOGRAFIA.md) ·
 [📊 Estado verificable](STATUS.md) ·
 [📦 Manifiesto](MANIFEST.md) ·
 [🗺️ Roadmap](ROADMAP.md) ·
@@ -111,13 +111,13 @@ obligatorias que el CI verifica:
 | 🏫 Casos | 28 casos persistentes: cada parte trabaja las 12 clases sobre la misma realidad |
 | 🗺️ Diagramas | 364 diagramas SVG: uno por clase y uno por parte, más los transversales |
 | 🏆 Evaluación | 336 evidencias de aprendizaje, 1.008 preguntas de comprobación, rúbrica maestra |
-| 🧭 Rutas por rol | 14 guías de carrera con día a día, ruta, credenciales y mitos del oficio |
+| 🧭 Rutas por rol | 18 guías de carrera con día a día, ruta, credenciales y mitos del oficio |
 | 📖 Documentación | 20 documentos transversales, protocolo ético y guías de estudiante y formador |
 | 🧰 Actividades | banco de 72 actividades de aula, filtrables por edad, asignatura, modalidad y contexto |
 | 🖥️ Portal | sitio estático con buscador de las 336 clases, tema claro/oscuro y enlaces verificados |
 | 🏫 Capacitación | paquete exportable a LMS: HTML por lección, `manifiesto.json` y `programa.csv` |
 | 🔁 Reproducibilidad | todo lo publicado se regenera desde `manifests/`; el CI falla si difiere |
-| 🔧 Calidad | CI en Python 3.11–3.13, 4 validadores, 38 pruebas, markdownlint, gitleaks, zizmor y CodeQL |
+| 🔧 Calidad | CI en Python 3.11–3.13, 4 validadores, pruebas estructurales, markdownlint, gitleaks, zizmor y CodeQL |
 | 🎓 Título profesional | ⚪ no lo otorga y no lo reemplaza |
 
 ## 🌟 Qué lo hace distinto
@@ -206,7 +206,7 @@ Su estado inicial deja el problema a la vista:
 | Planes de apoyo que cambian algo en el aula | 3 de 14 | El resto se completa, se firma y se archiva |
 | Prioridades del plan de mejora sin línea base | 8 de 8 | Nada es verificable: no se puede saber si algo mejoró |
 
-Cada parte retoma este caso con un problema propio —los 18 declarados en
+Cada parte retoma este caso con un problema propio —los 28 declarados en
 [`manifests/pedagogia/casos.json`](manifests/pedagogia/casos.json)— y lo usa en su **ejemplo
 trabajado** y en su **caso profesional**, para que veas cómo cambia tu diagnóstico a medida que
 avanzas. Cada parte cierra con un **artefacto** que se acumula en tu portafolio.
@@ -215,14 +215,16 @@ avanzas. Cada parte cierra con un **artefacto** que se acumula en tu portafolio.
 
 Este es el rasgo que ordena el programa: **ninguna clase afirma más de lo que puede sostener.**
 
+<!-- evidencia:inicio -->
 | Estado | Qué significa | Clases |
 |---|---|---:|
-| `ROBUSTA` | evidencia convergente, experimental y replicada | 45 |
-| `CONSISTENTE` | evidencia amplia, mayormente observacional | 90 |
-| `EMERGENTE` | cuerpo de estudios reciente o poco replicado | 16 |
-| `EN-DEBATE` | desacuerdo activo y publicado entre especialistas | 20 |
-| `MARCO-NORMATIVO` | lo decide una norma vigente, no la evidencia | 19 |
-| `PRACTICA-PROFESIONAL` | saber del oficio, sin diseños que lo prueben | 26 |
+| `ROBUSTA` | evidencia convergente, experimental y replicada | 54 |
+| `CONSISTENTE` | evidencia amplia, mayormente observacional | 137 |
+| `EMERGENTE` | cuerpo de estudios reciente o poco replicado | 28 |
+| `EN-DEBATE` | desacuerdo activo y publicado entre especialistas | 32 |
+| `MARCO-NORMATIVO` | lo decide una norma vigente, no la evidencia | 37 |
+| `PRACTICA-PROFESIONAL` | saber del oficio, sin diseños que lo prueben | 48 |
+<!-- evidencia:fin -->
 
 [Cómo se asignó cada estado y qué neuromitos rechaza el programa →](docs/ESTANDARES_DE_EVIDENCIA.md)
 
@@ -294,26 +296,32 @@ Es autocontenido: sin cuentas, sin rastreadores y sin dependencias externas.
 
 ## 🧭 Rutas por rol
 
-**14 guías de carrera completas.** Cada una explica qué es el puesto y por qué importa, cómo es un
+**18 guías de carrera completas.** Cada una explica qué es el puesto y por qué importa, cómo es un
 día real, qué hay que saber, qué partes del programa lo preparan, qué credencial exige Chile, cómo
 progresa y qué mitos lo rodean.
 
-| Rol | Núcleo recomendado | Clases | Artefacto faro |
-|---|---|---:|---|
-| 🍎 **[Docente de educación básica](rutas/docente-educacion-basica.md)** | 00–02 · 04 · 08–13 | 156 | Unidad con diagnóstico por componente |
-| 🧭 **[Docente de educación media](rutas/docente-educacion-media.md)** | 00–02 · 05 · 08–13 | 156 | Protocolo de autoridad y evaluación auténtica |
-| 🧸 **[Educador/a de párvulos](rutas/educadora-de-parvulos.md)** | 00–03 · 08 · 09 · 11 | 120 | Experiencia con documentación pedagógica |
-| 🔧 **[Docente técnico-profesional](rutas/docente-tecnico-profesional.md)** | 00–02 · 06 · 08–12 | 144 | Módulo TP con rúbricas calibradas |
-| ♿ **[Educador/a diferencial](rutas/educador-diferencial.md)** | 00–02 · 08–12 | 96 | Mapa de barreras y plan de apoyo vivo |
-| 📋 **[Jefatura técnico-pedagógica](rutas/jefe-utp.md)** | 00–02 · 09–11 · 15 | 108 | Mapa curricular auditado y observación acordada |
-| 🏫 **[Dirección escolar](rutas/director-escolar.md)** | 00–02 · 08 · 11 · 12 · 15 · 16 | 120 | Plan de mejora con indicadores desagregados |
-| 👷 **[Formador de adultos](rutas/formador-de-adultos.md)** | 00–02 · 07 · 09–11 · 13 | 120 | Programa ejecutable por otro formador |
-| 🎓 **[Docente universitario](rutas/docente-universitario.md)** | 00–02 · 09–11 · 13 · 14 · 16 | 132 | Syllabus con carga calculada y cátedra activa |
-| 🧩 **[Diseñador instruccional](rutas/disenador-instruccional.md)** | 01 · 07–11 · 13 | 108 | Matriz de alineamiento y paquete para LMS |
-| 📊 **[Especialista en evaluación](rutas/especialista-evaluacion.md)** | 00–02 · 09 · 11 · 16 · 17 | 108 | Argumento de validez con análisis de ítems |
-| 🤖 **[Especialista en IA educativa](rutas/especialista-ia-educativa.md)** | 00–02 · 09–11 · 13 · 16 | 120 | Tutor documentado con resguardo de datos |
-| 🔬 **[Investigador educativo](rutas/investigador-educativo.md)** | 00–02 · 11 · 16 · 17 | 84 | Investigación con ética y límites declarados |
-| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 336 | Formación docente con cambio de práctica medido |
+<!-- rutas:inicio -->
+| Rol | Núcleo | Clases | Especialización sugerida | Producto principal |
+|---|---|---:|---|---|
+| 🍎 **[Docente de educación básica](rutas/docente-educacion-basica.md)** | 00–02 · 04 · 08–13 | 120 | 18 · 19 · 20 · 21 · 27 · 26 | Unidad con diagnóstico por componente |
+| 🧭 **[Docente de educación media](rutas/docente-educacion-media.md)** | 00–02 · 05 · 08–13 | 120 | 19 · 21 · 23 · 22 · 27 · 25 · 26 | Protocolo de autoridad y evaluación auténtica |
+| 🧸 **[Educador/a de párvulos](rutas/educadora-de-parvulos.md)** | 00–03 · 08–09 · 11–12 | 96 | 18 · 22 · 20 · 23 · 27 · 26 | Experiencia con documentación pedagógica |
+| 🔧 **[Docente técnico-profesional](rutas/docente-tecnico-profesional.md)** | 00–02 · 06 · 08–12 | 108 | 19 · 20 · 21 · 24 · 25 · 26 | Módulo TP con rúbricas calibradas |
+| ♿ **[Educador/a diferencial](rutas/educador-diferencial.md)** | 00–02 · 08–12 | 96 | 20 · 18 · 22 · 23 · 25 · 26 | Mapa de barreras y plan de apoyo vivo |
+| 📋 **[Jefatura técnico-pedagógica](rutas/jefe-utp.md)** | 00–02 · 08–11 · 15 | 96 | 18 · 19 · 24 · 21 · 26 · 27 | Mapa curricular auditado y observación acordada |
+| 🏫 **[Dirección escolar](rutas/director-escolar.md)** | 00–02 · 08 · 11–12 · 15–16 | 96 | 21 · 23 · 24 · 22 · 26 · 27 · 25 | Plan de mejora con indicadores desagregados |
+| 👷 **[Formador de adultos](rutas/formador-de-adultos.md)** | 00–02 · 07 · 09–11 · 13 | 96 | 19 · 22 · 20 · 23 · 25 · 27 | Programa ejecutable por otro formador |
+| 🎓 **[Docente universitario](rutas/docente-universitario.md)** | 00–02 · 09–11 · 13–14 · 16 | 108 | 19 · 24 · 23 · 20 · 26 · 27 | Syllabus con carga calculada y cátedra activa |
+| 🧩 **[Diseñador instruccional](rutas/disenador-instruccional.md)** | 00–02 · 07–11 · 13 | 108 | 19 · 18 · 20 · 22 · 25 · 27 | Matriz de alineamiento y paquete para LMS |
+| 📊 **[Especialista en evaluación](rutas/especialista-evaluacion.md)** | 00–02 · 08–09 · 11 · 16–17 | 96 | 18 · 24 · 20 · 21 · 26 | Argumento de validez con análisis de ítems |
+| 🤖 **[Especialista en IA educativa](rutas/especialista-ia-educativa.md)** | 00–02 · 08–11 · 13 · 16 | 108 | 19 · 21 · 23 · 24 · 27 · 26 | Tutor documentado con resguardo de datos |
+| 🔬 **[Investigador educativo](rutas/investigador-educativo.md)** | 00–02 · 11 · 16–17 | 72 | 24 · 18 · 22 · 21 · 26 · 25 | Investigación con ética y límites declarados |
+| 🧑‍🏫 **[Formador de formadores](rutas/formador-de-formadores.md)** | el programa completo | 336 | — | Formación docente con cambio de práctica medido |
+| 🗺️ **[Orientación escolar](rutas/orientador-escolar.md)** | 00–02 · 05 · 08 · 12 · 21 · 23 | 96 | 26 · 22 · 20 · 27 | Plan de orientación con mapa de derivación y seguimiento |
+| 🤝 **[Coordinación de convivencia](rutas/coordinador-de-convivencia.md)** | 00–02 · 08 · 12 · 15 · 21 · 23 | 96 | 20 · 27 · 22 · 26 | Plan de convivencia con protocolos e indicadores |
+| 🌙 **[Docente de jóvenes y adultos](rutas/docente-epja.md)** | 00–02 · 07–11 · 25 | 108 | 22 · 23 · 21 · 26 | Plan modular con diagnóstico y reenganche |
+| ⚖️ **[Analista de política educativa](rutas/analista-de-politica-educativa.md)** | 00–02 · 11 · 15–16 · 24 · 26 | 96 | 22 · 25 · 21 · 18 | Informe de decisión con alternativas y seguimiento |
+<!-- rutas:fin -->
 
 ➡️ **[Ver todas las rutas con su guía completa](rutas/README.md)** ·
 [Rutas por objetivo de aprendizaje](docs/RUTAS_DE_APRENDIZAJE.md)
@@ -388,7 +396,7 @@ llega a `main` en rojo**, y el portal se verifica después de construirse.
 
 | ⚙️ Workflow | Qué cubre |
 |---|---|
-| 🧪 [ci.yml](.github/workflows/ci.yml) | Validadores y 38 pruebas estructurales en Python 3.11, 3.12 y 3.13 |
+| 🧪 [ci.yml](.github/workflows/ci.yml) | Validadores y pruebas estructurales en Python 3.11, 3.12 y 3.13 |
 | 🔁 [ci.yml · reproducibilidad](.github/workflows/ci.yml) | Regenera todo desde `manifests/` y falla si difiere de lo confirmado |
 | 🚀 [pages.yml](.github/workflows/pages.yml) | Construye, verifica enlaces y publica el portal y el paquete de capacitación |
 | 🔒 [security.yml](.github/workflows/security.yml) | Secretos con gitleaks, workflows con zizmor y ausencia de datos personales |
@@ -401,7 +409,7 @@ python scripts/generar_clases.py --check   # lo publicado coincide con los manif
 python scripts/generar_indice.py --check   # documentos generados al día
 python scripts/validar_estructura.py       # 22 secciones por clase, mínimo de palabras y enlaces
 python scripts/validar_encoding.py         # UTF-8 sin BOM ni mojibake
-python -m unittest discover -s tests -v    # 38 pruebas estructurales
+python -m unittest discover -s tests -v    # pruebas estructurales
 ```
 
 ## 👩‍🏫 Para instructores
@@ -415,7 +423,7 @@ complicación. De ahí salen cuatro formatos:
 | 🎯 **Sesión única** | 90 min | Una clase completa con su taller y su evidencia |
 | 📦 **Módulo focalizado** | 6–10 semanas | Una parte completa con acompañamiento en el aula |
 | 🏛️ **Comunidad profesional** | permanente | Una clase por reunión, con evidencia real del establecimiento |
-| 🎓 **Programa completo** | 12–18 meses | Las cinco etapas con proyectos integradores y portafolio |
+| 🎓 **Programa completo** | 12–18 meses | Las seis etapas con proyectos integradores y portafolio |
 
 El paquete exportable no duplica el contenido: lo deriva de la misma fuente.
 
@@ -452,7 +460,7 @@ y el enlace a las clases que la usan.
 |---|---|---:|
 | Biggs, J. & Tang, C. (2011). *Teaching for Quality Learning at University* | alineamiento constructivo: coherencia entre lo declarado, lo enseñado y lo evaluado | 9 |
 | Booth, T. & Ainscow, M. (2011). *Index for Inclusion* | convierte la inclusión en indicadores revisables, no en declaración | 8 |
-| Bryk, A. et al. (2015). *Learning to Improve* | probar en pequeño y con datos antes de comprometer a toda la institución | 7 |
+| Bryk, A. et al. (2015). *Learning to Improve* | probar en pequeño y con datos antes de comprometer a toda la institución | 8 |
 | Bryk, A. & Schneider, B. (2002). *Trust in Schools* | la confianza relacional como condición de cualquier mejora sostenida | 6 |
 | Castles, A., Rastle, K. & Nation, K. (2018). *Ending the Reading Wars* | qué está resuelto y qué sigue abierto en la enseñanza de la lectura | 6 |
 | Rosenshine, B. (2012). *Principles of Instruction* | los principios de enseñanza con respaldo empírico convergente | 6 |
@@ -552,7 +560,7 @@ original: **ninguna obra se reproduce**, se cita para orientar la lectura direct
 ```text
 manifests/     fuente única de verdad: nada de curriculum/ se edita a mano
 curriculum/    28 partes · 336 clases generadas
-rutas/         14 guías de carrera por rol
+rutas/         18 guías de carrera por rol
 actividades/   banco de 72 actividades de aula, generado desde manifests/
 docs/          metodología, guías, bibliografía, glosario, marcos y protocolos
 scripts/       generadores y validadores (solo biblioteca estándar de Python)

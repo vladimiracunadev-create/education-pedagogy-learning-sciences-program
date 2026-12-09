@@ -21,7 +21,7 @@ y ese es el estándar que conviene aplicar aquí.
 
 ### a) Programa completo por etapas (12 a 18 meses)
 
-Las cinco etapas en orden, con un encuentro quincenal por parte y revisión de evidencias.
+Las seis etapas en orden, con un encuentro quincenal por parte y revisión de evidencias.
 Adecuado para formación inicial docente o para un plan institucional de largo aliento.
 
 ### b) Módulo focalizado (6 a 10 semanas)

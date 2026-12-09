@@ -1,0 +1,171 @@
+{
+  "competencias": [
+    {
+      "nombre": "Delimitar el problema de política",
+      "inicial": "Acepta el encargo tal como llega, define el problema como la ausencia de la solución preferida y no distingue su magnitud, quiénes resultan afectados ni qué mecanismo es probable.",
+      "autonomo": "Reformula la pregunta con magnitud, población y brechas verificadas, separa causas hipotéticas, identifica a quién corresponde decidir y acuerda con esa persona el alcance antes de empezar a analizar.",
+      "evidencia": "Ficha de problema con indicadores, afectados, hipótesis causales, atribuciones y pregunta acordada con quien decide.",
+      "clases": [
+        314,
+        315,
+        324
+      ]
+    },
+    {
+      "nombre": "Valorar la evidencia causal",
+      "inicial": "Acumula solo estudios que apoyan la postura esperada, mezcla correlaciones con efectos causales y reporta significación estadística sin tamaño, intervalo ni población donde se observó.",
+      "autonomo": "Clasifica diseños y amenazas, informa magnitud e incertidumbre, distingue efectos por subgrupo, busca activamente estudios contrarios y declara qué preguntas no puede responder la evidencia disponible.",
+      "evidencia": "Matriz de evidencia con diseño, población, resultado, magnitud, amenazas y aplicabilidad de cada estudio.",
+      "clases": [
+        197,
+        201,
+        323
+      ]
+    },
+    {
+      "nombre": "Estimar costos e incentivos",
+      "inicial": "Multiplica un valor unitario por la matrícula total, omite el tiempo docente y los apoyos necesarios, y no se pregunta qué conductas inducirá la fórmula propuesta.",
+      "autonomo": "Costea ingredientes, prueba escenarios de asistencia y matrícula, anticipa qué establecimientos ganarán o perderán y señala con claridad los supuestos que más cambian el resultado.",
+      "evidencia": "Planilla de costeo con supuestos explícitos, análisis de sensibilidad y distribución de efectos por tipo de establecimiento.",
+      "clases": [
+        316,
+        318,
+        323
+      ]
+    },
+    {
+      "nombre": "Prever implementación y efectos no deseados",
+      "inicial": "Supone que publicar la norma basta para que todos la cumplan, consulta solo a los niveles centrales y diseña indicadores sin considerar cómo podrían manipularse.",
+      "autonomo": "Sigue el recorrido hasta el aula, recoge restricciones de quienes ejecutan, anticipa distorsiones probables y define señales de alerta, medidas de contraste y condiciones concretas de revisión.",
+      "evidencia": "Mapa de implementación con actores, recursos, puntos de desvío y registro de efectos indeseados vigilados.",
+      "clases": [
+        314,
+        319,
+        322
+      ]
+    },
+    {
+      "nombre": "Recomendar y comunicar con honestidad",
+      "inicial": "Presenta una sola alternativa defendible junto a opciones débiles, esconde los criterios de valor y escribe un informe extenso del que no se desprende una decisión clara.",
+      "autonomo": "Compara opciones reales con criterios explícitos, muestra renuncias y desacuerdos, recomienda declarando su grado de confianza y ajusta el formato al tiempo de quien decide.",
+      "evidencia": "Minuta de dos páginas con alternativas, criterios, recomendación, incertidumbre y condición para revisarla.",
+      "clases": [
+        324,
+        300,
+        322
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El alza que pide un titular",
+      "situacion": "Una prueba internacional muestra un aumento de pocos puntos en lectura para el país. Una autoridad quiere anunciar mañana en conferencia de prensa que se debe a un programa emblemático iniciado dos años antes, que en la práctica no llegó a todos los establecimientos del país. El equipo de comunicaciones ya tiene el borrador y te pide un párrafo que respalde la relación.",
+      "decision": "Decidir qué puede afirmarse. Hace falta revisar el margen de error, cambios de cobertura o muestra, la edad evaluada frente a la población atendida por el programa y si existe algún grupo de comparación razonable.",
+      "error_frecuente": "Escribir que el resultado «es consistente con» el programa para no contradecir a nadie. La ambigüedad se leerá como causalidad y comprometerá la credibilidad cuando el puntaje baje.",
+      "clases": [
+        290,
+        201,
+        299
+      ]
+    },
+    {
+      "titulo": "Premiar a las escuelas que más suben",
+      "situacion": "Un sostenedor propone repartir desde el próximo año un incentivo anual en dinero entre sus escuelas según el alza del puntaje promedio. Varias de esas escuelas son muy pequeñas y sus promedios oscilan mucho, dos reciben la mayor parte de los estudiantes que llegan a mitad de año y la directiva quiere implementarlo el próximo periodo porque «lo que no se premia no mejora».",
+      "decision": "Decidir si recomendar la medida, modificarla o descartarla. Se requiere conocer la variación aleatoria por tamaño, la movilidad de matrícula, las conductas que incentiva, los costos totales y qué apoyo recibe la escuela que no sube.",
+      "error_frecuente": "Corregir la fórmula con más decimales y mantener las consecuencias. No resuelve que el ruido premie al azar ni que convenga evitar a quienes bajan el promedio.",
+      "clases": [
+        319,
+        274,
+        188
+      ]
+    },
+    {
+      "titulo": "La observación entre pares traída de afuera",
+      "situacion": "Tras una visita de estudio al extranjero, una comisión técnica propone volver obligatorio por norma en todos los establecimientos un ciclo de estudio de clases inspirado en el modelo de Japón, con una pauta única y reporte mensual. El borrador no contempla horas protegidas para los docentes ni facilitadores formados, y la autoridad espera mostrar resultados en aprendizajes dentro de un año.",
+      "decision": "Decidir qué mecanismo vale la pena adoptar, en qué condiciones, a qué escala y con qué evidencia de avance. Falta estimar el tiempo docente real, las capacidades de facilitación y lo que se dejará de hacer.",
+      "error_frecuente": "Aprobar la pauta y exigir el reporte, o descartar la idea porque Chile no es Japón. Una copia la forma sin el mecanismo; la otra evita analizarlo.",
+      "clases": [
+        289,
+        294,
+        314
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Aprender el terreno y sus datos",
+      "acciones": [
+        "Reconstruye las atribuciones, normas y plazos de las políticas a tu cargo desde sus textos vigentes.",
+        "Documenta las bases de datos disponibles: definiciones, cobertura, cambios de medición, vacíos y condiciones de uso.",
+        "Entrevista a quienes deciden y a quienes implementan para saber qué preguntas siguen sin respuesta."
+      ],
+      "entregable": "Mapa de atribuciones, actores y fuentes de datos"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Producir un análisis acotado",
+      "acciones": [
+        "Acuerda una pregunta de política con quien decidirá, fijando alcance, plazo y criterios antes de mirar resultados.",
+        "Revisa la evidencia con una matriz de diseños y límites, buscando activamente estudios que contradigan tu hipótesis.",
+        "Compara dos alternativas reales y el mantenimiento del estado actual, con costos por ingredientes y supuestos visibles."
+      ],
+      "entregable": "Borrador de informe con alternativas comparadas"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Someterlo a crítica y seguimiento",
+      "acciones": [
+        "Pide a un colega y a un implementador que intenten refutar el análisis y registra qué cambia.",
+        "Presenta una versión de dos páginas, anotando preguntas de quienes deciden y la decisión que finalmente se adopta.",
+        "Define indicadores, efectos indeseados, responsable y fecha para revisar la recomendación con datos nuevos."
+      ],
+      "entregable": "Informe de decisión y plan de seguimiento"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Afirmaciones con fuente y diseño trazables",
+      "como_se_observa": "Un revisor toma afirmaciones del informe al azar y llega al estudio, dato o norma, identificando población, fecha y tipo de diseño.",
+      "mal_uso": "Acumular citas como adorno, o usar una fuente secundaria que dice más que el estudio original."
+    },
+    {
+      "senal": "Supuestos decisivos sometidos a sensibilidad",
+      "como_se_observa": "El informe identifica los supuestos que cambian la recomendación y muestra el resultado bajo valores plausibles distintos del central.",
+      "mal_uso": "Elegir rangos tan estrechos que la conclusión nunca cambie y presentarla como robusta."
+    },
+    {
+      "senal": "Recomendaciones revisadas en la fecha fijada",
+      "como_se_observa": "Registro de recomendaciones adoptadas, con indicadores, fecha de revisión y constancia de lo observado y de la decisión posterior.",
+      "mal_uso": "Medir la influencia por cuántas se adoptan, incentivando a recomendar lo que la autoridad ya quería."
+    },
+    {
+      "senal": "Efectos distribuidos entre grupos informados",
+      "como_se_observa": "Cada análisis desagrega impactos esperados u observados por nivel socioeconómico, territorio, dependencia o necesidad de apoyo, declarando lo que falta.",
+      "mal_uso": "Desagregar hasta obtener grupos minúsculos y presentar su ruido como brecha o como mejora."
+    }
+  ],
+  "limites": [
+    "No toma la decisión política ni elige los valores en nombre de quien responde por ella: muestra alternativas, renuncias e incertidumbre ante la autoridad competente.",
+    "No emite interpretaciones legales vinculantes: las dudas sobre atribuciones, plazos o legalidad se derivan a la asesoría jurídica o a la Superintendencia de Educación.",
+    "No diagnostica a escuelas, docentes ni estudiantes particulares a partir de datos agregados: los casos individuales corresponden a quienes tienen contacto y atribución para atenderlos.",
+    "No accede ni cruza datos personales sin base autorizada: consulta al responsable de protección de datos o al comité de ética antes de usarlos."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Rigor y trazabilidad",
+      "hito": "Primera minuta revisada con límites declarados"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Análisis de decisión completo",
+      "hito": "Recomendación con seguimiento a una política aplicada"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Estándar de evidencia",
+      "hito": "Agenda de evaluación adoptada por la institución"
+    }
+  ]
+}

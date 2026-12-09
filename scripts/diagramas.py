@@ -369,3 +369,152 @@ def portada(titulo: str, partes: int, clases: int, actividades: int, etapas: lis
         cuerpo.append(texto_centrado(x, 266, [f"{len(etapa['partes'])} partes"], 12, TENUE, False))
     return documento(ancho, alto, titulo,
                      f"Programa de {partes} partes y {clases} clases en {cantidad} etapas.", cuerpo)
+
+
+# --------------------------------------------------------------------------- #
+# Rutas por rol
+# --------------------------------------------------------------------------- #
+
+def _texto(x: float, y: float, texto: str, cuerpo: int = CUERPO, color: str = TINTA,
+           negrita: bool = False, ancla: str = "start") -> str:
+    peso = ' font-weight="600"' if negrita else ""
+    return (f'<text x="{x:.0f}" y="{y:.0f}" font-size="{cuerpo}" fill="{color}" '
+            f'text-anchor="{ancla}"{peso}>{esc(texto)}</text>')
+
+
+def _panel(x: float, y: float, ancho: float, alto: float, estilo: str,
+           discontinuo: bool = False) -> str:
+    relleno, trazo = ESTILOS[estilo]
+    guion = ' stroke-dasharray="6 4"' if discontinuo else ""
+    return (f'<rect x="{x:.0f}" y="{y:.0f}" width="{ancho:.0f}" height="{alto:.0f}" rx="10" '
+            f'fill="{relleno}" stroke="{trazo}" stroke-width="1.5"{guion}/>')
+
+
+def ruta_de_rol(titulo: str, pasos: list[dict], opcionales: list[dict],
+                especializacion: list[tuple[int, str]]) -> str:
+    """Mapa vertical de la ruta: núcleo numerado, partes condicionales y especialización.
+
+    Cada paso es {"etiqueta", "partes": [nombres], "clases", "texto"}.
+    """
+    ancho = 900
+    cuerpo = [_texto(30, 38, titulo, 19, negrita=True)]
+    y = 58
+    descripcion = []
+
+    def bloque(paso: dict, marca: str, estilo: str, discontinuo: bool) -> None:
+        nonlocal y
+        nombres = partir(" · ".join(paso["partes"]), 470, tope=3)
+        motivo = partir(paso["texto"], 250, 12, tope=4)
+        alto = max(len(nombres) * ALTO_LINEA + 34, len(motivo) * 15 + 24, 62)
+        cuerpo.append(_panel(84, y, 786, alto, estilo, discontinuo))
+        cuerpo.append(f'<circle cx="46" cy="{y + alto / 2:.0f}" r="17" fill="{ESTILOS[estilo][1]}"/>')
+        cuerpo.append(_texto(46, y + alto / 2 + 5, marca, 14, "#ffffff", True, "middle"))
+        cuerpo.append(_texto(102, y + 22, f"{paso['etiqueta']} · {paso['clases']} clases", 12, TENUE))
+        for i, linea in enumerate(nombres):
+            cuerpo.append(_texto(102, y + 42 + i * ALTO_LINEA, linea, CUERPO, negrita=True))
+        for i, linea in enumerate(motivo):
+            cuerpo.append(_texto(600, y + 26 + i * 15, linea, 12, TENUE))
+        descripcion.append(f"{marca}: {paso['etiqueta']}, {', '.join(paso['partes'])}")
+        y += alto + 18
+
+    for numero, paso in enumerate(pasos, 1):
+        if numero > 1:
+            cuerpo.append(flecha(f"M46 {y - 18:.0f} L46 {y + 12:.0f}"))
+        bloque(paso, str(numero), "nodo", False)
+    for paso in opcionales:
+        bloque(paso, "?", "neutro", True)
+    if especializacion:
+        cuerpo.append(_texto(30, y + 16, "Especialización sugerida, en este orden", 14, negrita=True))
+        y += 30
+        columnas = 2
+        w = (840 - 14) / columnas
+        for i, (numero, nombre) in enumerate(especializacion):
+            x = 30 + (i % columnas) * (w + 14)
+            fila = y + (i // columnas) * 62
+            cuerpo.append(_panel(x, fila, w, 52, "concepto"))
+            lineas = partir(f"{numero:02d} · {nombre}", w - 24, 12, tope=2)
+            for k, linea in enumerate(lineas):
+                cuerpo.append(_texto(x + 14, fila + (31 if len(lineas) == 1 else 22) + k * 15, linea, 12))
+        y += ((len(especializacion) + 1) // columnas) * 62
+        descripcion.append("especialización: " + ", ".join(n for _, n in especializacion))
+    return documento(ancho, int(y + 10), titulo, "; ".join(descripcion), cuerpo)
+
+
+def plan_90(titulo: str, fases: list[dict]) -> str:
+    """Tres columnas: foco, acciones y entregable de cada mes."""
+    ancho, w = 900, 270
+    columnas = []
+    for fase in fases:
+        acciones = [partir(a, w - 44, 12, tope=6) for a in fase["acciones"]]
+        columnas.append((partir(fase["foco"], w - 24, tope=2), acciones,
+                         partir(fase["entregable"], w - 40, 12, tope=3)))
+    alto_acciones = max(sum(len(a) * 15 + 10 for a in c[1]) for c in columnas)
+    alto = 196 + alto_acciones + 20
+    cuerpo = [_texto(30, 38, titulo, 18, negrita=True), flecha("M36 62 L864 62")]
+    descripcion = []
+    for i, (fase, (foco, acciones, entregable)) in enumerate(zip(fases, columnas)):
+        x = 30 + i * (w + 15)
+        cuerpo.append(_panel(x, 74, w, 60, "nodo"))
+        cuerpo.append(_texto(x + w / 2, 94, fase["fase"], 12, TENUE, ancla="middle"))
+        for k, linea in enumerate(foco):
+            cuerpo.append(_texto(x + w / 2, 112 + k * 14, linea, 13, negrita=True, ancla="middle"))
+        y = 156
+        for lineas in acciones:
+            cuerpo.append(f'<circle cx="{x + 10}" cy="{y - 4}" r="3" fill="{ESTILOS["nodo"][1]}"/>')
+            for k, linea in enumerate(lineas):
+                cuerpo.append(_texto(x + 22, y + k * 15, linea, 12))
+            y += len(lineas) * 15 + 10
+        base = 156 + alto_acciones
+        cuerpo.append(_panel(x, base, w, 62, "evidencia"))
+        for k, linea in enumerate(entregable):
+            cuerpo.append(_texto(x + w / 2, base + 22 + k * 15, linea, 12, ancla="middle"))
+        descripcion.append(f"{fase['fase']}: {fase['foco']}, entregable {fase['entregable']}")
+    return documento(ancho, int(alto + 40), titulo, "; ".join(descripcion), cuerpo)
+
+
+def progresion(titulo: str, niveles: list[dict]) -> str:
+    """Escalera de tres peldaños."""
+    ancho, w = 900, 270
+    estilos = ("nodo", "concepto", "evidencia")
+    cuerpo = [_texto(30, 38, titulo, 18, negrita=True)]
+    descripcion = []
+    for i, (nivel, estilo) in enumerate(zip(niveles, estilos)):
+        x, y = 30 + i * (w + 15), 150 - i * 45
+        cuerpo.append(_panel(x, y, w, 130 + i * 45, estilo))
+        cuerpo.append(_texto(x + w / 2, y + 24, nivel["nivel"], 15, negrita=True, ancla="middle"))
+        lineas = partir(nivel["foco"], w - 30, tope=3)
+        for k, linea in enumerate(lineas):
+            cuerpo.append(_texto(x + w / 2, y + 48 + k * 16, linea, 13, ancla="middle"))
+        base = y + 62 + len(lineas) * 16
+        for k, linea in enumerate(partir(nivel["hito"], w - 30, 12, tope=3)):
+            cuerpo.append(_texto(x + w / 2, base + k * 15, linea, 12, TENUE, ancla="middle"))
+        descripcion.append(f"{nivel['nivel']}: {nivel['foco']}; hito: {nivel['hito']}")
+    return documento(ancho, 300, titulo, "; ".join(descripcion), cuerpo)
+
+
+def matriz_de_roles(roles: list[tuple[str, set[int], set[int], set[int]]], partes: int) -> str:
+    """Roles en filas, partes en columnas: núcleo, condicional y especialización."""
+    izq, celda, sup = 250, 24, 74
+    ancho = izq + partes * celda + 24
+    alto = sup + len(roles) * celda + 54
+    azul, gris, morado = ESTILOS["nodo"][1], ESTILOS["neutro"][1], ESTILOS["concepto"][1]
+    cuerpo = [_texto(20, 34, "Qué partes recorre cada rol", 18, negrita=True)]
+    for p in range(partes):
+        cuerpo.append(_texto(izq + p * celda + celda / 2, sup - 10, f"{p:02d}", 11, TENUE, ancla="middle"))
+    for i, (nombre, nucleo, condicional, especial) in enumerate(roles):
+        y = sup + i * celda
+        cuerpo.append(_texto(izq - 10, y + 16, nombre, 12, ancla="end"))
+        for p in range(partes):
+            x = izq + p * celda
+            color = azul if p in nucleo else gris if p in condicional else morado if p in especial else "#eef1f5"
+            cuerpo.append(f'<rect x="{x + 2}" y="{y + 2}" width="{celda - 4}" height="{celda - 4}" '
+                          f'rx="4" fill="{color}"/>')
+    base = sup + len(roles) * celda + 28
+    for i, (color, rotulo) in enumerate([(azul, "Núcleo"), (gris, "Según el caso"),
+                                         (morado, "Especialización sugerida")]):
+        x = izq + i * 170
+        cuerpo.append(f'<rect x="{x}" y="{base - 12}" width="14" height="14" rx="3" fill="{color}"/>')
+        cuerpo.append(_texto(x + 22, base, rotulo, 12))
+    descripcion = "; ".join(f"{n}: núcleo {', '.join(f'{p:02d}' for p in sorted(c))}"
+                            for n, c, _, _ in roles)
+    return documento(ancho, alto, "Qué partes recorre cada rol", descripcion, cuerpo)

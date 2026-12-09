@@ -1,0 +1,171 @@
+{
+  "competencias": [
+    {
+      "nombre": "Descomponer el oficio en estándares",
+      "inicial": "Describe las tareas como las hacía en la empresa y evalúa según su ojo experto, sin explicitar qué condiciones, tolerancias o decisiones separan un desempeño aceptable de uno deficiente.",
+      "autonomo": "Analiza tareas reales de la especialidad, redacta competencias con calidad y condiciones, identifica puntos críticos y valida el estándar con trabajadores del rubro y con el perfil de egreso.",
+      "evidencia": "Análisis de tarea de un módulo con competencias, puntos críticos y observaciones de dos validadores externos.",
+      "clases": [
+        73,
+        110,
+        111
+      ]
+    },
+    {
+      "nombre": "Conducir el taller hasta el dominio",
+      "inicial": "Demuestra una vez, deja practicar libremente y corrige al final; quienes se adelantan monopolizan los equipos y otros observan casi toda la sesión sin intervenir.",
+      "autonomo": "Verbaliza decisiones al demostrar, dosifica la práctica por estaciones, corrige antes de que el error se automatice y retira el apoyo cuando cada estudiante ejecuta con calidad sin ayuda.",
+      "evidencia": "Plan de rotación con tiempos por estudiante y lista de verificación de avance de cada estación.",
+      "clases": [
+        75,
+        126,
+        128
+      ]
+    },
+    {
+      "nombre": "Evaluar y certificar desempeños",
+      "inicial": "Califica el producto terminado con una pauta de presentación y orden; el procedimiento, las decisiones y las medidas de seguridad quedan fuera de la nota.",
+      "autonomo": "Observa producto y proceso con rúbrica de criterios críticos, calibra con otro especialista, define cuántas evidencias bastan y fundamenta cada decisión de logrado o no logrado.",
+      "evidencia": "Rúbrica calibrada y portafolio de un estudiante con evidencias fechadas, autenticadas y decisión fundada.",
+      "clases": [
+        77,
+        78,
+        141
+      ]
+    },
+    {
+      "nombre": "Hacer de la prevención un hábito",
+      "inicial": "Lee las normas al comenzar el semestre y reacciona cuando ve una falta; no distingue entre exigir elementos de protección y enseñar a reconocer un peligro.",
+      "autonomo": "Controla el riesgo en el origen cuando es posible, exige identificar peligros antes de cada tarea, detiene el trabajo inseguro y modela cómo informar un casi accidente sin temor.",
+      "evidencia": "Matriz de riesgos por tarea, registro de casi accidentes y cambios realizados en el taller.",
+      "clases": [
+        76,
+        75
+      ]
+    },
+    {
+      "nombre": "Articular taller, empresa y práctica",
+      "inicial": "Consigue plazas por contactos personales y visita la empresa para firmar documentos; se entera de los problemas cuando el estudiante abandona o la práctica termina.",
+      "autonomo": "Acuerda con el maestro guía las tareas formativas, supervisa con hitos, contrasta ambas evaluaciones y devuelve al módulo las brechas que las empresas y los egresados muestran.",
+      "evidencia": "Plan de práctica firmado, bitácora de visitas y ajustes introducidos al módulo por esa retroalimentación.",
+      "clases": [
+        79,
+        80,
+        81,
+        83
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Pieza perfecta, procedimiento inseguro",
+      "situacion": "En el taller de mecánica industrial, Diego entrega la mejor pieza del curso, dentro de tolerancia y antes que todos. Durante el mecanizado retiró la protección de la máquina para ver mejor y la volvió a poner al terminar. Es su evaluación sumativa del módulo, tiene una práctica comprometida y la rúbrica menciona la seguridad solo como un puntaje menor.",
+      "decision": "Decidir qué se certifica y qué consecuencia corresponde, considerando lo que la rúbrica anunció, el reglamento de taller, la gravedad de la omisión, la oportunidad de volver a demostrar y la corrección del instrumento antes de la próxima aplicación.",
+      "error_frecuente": "Ponerle la nota máxima porque la pieza quedó bien, o reprobar el módulo sin criterio anunciado. Una enseña que la protección es negociable; la otra no se sostiene ante reclamo.",
+      "clases": [
+        76,
+        77,
+        135
+      ]
+    },
+    {
+      "titulo": "La empresa usa al practicante para bodega",
+      "situacion": "Fernanda hace su práctica de administración en una distribuidora. La bitácora muestra que lleva cinco semanas ordenando cajas y atendiendo el portón, tareas que no aparecen en el plan. El supervisor dice estar muy contento y ofrece cupos para el año siguiente. Es la única empresa grande de la comuna que recibe estudiantes de la especialidad y ella no quiere problemas.",
+      "decision": "Decidir cómo renegociar o cambiar la plaza, con el plan firmado, la bitácora, lo que dice Fernanda en privado, las condiciones legales y de seguridad, y las alternativas disponibles para completar su práctica dentro del año.",
+      "error_frecuente": "Dejar pasar la situación para cuidar los cupos. La estudiante termina sin las competencias que certificará y el establecimiento enseña a la empresa que el plan es un trámite.",
+      "clases": [
+        81,
+        80,
+        79
+      ]
+    },
+    {
+      "titulo": "Dieciséis estudiantes y tres equipos de diagnóstico",
+      "situacion": "El módulo de electromecánica automotriz exige que cada estudiante diagnostique fallas de forma autónoma. Hay tres equipos, dieciséis estudiantes y bloques de noventa minutos. En la práctica, cuatro de ellos manejan el escáner mientras el resto mira o conversa. La jefatura no aprobará compras este año y la evaluación individual está programada en seis semanas, con una pauta que exige trabajar sin ayuda.",
+      "decision": "Decidir cómo organizar estaciones, roles y tareas sin equipo para que todos practiquen, midiendo minutos reales por persona, prerrequisitos de cada estudiante, riesgos de las tareas simultáneas y capacidad de supervisión del docente en el taller.",
+      "error_frecuente": "Formar grupos libres y evaluar el producto del grupo. Quienes ya saben siguen practicando y los demás llegan a la evaluación individual sin haber tocado el equipo.",
+      "clases": [
+        75,
+        128,
+        129
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Revisar taller, estándar y estudiantes",
+      "acciones": [
+        "Recorrer el taller con el responsable de prevención y dejar por escrito peligros, controles y equipos fuera de servicio.",
+        "Contrastar los módulos que dictarás con el perfil de egreso y marcar las tareas críticas de cada uno.",
+        "Observar qué sabe ejecutar cada estudiante con una tarea corta y segura antes de planificar la secuencia."
+      ],
+      "entregable": "Diagnóstico de taller y tareas críticas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Secuenciar práctica y rúbricas",
+      "acciones": [
+        "Rediseñar un módulo con demostración verbalizada, práctica corregida, ejecución autónoma y criterio de paso entre etapas.",
+        "Calibrar la rúbrica de una tarea con otro especialista observando a los mismos estudiantes por separado.",
+        "Probar un sistema de rotación y cronometrar la práctica efectiva de cada integrante del curso."
+      ],
+      "entregable": "Módulo secuenciado con rúbrica calibrada"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Conectar con empresas",
+      "acciones": [
+        "Visitar dos empresas del rubro y recoger qué desempeños esperan y cuáles forman ellas mismas.",
+        "Redactar con un maestro guía un plan de práctica con tareas, hitos, supervisión y vía de reclamo.",
+        "Consultar a egresados recientes qué les faltó y decidir un ajuste concreto para el próximo semestre."
+      ],
+      "entregable": "Plan de práctica y ajuste fundado del módulo"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Minutos de práctica efectiva por estudiante",
+      "como_se_observa": "Cronometraje por muestreo en varias sesiones de taller, registrando quién manipula equipos, quién asiste y quién solo observa.",
+      "mal_uso": "Mantener a todos ocupados en limpieza o copiado para declarar participación sin práctica del desempeño."
+    },
+    {
+      "senal": "Logro sin ayuda de las tareas críticas",
+      "como_se_observa": "Lista de verificación individual que marca ejecución autónoma con estándar y seguridad, repetida en un segundo momento para confirmar dominio.",
+      "mal_uso": "Ayudar durante la evaluación o simplificar la tarea para subir el porcentaje de logrados."
+    },
+    {
+      "senal": "Casi accidentes informados y corregidos",
+      "como_se_observa": "Registro del taller con situación, causa probable, medida adoptada y verificación posterior de que el control sigue aplicado.",
+      "mal_uso": "Celebrar que no hay reportes, cuando suele indicar temor a informar y no ausencia de riesgo."
+    },
+    {
+      "senal": "Prácticas que cumplen su plan formativo",
+      "como_se_observa": "Contraste en cada visita entre tareas comprometidas y bitácora del estudiante, confirmado en conversación separada con el maestro guía.",
+      "mal_uso": "Contar prácticas aprobadas como si probaran aprendizaje, aunque las tareas hayan sido ajenas a la especialidad."
+    }
+  ],
+  "limites": [
+    "No certificas el estado de instalaciones ni equipos que requieren revisión especializada: sácalos de uso, informa a dirección y pide intervención de prevención de riesgos o servicio técnico.",
+    "Ante un accidente en taller o en la empresa activa el protocolo y los primeros auxilios disponibles; no decidas gravedad ni cobertura, avisa a dirección y a la familia por la vía definida.",
+    "Las condiciones contractuales, convenios y conflictos laborales con una empresa se escalan a dirección o a la jefatura de producción; no comprometas acuerdos verbales a nombre del establecimiento.",
+    "Las habilitaciones que exigen ciertas labores del rubro las otorga el organismo competente: no prometas que aprobar el módulo autoriza a ejercerlas."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Pasar de experto a enseñante",
+      "hito": "Demuestra verbalizando y evalúa con rúbrica"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Módulos trazables y práctica supervisada",
+      "hito": "Certifica con evidencia que otro puede auditar"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Especialidad vinculada a su entorno",
+      "hito": "Actualiza el perfil con empresas y egresados"
+    }
+  ]
+}

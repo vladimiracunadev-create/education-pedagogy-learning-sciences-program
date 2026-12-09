@@ -1,0 +1,170 @@
+{
+  "competencias": [
+    {
+      "nombre": "Evaluar para decidir apoyos",
+      "inicial": "Aplica la batería disponible, transcribe puntajes y conclusiones al informe y propone recomendaciones generales que el docente de aula no sabe cómo llevar a su clase.",
+      "autonomo": "Elige instrumentos según la pregunta, cruza resultados con observación, historia escolar y respuesta a la enseñanza, declara sus límites y traduce el informe en pocas decisiones verificables.",
+      "evidencia": "Informe anonimizado donde cada apoyo remite a una evidencia y señala cómo se comprobará su efecto.",
+      "clases": [
+        101,
+        104,
+        241
+      ]
+    },
+    {
+      "nombre": "Codiseñar clases con el docente de aula",
+      "inicial": "Entra a la sala sin conocer la planificación, se sienta junto a los estudiantes del programa y adapta la actividad sobre la marcha, sin conversar después con el docente.",
+      "autonomo": "Participa en la planificación, acuerda modelos de codocencia según el propósito, reparte la conducción de la clase y revisa después qué barrera se redujo y cuál persiste.",
+      "evidencia": "Planificación conjunta con roles de ambos adultos, ajustes previstos y revisión posterior firmada por ambos.",
+      "clases": [
+        251,
+        99,
+        100
+      ]
+    },
+    {
+      "nombre": "Asegurar acceso comunicativo",
+      "inicial": "Simplifica oralmente las instrucciones y responde por el estudiante cuando tarda; el sistema de comunicación se usa solo durante la atención individual, no en la sala común.",
+      "autonomo": "Selecciona con especialistas y familia apoyos visuales, aumentativos o tecnológicos, los instala en todas las actividades, entrena a los adultos y mide iniciativas de comunicación del propio estudiante.",
+      "evidencia": "Perfil de comunicación con apoyos acordados, guía para adultos y registro de iniciativas en distintos contextos.",
+      "clases": [
+        244,
+        248,
+        249
+      ]
+    },
+    {
+      "nombre": "Andamiar y retirar apoyos",
+      "inicial": "Acompaña de cerca cada paso para que la tarea se termine; con el tiempo el estudiante espera su presencia antes de intentar cualquier cosa por sí mismo.",
+      "autonomo": "Define el apoyo mínimo suficiente, planifica cómo disminuirlo, enseña estrategias de autonomía y distingue lo que el estudiante logra solo de lo que logra acompañado.",
+      "evidencia": "Secuencia de retiro de un apoyo con criterios por etapa y datos de desempeño autónomo.",
+      "clases": [
+        127,
+        103,
+        252
+      ]
+    },
+    {
+      "nombre": "Comprender conducta antes de intervenir",
+      "inicial": "Interviene cuando la conducta ya estalló, sacando al estudiante de la sala o negociando premios, sin registrar qué ocurrió antes ni qué consiguió con ella después.",
+      "autonomo": "Registra antecedentes y consecuencias, formula una hipótesis sobre lo que la conducta comunica o evita, modifica el entorno, enseña una alternativa y verifica con el equipo.",
+      "evidencia": "Registro funcional de un caso con hipótesis, ajustes aplicados, frecuencia antes y después y revisión.",
+      "clases": [
+        102,
+        242,
+        244
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Piden que dé las pruebas en la sala de recursos",
+      "situacion": "Un profesor de lenguaje de 6.º básico pide que Catalina, con dificultad específica de lectura, rinda todas las evaluaciones fuera de la sala y con el texto leído en voz alta. La prueba de la próxima semana mide comprensión, pero la siguiente mide fluidez lectora. Catalina dice que prefiere quedarse con su curso y que le da vergüenza salir de la sala.",
+      "decision": "Decidir qué ajuste corresponde en cada evaluación, según lo que cada una quiere inferir, la evidencia sobre la barrera, la opinión de Catalina, lo acordado en su plan y el reglamento de evaluación del establecimiento.",
+      "error_frecuente": "Aplicar el mismo ajuste a todo. Leerle el texto da acceso en una prueba de comprensión, pero anula la inferencia en una de fluidez y la aparta sin necesidad.",
+      "clases": [
+        140,
+        246,
+        98
+      ]
+    },
+    {
+      "titulo": "El plan dice una cosa y el estudiante otra",
+      "situacion": "Matías, de 1.º medio, tiene un plan que contempla apoyo individual dos veces por semana, mesa en primera fila y pruebas reducidas. Este año deja de asistir a las sesiones y dice que los compañeros se burlan. Sus notas en matemática bajaron, pero en el taller de tecnología organiza solo proyectos largos. El plan se actualizó copiando el anterior sin consultarle.",
+      "decision": "Decidir qué apoyos se mantienen, retiran o rediseñan, incorporando la voz de Matías, el contraste entre asignaturas, observación en matemática, antecedentes del equipo y de la familia, y el procedimiento vigente para modificar un plan.",
+      "error_frecuente": "Exigirle asistencia porque está en el plan. Protege el documento y no el aprendizaje: ignora la burla, el estigma del apoyo y lo que funciona en tecnología.",
+      "clases": [
+        251,
+        252,
+        62
+      ]
+    },
+    {
+      "titulo": "Desborde repetido en el cambio a educación física",
+      "situacion": "Agustín, estudiante autista de 3.º básico, grita y se esconde bajo la mesa antes de educación física dos o tres veces por semana. La asistente lo saca al patio hasta que se calma y así pierde la clase. El horario cambia sin aviso cuando llueve y el gimnasio comparte espacio con el ensayo de la banda escolar los jueves por la mañana.",
+      "decision": "Decidir qué anticipar y qué modificar del entorno, a partir de un registro de antecedentes, perfil sensorial y comunicativo, información de la familia, observación en el gimnasio y acuerdos posibles con el profesor de la asignatura.",
+      "error_frecuente": "Premiarlo si no grita o eximirlo de la asignatura. Una exige autorregulación sin cambiar el ruido ni la incertidumbre; la otra convierte la barrera en exclusión permanente.",
+      "clases": [
+        102,
+        244
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Conocer estudiantes, aulas y planes",
+      "acciones": [
+        "Revisar los planes vigentes y marcar cuáles apoyos tienen responsable, evidencia reciente y fecha de revisión.",
+        "Observar a cada estudiante prioritario en al menos dos asignaturas y en un recreo, anotando barreras concretas.",
+        "Conversar con estudiantes y familias sobre qué apoyo les sirve, cuál les incomoda y qué esperan lograr."
+      ],
+      "entregable": "Priorización de casos y barreras observadas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Instalar codocencia en pocos cursos",
+      "acciones": [
+        "Acordar con dos docentes un horario protegido de planificación y los roles de cada adulto en clase.",
+        "Aplicar ajustes universales en una unidad antes de agregar apoyos individuales, y registrar quién participa.",
+        "Definir con cada especialista qué objetivo trabaja y cómo se reflejará en las actividades del aula común."
+      ],
+      "entregable": "Unidad codiseñada con registro de participación"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Verificar efecto y ajustar",
+      "acciones": [
+        "Comparar el desempeño autónomo con la línea base y decidir qué apoyos se retiran, mantienen o intensifican.",
+        "Actualizar los planes en reunión con docentes y familia, en lenguaje que cualquiera pueda ejecutar.",
+        "Proponer a jefatura técnica una mejora de horarios o recursos basada en las barreras que se repiten."
+      ],
+      "entregable": "Planes revisados y propuesta de mejora"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Tiempo de participación en la actividad común",
+      "como_se_observa": "Observación por intervalos de si el estudiante está en la sala, realiza la tarea del curso e interactúa con compañeros durante la clase.",
+      "mal_uso": "Contar presencia física como participación, aunque haga una tarea paralela sin relación con la clase."
+    },
+    {
+      "senal": "Desempeño con y sin apoyo adulto",
+      "como_se_observa": "Registro periódico de la misma habilidad en dos condiciones, anotando qué ayuda se entregó y en qué momento de la tarea.",
+      "mal_uso": "Presentar logros asistidos como autónomos, lo que oculta dependencia y mantiene apoyos innecesarios."
+    },
+    {
+      "senal": "Apoyos del plan que ocurren en clase",
+      "como_se_observa": "Verificación en sala, sin aviso punitivo, de cada medida escrita: si se aplica, quién la aplica y con qué frecuencia real.",
+      "mal_uso": "Usar la lista para fiscalizar docentes, que terminan actuando el apoyo solo cuando son observados."
+    },
+    {
+      "senal": "Iniciativas de comunicación del estudiante",
+      "como_se_observa": "Conteo en momentos definidos de pedidos, comentarios o preguntas propias, con el sistema que utilice, en aula y recreo.",
+      "mal_uso": "Inducir respuestas para sumar registros, contando como iniciativa lo que fue una orden adulta."
+    }
+  ],
+  "limites": [
+    "No emites diagnósticos médicos ni psiquiátricos ni opinas sobre medicación: entrega observaciones pedagógicas y deriva a profesionales de salud mediante la familia y el procedimiento del establecimiento.",
+    "La terapia fonoaudiológica, ocupacional o psicológica pertenece a cada especialista: coordina cómo sostener sus objetivos en la sala sin reemplazar su intervención.",
+    "No decides solo una adecuación que cambie objetivos, una repitencia ni una reducción de jornada: requieren equipo, familia, dirección y el procedimiento formal que corresponda.",
+    "Ante vulneración de derechos o riesgo vital, la confidencialidad no impide avisar: informa de inmediato a dirección o convivencia y activa el protocolo."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Observar barreras y cumplir con sentido",
+      "hito": "Cada plan se traduce en acciones de aula"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Codocencia y retiro de apoyos",
+      "hito": "Los docentes diseñan accesible junto a él o ella"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Sistema de apoyos del establecimiento",
+      "hito": "La inclusión se audita con participación real"
+    }
+  ]
+}

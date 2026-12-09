@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Progresión: Analista de política educativa</title>
+<desc>Inicial: Rigor y trazabilidad; hito: Primera minuta revisada con límites declarados; Consolidado: Análisis de decisión completo; hito: Recomendación con seguimiento a una política aplicada; Referente: Estándar de evidencia; hito: Agenda de evaluación adoptada por la institución</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="299" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Progresión: Analista de política educativa</text>
+<rect x="30" y="150" width="270" height="130" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="174" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Inicial</text>
+<text x="165" y="198" font-size="13" fill="#12233a" text-anchor="middle">Rigor y trazabilidad</text>
+<text x="165" y="228" font-size="12" fill="#55657a" text-anchor="middle">Primera minuta revisada con límites</text>
+<text x="165" y="243" font-size="12" fill="#55657a" text-anchor="middle">declarados</text>
+<rect x="315" y="105" width="270" height="175" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="450" y="129" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Consolidado</text>
+<text x="450" y="153" font-size="13" fill="#12233a" text-anchor="middle">Análisis de decisión completo</text>
+<text x="450" y="183" font-size="12" fill="#55657a" text-anchor="middle">Recomendación con seguimiento a una</text>
+<text x="450" y="198" font-size="12" fill="#55657a" text-anchor="middle">política aplicada</text>
+<rect x="600" y="60" width="270" height="220" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="84" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Referente</text>
+<text x="735" y="108" font-size="13" fill="#12233a" text-anchor="middle">Estándar de evidencia</text>
+<text x="735" y="138" font-size="12" fill="#55657a" text-anchor="middle">Agenda de evaluación adoptada por la</text>
+<text x="735" y="153" font-size="12" fill="#55657a" text-anchor="middle">institución</text>
+</svg>

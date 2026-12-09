@@ -1,0 +1,173 @@
+{
+  "competencias": [
+    {
+      "nombre": "Enseñar a leer por componentes",
+      "inicial": "Sigue la secuencia del texto escolar y practica lectura en voz alta con todo el curso; reconoce a quien lee con dificultad, pero no distingue si falla la decodificación, la fluidez o la comprensión.",
+      "autonomo": "Ubica cada estudiante en un componente lector con instrumentos breves, enseña las correspondencias en progresión explícita, cambia los grupos según los registros y retira el apoyo cuando la fluidez permite leer para aprender.",
+      "evidencia": "Progresión de correspondencias con registros de fluidez de tres momentos del año y las decisiones de agrupamiento tomadas.",
+      "clases": [
+        49,
+        219,
+        220,
+        225
+      ]
+    },
+    {
+      "nombre": "Interpretar errores en matemática",
+      "inicial": "Corrige el resultado y vuelve a explicar el algoritmo; anota quién se equivocó, sin reconstruir qué idea sobre cantidad, valor posicional u operación produjo la respuesta.",
+      "autonomo": "Anticipa los errores propios del contenido, elige la representación concreta o pictórica que los hace visibles y decide si enseña concepto, practica procedimiento o plantea problemas según lo que muestra el trabajo.",
+      "evidencia": "Banco de errores frecuentes de una unidad, con la representación usada para cada uno y trabajos antes y después.",
+      "clases": [
+        51,
+        123,
+        133
+      ]
+    },
+    {
+      "nombre": "Enseñar a escribir como proceso",
+      "inicial": "Pide textos sobre un tema, corrige ortografía y entrega una nota; la mayoría reescribe copiando las marcas, sin haber aprendido a planificar ni a revisar.",
+      "autonomo": "Modela en voz alta cómo planifica y revisa, enseña una estrategia por vez, retroalimenta un foco acotado y deja tiempo de clase para que cada estudiante mejore su propio texto.",
+      "evidencia": "Tres versiones sucesivas de textos de estudiantes con distinto desempeño, junto a la pauta de revisión utilizada.",
+      "clases": [
+        50,
+        126,
+        139,
+        223
+      ]
+    },
+    {
+      "nombre": "Ajustar la clase con evidencia del día",
+      "inicial": "Pregunta si se entendió y avanza cuando responden quienes levantan la mano; las dificultades del resto aparecen recién en la prueba, cuando la unidad ya terminó.",
+      "autonomo": "Recoge respuestas de todo el curso en momentos decididos de antemano, define qué hará según cada patrón y retoma al día siguiente con un grupo pequeño lo que no se logró.",
+      "evidencia": "Planificación con preguntas de verificación, resultados observados y la modificación concreta aplicada en la clase siguiente.",
+      "clases": [
+        58,
+        124,
+        57
+      ]
+    },
+    {
+      "nombre": "Instalar rutinas de niñez media",
+      "inicial": "Reitera instrucciones y llama la atención ante cada transición; las reglas están en un cartel, pero no se han modelado ni practicado como un contenido.",
+      "autonomo": "Enseña pocas rutinas con modelamiento y ensayo, anticipa los momentos críticos de la jornada, las repasa después de vacaciones y recupera minutos de lenguaje y matemática antes perdidos.",
+      "evidencia": "Guion de enseñanza de rutinas y registro comparado de los tiempos de transición antes y después de instalarlas.",
+      "clases": [
+        59,
+        146,
+        147
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Lee rápido en 4.º básico, pero no responde nada",
+      "situacion": "Tomás, de 4.º básico, lee en voz alta con velocidad y pocos errores, y su familia está convencida de que lee bien. En las pruebas de ciencias e historia deja preguntas en blanco y dice que no entendió. El equipo propone inscribirlo en el taller de fluidez, que es el único refuerzo disponible los martes. Su cuaderno muestra respuestas copiadas textualmente del enunciado y explicaciones orales muy breves sobre temas que no conoce.",
+      "decision": "Decidir si corresponde el taller de fluidez u otro apoyo, usando una medición de vocabulario, comprensión de textos escuchados y conocimiento del tema, además de la velocidad y precisión que ya se observan, y definiendo cuándo se volverá a medir.",
+      "error_frecuente": "Mandarlo a practicar más lectura veloz porque hay cupo. Si decodifica con soltura, el obstáculo probablemente está en vocabulario o conocimiento del mundo, y el taller consume tiempo sin tocarlo.",
+      "clases": [
+        221,
+        222,
+        225
+      ]
+    },
+    {
+      "titulo": "Un tercio de 3.º no domina el valor posicional",
+      "situacion": "En un 3.º básico de treinta y cuatro estudiantes, la planificación anual indica comenzar la multiplicación el lunes. Un diagnóstico breve muestra que once escriben trescientos cinco como 3005 y no logran descomponer números. Otros nueve ya resuelven problemas multiplicativos con dibujos. La docente cuenta con ocho horas semanales de matemática, sin ayudante, y la jefatura espera que el curso avance junto a su paralelo.",
+      "decision": "Decidir qué parte de la secuencia se reordena y cómo se atiende a tres puntos de partida, considerando qué prerrequisito condiciona la unidad, el tiempo disponible, el trabajo autónomo posible y el acuerdo con el nivel.",
+      "error_frecuente": "Comenzar multiplicación para todos y confiar en que el valor posicional se aclare solo. El algoritmo se memoriza sin sentido y el vacío reaparece con la división y los decimales.",
+      "clases": [
+        51,
+        100,
+        133
+      ]
+    },
+    {
+      "titulo": "La apoderada exige tareas diarias de dos páginas",
+      "situacion": "La mamá de Antonia, de 2.º básico, pide planas de lectura y copia todas las tardes porque ve a su hija atrasada. Antonia llora al hacer las tareas y ha empezado a decir que es tonta. En clase confunde sílabas con grupos consonánticos y evita leer en voz alta. La apoderada llega a la reunión con el cuaderno de una vecina de otro colegio como comparación.",
+      "decision": "Decidir qué práctica en el hogar conviene acordar y cómo comunicar el estado lector, a partir del registro por componentes, la progresión que se está enseñando y el tiempo real que la familia puede acompañar.",
+      "error_frecuente": "Ceder y enviar más planas para mostrar compromiso. Aumenta el volumen de lo que Antonia aún no sabe hacer, refuerza la evitación y deja intacta la correspondencia que falta enseñar.",
+      "clases": [
+        154,
+        219,
+        22
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Conocer el punto de partida del curso",
+      "acciones": [
+        "Aplicar un diagnóstico breve de lectura por componentes e identificar quiénes requieren una segunda medición individual.",
+        "Revisar escritura y numeración con tareas cortas, y clasificar los errores por la idea que los produce.",
+        "Modelar y practicar tres rutinas de jornada, registrando cuánto demoran las transiciones al inicio y al final del mes."
+      ],
+      "entregable": "Mapa del curso por componente y rutinas instaladas"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Intervenir en grupos y enseñar explícito",
+      "acciones": [
+        "Organizar bloques breves y frecuentes de refuerzo lector con criterios escritos de entrada y de salida.",
+        "Planificar una unidad de matemática anticipando errores, representaciones y preguntas de verificación para todo el curso.",
+        "Acordar con el equipo de apoyo qué estudiantes comparten y qué registrará cada adulto después de intervenir."
+      ],
+      "entregable": "Unidad aplicada y plan de grupos con criterios"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Medir de nuevo y ajustar",
+      "acciones": [
+        "Repetir la medición lectora con un instrumento comparable y mover estudiantes entre grupos según el resultado.",
+        "Enseñar un ciclo completo de escritura con planificación y revisión, y analizar las versiones de seis estudiantes.",
+        "Reunirse con las familias de quienes no avanzan, con evidencia concreta y un solo compromiso realizable en casa."
+      ],
+      "entregable": "Informe de avance por componente y decisiones"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Palabras correctas por minuto y errores por estudiante",
+      "como_se_observa": "Lectura individual de un texto nivelado y no ensayado, en tres momentos del año, aplicada con las mismas instrucciones y registrando también precisión y prosodia.",
+      "mal_uso": "Entrenar velocidad como meta en sí misma o publicar rankings que avergüenzan a quienes están aprendiendo."
+    },
+    {
+      "senal": "Estudiantes que salen del grupo de refuerzo",
+      "como_se_observa": "Registro de ingreso, asistencia efectiva y egreso de cada grupo, contrastado con el criterio de salida escrito antes de comenzar la intervención.",
+      "mal_uso": "Bajar el criterio de salida para mostrar éxito, o dejar grupos fijos que funcionan como un curso aparte."
+    },
+    {
+      "senal": "Errores conceptuales que persisten en matemática",
+      "como_se_observa": "Tareas de salida con distractores diagnósticos al cierre de la unidad y otra vez semanas después, contando cuántos estudiantes repiten el mismo error.",
+      "mal_uso": "Enseñar a evitar el distractor específico en vez de la idea, de modo que el error solo cambia de forma."
+    },
+    {
+      "senal": "Tiempo efectivo en lenguaje y matemática",
+      "como_se_observa": "Cronometraje de algunas jornadas, descontando transiciones, interrupciones, reparto de materiales y esperas, para comparar con el horario declarado del curso.",
+      "mal_uso": "Eliminar conversación, juego o recreo para sumar minutos, confundiendo tiempo ocupado con tiempo de aprendizaje."
+    }
+  ],
+  "limites": [
+    "No corresponde diagnosticar dislexia, discalculia ni trastornos de atención: registra lo observado, aplica el apoyo de aula y deriva al equipo de integración o a convivencia según el protocolo.",
+    "Ante señales de maltrato, abuso o negligencia no entrevistes ni investigues al niño: informa de inmediato a la dirección o al coordinador de convivencia y activa el protocolo del establecimiento.",
+    "Las dificultades de habla, audición o visión que sospeches en clase deben llegar por escrito a la familia y al equipo de apoyo, para que un especialista las evalúe.",
+    "La crianza, la salud familiar y las decisiones sobre medicación no son materia de tu consejo: informa lo que ocurre en la sala y orienta hacia profesionales de salud."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Rutinas y diagnóstico lector",
+      "hito": "Sabe en qué componente está cada estudiante"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Didáctica específica por asignatura",
+      "hito": "Sus grupos cambian según evidencia y avanzan"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Enseñanza inicial en todo el ciclo",
+      "hito": "Conduce el plan lector y forma a sus pares"
+    }
+  ]
+}

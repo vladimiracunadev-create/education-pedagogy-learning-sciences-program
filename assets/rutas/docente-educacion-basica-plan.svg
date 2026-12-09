@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Docente de educación básica</title>
+<desc>Días 1–30: Conocer el punto de partida del curso, entregable Mapa del curso por componente y rutinas instaladas; Días 31–60: Intervenir en grupos y enseñar explícito, entregable Unidad aplicada y plan de grupos con criterios; Días 61–90: Medir de nuevo y ajustar, entregable Informe de avance por componente y decisiones</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Docente de educación básica</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Conocer el punto de partida del</text>
+<text x="165" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">curso</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Aplicar un diagnóstico breve de</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">lectura por componentes e</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">identificar quiénes requieren una</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">segunda medición individual.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Revisar escritura y numeración con</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">tareas cortas, y clasificar los</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">errores por la idea que los</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">produce.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Modelar y practicar tres rutinas</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">de jornada, registrando cuánto</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">demoran las transiciones al inicio</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">y al final del mes.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Mapa del curso por componente y</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">rutinas instaladas</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Intervenir en grupos y enseñar</text>
+<text x="450" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">explícito</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Organizar bloques breves y</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">frecuentes de refuerzo lector con</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">criterios escritos de entrada y de</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">salida.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Planificar una unidad de</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">matemática anticipando errores,</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">representaciones y preguntas de</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">verificación para todo el curso.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Acordar con el equipo de apoyo qué</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">estudiantes comparten y qué</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">registrará cada adulto después de</text>
+<text x="337" y="341" font-size="12" fill="#12233a" text-anchor="start">intervenir.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Unidad aplicada y plan de grupos</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">con criterios</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Medir de nuevo y ajustar</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Repetir la medición lectora con un</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">instrumento comparable y mover</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">estudiantes entre grupos según el</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">resultado.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Enseñar un ciclo completo de</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">escritura con planificación y</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">revisión, y analizar las versiones</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">de seis estudiantes.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Reunirse con las familias de</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">quienes no avanzan, con evidencia</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">concreta y un solo compromiso</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">realizable en casa.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informe de avance por componente y</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">decisiones</text>
+</svg>

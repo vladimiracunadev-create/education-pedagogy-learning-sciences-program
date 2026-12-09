@@ -20,8 +20,8 @@ canal privado y no abras un *issue* público describiendo el contenido.
 
 | Elemento | Riesgo | Mitigación |
 |---|---|---|
-| Generadores en Python | ejecución local de código del repositorio | solo biblioteca estándar; sin red, sin descargas, sin ejecución de código externo |
-| Sitio estático | inyección vía contenido | el conversor escapa el HTML del Markdown; el único recurso externo es la biblioteca de diagramas, con versión fijada |
+| Generadores en Python | ejecución local de código del repositorio | solo biblioteca estándar y sin ejecución de código externo; sin red, salvo `refrescar_fuentes.py`, que se ejecuta a mano |
+| Sitio estático | inyección vía contenido | el conversor escapa el HTML del Markdown; el portal no carga recursos externos: los diagramas son SVG propios |
 | GitHub Actions | dependencia de acciones de terceros | acciones fijadas por SHA y permisos mínimos por workflow |
 | Paquete de capacitación | contenido cargado a plataformas de terceros | HTML sin scripts; la plataforma receptora aplica su propia política |
 

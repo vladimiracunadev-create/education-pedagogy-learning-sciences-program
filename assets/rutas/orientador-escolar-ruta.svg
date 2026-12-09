@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 896" width="900" height="896" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Ruta: Orientación escolar</title>
+<desc>1: Partes 00–02, Fundamentos de la educación, Ciencias del aprendizaje, Desarrollo humano; 2: Parte 05, Educación media y adolescencia; 3: Parte 23, Bienestar, salud mental y sostenibilidad del oficio; 4: Parte 21, Desafíos actuales del aula; 5: Parte 12, Gestión del aula y convivencia; 6: Parte 08, Inclusión y educación especial; ?: Parte 04, Educación básica; ?: Parte 25, Educación de personas jóvenes y adultas y contextos especiales; especialización: Política, sociología y economía de la educación, Diversidad cultural, lingüística y territorial, Estrategias pedagógicas para necesidades educativas específicas, Ciudadanía, sostenibilidad y medios</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="895" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="19" fill="#12233a" text-anchor="start" font-weight="600">Ruta: Orientación escolar</text>
+<rect x="84" y="58" width="786" height="68" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="92" r="17" fill="#2f6fc4"/>
+<text x="46" y="97" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="102" y="80" font-size="12" fill="#55657a" text-anchor="start">Partes 00–02 · 36 clases</text>
+<text x="102" y="100" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Fundamentos de la educación · Ciencias del aprendizaje ·</text>
+<text x="102" y="117" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Desarrollo humano</text>
+<text x="600" y="84" font-size="12" fill="#55657a" text-anchor="start">Fundamentos, ciencias del aprendizaje</text>
+<text x="600" y="99" font-size="12" fill="#55657a" text-anchor="start">y desarrollo humano</text>
+<path d="M46 126 L46 156" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="144" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="178" r="17" fill="#2f6fc4"/>
+<text x="46" y="184" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="102" y="166" font-size="12" fill="#55657a" text-anchor="start">Parte 05 · 12 clases</text>
+<text x="102" y="186" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación media y adolescencia</text>
+<text x="600" y="170" font-size="12" fill="#55657a" text-anchor="start">Comprender identidad, motivación y</text>
+<text x="600" y="185" font-size="12" fill="#55657a" text-anchor="start">cómo se construye una decisión</text>
+<text x="600" y="200" font-size="12" fill="#55657a" text-anchor="start">vocacional informada</text>
+<path d="M46 213 L46 243" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="231" width="786" height="62" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="262" r="17" fill="#2f6fc4"/>
+<text x="46" y="267" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<text x="102" y="253" font-size="12" fill="#55657a" text-anchor="start">Parte 23 · 12 clases</text>
+<text x="102" y="273" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Bienestar, salud mental y sostenibilidad del oficio</text>
+<text x="600" y="257" font-size="12" fill="#55657a" text-anchor="start">Fijar qué corresponde a la escuela en</text>
+<text x="600" y="272" font-size="12" fill="#55657a" text-anchor="start">salud mental y cuándo derivar</text>
+<path d="M46 293 L46 323" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="311" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="346" r="17" fill="#2f6fc4"/>
+<text x="46" y="350" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="102" y="333" font-size="12" fill="#55657a" text-anchor="start">Parte 21 · 12 clases</text>
+<text x="102" y="353" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Desafíos actuales del aula</text>
+<text x="600" y="337" font-size="12" fill="#55657a" text-anchor="start">Detectar ausentismo, desenganche y</text>
+<text x="600" y="352" font-size="12" fill="#55657a" text-anchor="start">riesgo psicosocial antes de que</text>
+<text x="600" y="367" font-size="12" fill="#55657a" text-anchor="start">terminen en retiro</text>
+<path d="M46 380 L46 410" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="398" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="432" r="17" fill="#2f6fc4"/>
+<text x="46" y="438" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">5</text>
+<text x="102" y="420" font-size="12" fill="#55657a" text-anchor="start">Parte 12 · 12 clases</text>
+<text x="102" y="440" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Gestión del aula y convivencia</text>
+<text x="600" y="424" font-size="12" fill="#55657a" text-anchor="start">Trabajar con familias, actuar ante</text>
+<text x="600" y="439" font-size="12" fill="#55657a" text-anchor="start">crisis y derivar con antecedentes</text>
+<text x="600" y="454" font-size="12" fill="#55657a" text-anchor="start">suficientes</text>
+<path d="M46 467 L46 497" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="84" y="485" width="786" height="69" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<circle cx="46" cy="520" r="17" fill="#2f6fc4"/>
+<text x="46" y="524" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">6</text>
+<text x="102" y="507" font-size="12" fill="#55657a" text-anchor="start">Parte 08 · 12 clases</text>
+<text x="102" y="527" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Inclusión y educación especial</text>
+<text x="600" y="511" font-size="12" fill="#55657a" text-anchor="start">Reconocer barreras que estrechan las</text>
+<text x="600" y="526" font-size="12" fill="#55657a" text-anchor="start">trayectorias de estudiantes con</text>
+<text x="600" y="541" font-size="12" fill="#55657a" text-anchor="start">apoyos específicos</text>
+<rect x="84" y="572" width="786" height="62" rx="10" fill="#f4f6f9" stroke="#8a9bb0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="46" cy="603" r="17" fill="#8a9bb0"/>
+<text x="46" y="608" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">?</text>
+<text x="102" y="594" font-size="12" fill="#55657a" text-anchor="start">Parte 04 · 12 clases</text>
+<text x="102" y="614" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación básica</text>
+<text x="600" y="598" font-size="12" fill="#55657a" text-anchor="start">si orientas en enseñanza básica y</text>
+<text x="600" y="613" font-size="12" fill="#55657a" text-anchor="start">necesitas comprender la niñez media</text>
+<rect x="84" y="652" width="786" height="62" rx="10" fill="#f4f6f9" stroke="#8a9bb0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="46" cy="683" r="17" fill="#8a9bb0"/>
+<text x="46" y="688" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">?</text>
+<text x="102" y="674" font-size="12" fill="#55657a" text-anchor="start">Parte 25 · 12 clases</text>
+<text x="102" y="694" font-size="13" fill="#12233a" text-anchor="start" font-weight="600">Educación de personas jóvenes y adultas y contextos especiales</text>
+<text x="600" y="678" font-size="12" fill="#55657a" text-anchor="start">si acompañas procesos de reingreso o</text>
+<text x="600" y="693" font-size="12" fill="#55657a" text-anchor="start">estudiantes de jornada de adultos</text>
+<text x="30" y="748" font-size="14" fill="#12233a" text-anchor="start" font-weight="600">Especialización sugerida, en este orden</text>
+<rect x="30" y="762" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="793" font-size="12" fill="#12233a" text-anchor="start">26 · Política, sociología y economía de la educación</text>
+<rect x="457" y="762" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="793" font-size="12" fill="#12233a" text-anchor="start">22 · Diversidad cultural, lingüística y territorial</text>
+<rect x="30" y="824" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="44" y="846" font-size="12" fill="#12233a" text-anchor="start">20 · Estrategias pedagógicas para necesidades educativas</text>
+<text x="44" y="861" font-size="12" fill="#12233a" text-anchor="start">específicas</text>
+<rect x="457" y="824" width="413" height="52" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="471" y="855" font-size="12" fill="#12233a" text-anchor="start">27 · Ciudadanía, sostenibilidad y medios</text>
+</svg>

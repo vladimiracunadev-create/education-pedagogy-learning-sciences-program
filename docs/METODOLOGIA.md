@@ -38,7 +38,7 @@ activar → comprender → modelar → practicar → retroalimentar → aplicar 
 
 ## 3. El contrato de cada clase
 
-Toda clase contiene exactamente estas secciones, y el CI falla si falta alguna:
+Toda clase contiene 22 secciones obligatorias y el CI falla si falta alguna. Entre ellas:
 
 | Sección | Qué garantiza |
 |---|---|
@@ -46,7 +46,7 @@ Toda clase contiene exactamente estas secciones, y el CI falla si falta alguna:
 | Resultados de aprendizaje | que el logro sea verificable, no declarativo |
 | Conceptos centrales | cuatro términos con definición operacional, no de diccionario |
 | Flujo de razonamiento | un diagrama que muestra cómo se decide, no qué se memoriza |
-| Desarrollo en tres capas | fondo del asunto · traducción a decisiones · qué sostiene la evidencia y qué no |
+| Desarrollo en seis capas | fondo · frontera conceptual · observación y medición · decisiones · evidencia y límites · integración |
 | Taller guiado | práctica en un contexto declarado, repetida en un contexto distinto |
 | Evidencia de aprendizaje | el producto que prueba el logro |
 | Reto verificable | una aplicación que exige salir del material |

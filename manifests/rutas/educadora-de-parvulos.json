@@ -1,0 +1,169 @@
+{
+  "competencias": [
+    {
+      "nombre": "Conversar para expandir el lenguaje",
+      "inicial": "Da instrucciones y hace preguntas de respuesta única; conversa más con quienes ya hablan bastante y completa las frases de los niños que demoran en responder.",
+      "autonomo": "Sostiene intercambios de varios turnos en juego, comida y muda, espera la respuesta, amplía lo dicho con vocabulario preciso y busca deliberadamente al niño que menos participa.",
+      "evidencia": "Transcripciones breves de conversaciones con tres niños en dos meses distintos, comentadas con las estrategias usadas.",
+      "clases": [
+        27,
+        40
+      ]
+    },
+    {
+      "nombre": "Diseñar juego con intención",
+      "inicial": "Alterna actividades dirigidas de mesa con juego libre sin participación adulta; cuando interviene en el juego, tiende a conducirlo o a convertirlo en preguntas de repaso.",
+      "autonomo": "Prepara escenarios ligados a un objetivo, observa antes de entrar, asume un rol que enriquece sin apropiarse, introduce un problema o palabra nueva y se retira cuando el juego se sostiene.",
+      "evidencia": "Planificación de una experiencia de juego guiado con registro de lo ocurrido y los ajustes siguientes.",
+      "clases": [
+        38,
+        41,
+        43
+      ]
+    },
+    {
+      "nombre": "Documentar para decidir",
+      "inicial": "Junta fotografías y trabajos para el panel o el informe semestral, con frases generales como participa activamente, que no permiten saber qué aprendió cada niño.",
+      "autonomo": "Registra hechos observables vinculados a objetivos, los interpreta con el equipo, separa descripción de juicio y modifica experiencias o apoyos a partir de patrones que se repiten.",
+      "evidencia": "Carpeta de un niño con registros fechados, interpretación del equipo y decisiones pedagógicas derivadas.",
+      "clases": [
+        46,
+        37
+      ]
+    },
+    {
+      "nombre": "Acompañar la regulación emocional",
+      "inicial": "Pide calma, separa al niño del grupo o cede para que termine el llanto; trata cada mordida o pataleta como un hecho aislado, sin buscar qué la antecede.",
+      "autonomo": "Anticipa los momentos que desbordan, presta calma y palabras, enseña estrategias fuera de la crisis y coordina una respuesta igual entre los adultos de la sala.",
+      "evidencia": "Plan de corregulación con antecedentes observados, respuesta acordada del equipo y registro de frecuencia.",
+      "clases": [
+        45,
+        30,
+        29
+      ]
+    },
+    {
+      "nombre": "Liderar el equipo pedagógico de sala",
+      "inicial": "Reparte tareas de cuidado y material el mismo día; las técnicas no conocen la intención de la experiencia y cada adulto responde según su costumbre.",
+      "autonomo": "Planifica con el equipo quién observa, quién acompaña y con qué lenguaje, modela interacciones, retroalimenta con ejemplos vistos y distribuye responsabilidades pedagógicas también en las rutinas.",
+      "evidencia": "Acta de planificación de equipo con roles, focos de observación y acuerdos revisados después.",
+      "clases": [
+        46,
+        39,
+        187
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "Las familias de kínder piden cuadernos y planas",
+      "situacion": "En la reunión de abril de un nivel de transición, varias familias muestran cuadernos de caligrafía de un colegio cercano y piden lo mismo, porque temen que sus hijos no lleguen leyendo a primero. La directora quiere una respuesta antes de fin de mes. En la sala hay niños que reconocen su nombre y otros que aún no distinguen letras de dibujos.",
+      "decision": "Decidir qué experiencias de alfabetización se fortalecen y cómo explicarlas, usando los principios del nivel, la observación de precursores en cada niño y ejemplos visibles de lo que hacen al jugar con textos durante la jornada.",
+      "error_frecuente": "Entregar una plana semanal para calmar la reunión. Entrena el trazo sin desarrollar conciencia fonológica ni lenguaje, y legitima que el aprendizaje del nivel solo existe en papel.",
+      "clases": [
+        40,
+        47,
+        37
+      ]
+    },
+    {
+      "titulo": "Muerde cada vez que se guarda el material",
+      "situacion": "Emilia, de dos años y medio, ha mordido a tres compañeros en dos semanas. La familia de uno exige que la cambien de sala. Los registros del equipo solo dicen que tuvo una conducta agresiva, sin hora ni circunstancia. Una técnica observa que suele ocurrir al guardar los juguetes, cuando todos se amontonan junto a un único canasto, cuando además ya es cerca del almuerzo.",
+      "decision": "Decidir qué cambiar del ambiente y de la respuesta adulta, a partir de registros de antecedentes, hora y contexto, el lenguaje disponible de Emilia, lo que informa su familia y la protección del resto del grupo.",
+      "error_frecuente": "Sentarla aparte o rotularla como agresiva ante las familias. No le enseña otra forma de expresar lo que le pasa y mantiene intacto el amontonamiento que la gatilla.",
+      "clases": [
+        39,
+        45,
+        30
+      ]
+    },
+    {
+      "titulo": "Un niño que no responde a su nombre",
+      "situacion": "Vicente, de veinte meses, no gira cuando lo llaman, casi no señala para mostrar cosas y juega alineando objetos. Una asistente comenta en el pasillo que seguro es autista. La madre pregunta a la salida si todo va bien, apurada y con otro hijo en brazos. El equipo lleva solo dos semanas observándolo, tras su ingreso a la sala cuna.",
+      "decision": "Decidir qué observar, qué comunicar y cuándo derivar, reuniendo conductas concretas en distintas situaciones, antecedentes de audición y desarrollo que aporte la familia, y el procedimiento de derivación del establecimiento, además de con quién y cuándo conversar.",
+      "error_frecuente": "Anticipar un diagnóstico o tranquilizar diciendo que cada niño tiene su ritmo. Lo primero excede el rol y angustia; lo segundo posterga una evaluación que podría ser oportuna.",
+      "clases": [
+        155,
+        25,
+        46
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Vincularse y observar el ambiente",
+      "acciones": [
+        "Entrevistar a las familias sobre sueño, alimentación, lenguaje en casa y señales de consuelo de cada niño.",
+        "Observar qué conductas facilita o impide cada zona de la sala en distintos momentos de la jornada.",
+        "Acordar con el equipo cómo acoger separaciones y quién será referente de los niños con adaptación más difícil."
+      ],
+      "entregable": "Ficha de cada niño y diagnóstico del ambiente"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Enriquecer interacción y juego",
+      "acciones": [
+        "Elegir dos rutinas de cuidado y planificar en ellas vocabulario, turnos de conversación y espacios de autonomía.",
+        "Diseñar dos escenarios de juego guiado de lenguaje y matemática, y rotar qué adulto participa y observa.",
+        "Reorganizar una zona de la sala a partir de lo observado y registrar qué conductas aparecen."
+      ],
+      "entregable": "Ambiente ajustado y experiencias documentadas"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Interpretar y compartir evidencia",
+      "acciones": [
+        "Revisar en equipo los registros de cada niño e identificar quién tiene poca evidencia en algún núcleo.",
+        "Entregar a cada familia ejemplos concretos de avances y una práctica cotidiana posible de realizar en casa.",
+        "Presentar a la dirección los casos que requieren apoyo especializado, con registros fechados y acciones ya intentadas."
+      ],
+      "entregable": "Informes con evidencia y plan del semestre"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Turnos de conversación sostenidos por niño",
+      "como_se_observa": "Observación focalizada de pocos minutos durante juego o comida, rotando niños, contando idas y vueltas entre el adulto y cada uno.",
+      "mal_uso": "Forzar preguntas en cadena para sumar turnos, convirtiendo la conversación en un interrogatorio."
+    },
+    {
+      "senal": "Cobertura de registros por niño y núcleo",
+      "como_se_observa": "Tabla mensual que cruza cada niño con los núcleos observados y deja a la vista las celdas vacías o repetidas.",
+      "mal_uso": "Rellenar con frases genéricas para completar la tabla, sin hechos que permitan decidir algo."
+    },
+    {
+      "senal": "Permanencia en juego elegido",
+      "como_se_observa": "Registro por zona de cuánto tiempo y con quién sostienen los niños un juego, antes y después de modificar materiales u organización.",
+      "mal_uso": "Premiar la quietud o la permanencia en la mesa, confundiendo docilidad con involucramiento."
+    },
+    {
+      "senal": "Crisis asociadas a momentos de la jornada",
+      "como_se_observa": "Registro de hora, antecedente y respuesta adulta ante llantos intensos o agresiones, revisado por el equipo cada dos semanas.",
+      "mal_uso": "Usar el conteo para etiquetar niños o justificar su salida, en vez de revisar las condiciones."
+    }
+  ],
+  "limites": [
+    "No diagnosticas autismo, trastornos del lenguaje ni retrasos del desarrollo: describes conductas observadas, conversas con la familia y derivas a salud o al equipo especializado disponible.",
+    "Lesiones inexplicadas, relatos o señales de vulneración se informan de inmediato a la dirección para activar el protocolo; no fotografíes por tu cuenta ni interrogues al niño o la familia.",
+    "No indicas medicamentos, dietas ni tratamientos: las necesidades de salud se manejan solo con indicación escrita de un profesional y según el procedimiento del establecimiento.",
+    "Los conflictos de custodia o quién puede retirar a un niño no se resuelven en la sala: consulta los antecedentes oficiales y deriva a la dirección."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Vínculo, rutinas y observación",
+      "hito": "Ningún niño queda sin registro ni referente"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Juego guiado y liderazgo de sala",
+      "hito": "El equipo interpreta y decide con evidencia"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Calidad de las interacciones del jardín",
+      "hito": "Acompaña a otras salas y defiende el nivel"
+    }
+  ]
+}

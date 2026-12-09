@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Progresión: Formador de formadores</title>
+<desc>Inicial: Acompañar pares con resguardo; hito: Dos ciclos de observación cerrados; Consolidado: Sostener un programa en la escuela; hito: Cambio de práctica que persiste sin apoyo; Referente: Formar formadores y generar saber; hito: Red de mentores calibrada y estudiada</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="299" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Progresión: Formador de formadores</text>
+<rect x="30" y="150" width="270" height="130" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="174" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Inicial</text>
+<text x="165" y="198" font-size="13" fill="#12233a" text-anchor="middle">Acompañar pares con resguardo</text>
+<text x="165" y="228" font-size="12" fill="#55657a" text-anchor="middle">Dos ciclos de observación cerrados</text>
+<rect x="315" y="105" width="270" height="175" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="450" y="129" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Consolidado</text>
+<text x="450" y="153" font-size="13" fill="#12233a" text-anchor="middle">Sostener un programa en la</text>
+<text x="450" y="169" font-size="13" fill="#12233a" text-anchor="middle">escuela</text>
+<text x="450" y="199" font-size="12" fill="#55657a" text-anchor="middle">Cambio de práctica que persiste sin</text>
+<text x="450" y="214" font-size="12" fill="#55657a" text-anchor="middle">apoyo</text>
+<rect x="600" y="60" width="270" height="220" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="84" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Referente</text>
+<text x="735" y="108" font-size="13" fill="#12233a" text-anchor="middle">Formar formadores y generar saber</text>
+<text x="735" y="138" font-size="12" fill="#55657a" text-anchor="middle">Red de mentores calibrada y</text>
+<text x="735" y="153" font-size="12" fill="#55657a" text-anchor="middle">estudiada</text>
+</svg>

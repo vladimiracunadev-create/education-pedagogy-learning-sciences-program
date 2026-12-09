@@ -1,0 +1,166 @@
+{
+  "competencias": [
+    {
+      "nombre": "Delimitar el uso y el constructo",
+      "inicial": "Recibe el encargo de hacer una prueba y comienza a escribir preguntas sobre los temas del programa, sin precisar qué decisión se tomará con el puntaje.",
+      "autonomo": "Escribe la afirmación que el resultado debe sostener, define el constructo y su cobertura, identifica amenazas y rechaza usos para los que no habrá evidencia suficiente.",
+      "evidencia": "Argumento de validez con uso previsto, evidencias reunidas, amenazas abiertas y usos expresamente no autorizados.",
+      "clases": [
+        140,
+        136
+      ]
+    },
+    {
+      "nombre": "Construir instrumentos desde especificaciones",
+      "inicial": "Redacta ítems según lo fácil de preguntar, inventa distractores plausibles y revisa solo ortografía y clave antes de enviar el instrumento a aplicación, sin piloto previo.",
+      "autonomo": "Parte de una tabla de especificaciones, escoge formato según el desempeño, obtiene distractores de errores observados y hace revisar cada ítem por pares antes de pilotear.",
+      "evidencia": "Tabla de especificaciones, ítems con historial de cambios y registro de la revisión entre pares.",
+      "clases": [
+        137,
+        117,
+        112
+      ]
+    },
+    {
+      "nombre": "Interpretar comportamiento de ítems",
+      "inicial": "Calcula porcentajes de acierto y un coeficiente global, elimina las preguntas difíciles sin mirar sus distractores y da por bueno el instrumento porque el coeficiente subió.",
+      "autonomo": "Combina dificultad, discriminación y distractores con el juicio de contenido, pondera el tamaño de la muestra y decide conservar, corregir o anular con fundamento escrito.",
+      "evidencia": "Informe de análisis de ítems con decisión por ítem, motivo y efecto sobre la cobertura.",
+      "clases": [
+        142,
+        143
+      ]
+    },
+    {
+      "nombre": "Controlar la consistencia del juicio",
+      "inicial": "Entrega la rúbrica a los correctores con una reunión explicativa, supone que juzgarán igual, promedia las diferencias cuando aparecen y no registra en qué criterio discrepan.",
+      "autonomo": "Calibra con trabajos de distinto nivel, mide el acuerdo, reescribe los descriptores conflictivos, monitorea la deriva durante la corrección y define cuándo un caso exige una segunda lectura.",
+      "evidencia": "Protocolo de calibración con trabajos ancla, acuerdos por criterio y reglas de doble corrección.",
+      "clases": [
+        138,
+        141
+      ]
+    },
+    {
+      "nombre": "Comunicar márgenes y equidad",
+      "inicial": "Informa promedios y ordenamientos con dos decimales, compara grupos directamente y agrega recomendaciones que el diseño de la medición no permite respaldar, sin advertir márgenes ni límites.",
+      "autonomo": "Reporta con margen de error, revisa funcionamiento por subgrupo y accesibilidad, distingue diferencia observada de causa y redacta conclusiones que un directivo no pueda malinterpretar fácilmente.",
+      "evidencia": "Informe para no especialistas con márgenes, comparaciones permitidas y advertencias de uso.",
+      "clases": [
+        141,
+        290,
+        143
+      ]
+    }
+  ],
+  "situaciones": [
+    {
+      "titulo": "El corte que define quién va a reforzamiento",
+      "situacion": "Un colegio ficticio asigna a reforzamiento a quienes quedan bajo 60 puntos en una prueba de matemática de veinte preguntas, aplicada una vez. Hay veinticinco cupos. Muchos estudiantes quedan entre 55 y 65. Una familia reclama porque su hija quedó fuera por un punto y la dirección pide ratificar el corte como objetivo. El reforzamiento comienza el lunes y nadie ha revisado el comportamiento de las preguntas.",
+      "decision": "Decidir si el corte sostiene la asignación. Revisa error de medida alrededor del puntaje, cobertura de la prueba, otras evidencias disponibles, condiciones de aplicación y consecuencias de entrar o no al reforzamiento. Incluye cómo se revisará la asignación.",
+      "error_frecuente": "Ratificar el corte porque se aplicó igual a todos. La uniformidad no convierte en real una diferencia de un punto que probablemente cae dentro del error de medida.",
+      "clases": [
+        141,
+        140
+      ]
+    },
+    {
+      "titulo": "Dos correctores, dos notas para el mismo portafolio",
+      "situacion": "En una carrera ficticia de pedagogía, el portafolio de práctica decide la aprobación. Dos correctoras discrepan en un nivel completo en casi un tercio de los casos, siempre en el criterio de reflexión pedagógica. La rúbrica describe sus niveles como superficial, adecuada y profunda. Faltan diez días para cerrar actas. Hay setenta portafolios, ambas ya corrigieron la mitad y los estudiantes conocen la rúbrica desde marzo.",
+      "decision": "Decidir cómo corregir con justicia dentro del plazo. Analiza trabajos discrepantes, redacta conductas observables, calibra con ejemplos, define doble lectura para casos limítrofes y consulta quién puede modificar plazos o criterios publicados. Define qué pasa con lo ya corregido.",
+      "error_frecuente": "Promediar las dos notas y cerrar. El promedio oculta que cada correctora evalúa un constructo distinto, y el estudiante no puede saber qué se le exigió.",
+      "clases": [
+        138,
+        141
+      ]
+    },
+    {
+      "titulo": "Un ranking comunal con décimas de diferencia",
+      "situacion": "Una corporación educacional ficticia pide ordenar sus ocho escuelas según una prueba propia de lectura y premiar a las tres primeras. Las cohortes van de quince a ciento veinte estudiantes, la asistencia el día de aplicación fue desigual y la prueba cambió respecto del año anterior. Quieren publicar la tabla la próxima semana. Dos directores ya anticiparon que usarán la tabla en la matrícula.",
+      "decision": "Decidir qué se puede publicar. Necesitas cobertura por escuela, comparabilidad entre formas, tamaños de grupo, composición de estudiantes, márgenes de error y el uso que se dará al premio. Propón además qué informe sí entregarías a cada escuela.",
+      "error_frecuente": "Publicar el ranking con una nota al pie sobre sus limitaciones. Los lectores recordarán las posiciones, que pueden responder a azar, ausentismo o composición y no a la enseñanza.",
+      "clases": [
+        143,
+        290,
+        188
+      ]
+    }
+  ],
+  "plan_90_dias": [
+    {
+      "fase": "Días 1–30",
+      "foco": "Inventariar decisiones, no pruebas",
+      "acciones": [
+        "Listar cada evaluación vigente con la decisión que alimenta, a quién afecta y quién la toma.",
+        "Elegir la de mayor consecuencia y reconstruir sus especificaciones, claves, condiciones de aplicación y datos disponibles.",
+        "Entrevistar a quienes usan los resultados para registrar qué afirman hoy con ellos."
+      ],
+      "entregable": "Mapa de evaluaciones y riesgos de uso"
+    },
+    {
+      "fase": "Días 31–60",
+      "foco": "Analizar y calibrar un instrumento",
+      "acciones": [
+        "Analizar ítems y distractores del instrumento prioritario, anotando decisiones y las limitaciones del tamaño de muestra.",
+        "Conducir una sesión de calibración con trabajos ancla y medir el acuerdo antes y después.",
+        "Revisar con especialistas de inclusión qué barreras alteran el resultado sin pertenecer al constructo."
+      ],
+      "entregable": "Informe técnico y rúbrica recalibrada"
+    },
+    {
+      "fase": "Días 61–90",
+      "foco": "Cambiar el uso de los resultados",
+      "acciones": [
+        "Redactar el argumento de validez y las reglas de decisión, incluyendo una zona de revisión cercana al corte.",
+        "Rediseñar el reporte con márgenes y probar con directivos qué conclusiones extraen al leerlo.",
+        "Acordar calendario de revisión, responsable del banco de ítems y condiciones para retirar el instrumento."
+      ],
+      "entregable": "Argumento de validez y reporte rediseñado"
+    }
+  ],
+  "indicadores": [
+    {
+      "senal": "Evaluaciones de alta consecuencia con argumento escrito",
+      "como_se_observa": "Del inventario se cuenta cuáles tienen uso declarado, evidencias, amenazas y fecha de revisión firmados por quien decide con ellas.",
+      "mal_uso": "Llenar una plantilla genérica para cada prueba sin reunir ninguna evidencia real."
+    },
+    {
+      "senal": "Acuerdo entre correctores por criterio",
+      "como_se_observa": "Sobre una muestra doblemente corregida, se registra coincidencia y magnitud del desacuerdo en cada criterio, antes y después de calibrar.",
+      "mal_uso": "Calibrar con casos fáciles o permitir que un corrector copie el puntaje del otro."
+    },
+    {
+      "senal": "Decisiones cercanas al corte revisadas",
+      "como_se_observa": "Se cuenta cuántos casos dentro del margen de error recibieron una segunda evidencia antes de la resolución final.",
+      "mal_uso": "Usar la revisión solo cuando reclama una familia, dejando igual al resto."
+    },
+    {
+      "senal": "Ítems corregidos o retirados con fundamento",
+      "como_se_observa": "El historial del banco muestra qué dato o juicio motivó cada cambio y cómo se comportó el ítem en la aplicación siguiente.",
+      "mal_uso": "Eliminar ítems hasta mejorar el coeficiente aunque desaparezcan contenidos esenciales de la tabla."
+    }
+  ],
+  "limites": [
+    "No decide promoción, selección ni titulación; informa qué sostiene la evidencia y la resolución corresponde a la instancia que el reglamento institucional señale.",
+    "No aplica ni interpreta instrumentos psicológicos o diagnósticos clínicos; ante sospecha de una dificultad específica deriva al equipo de apoyo y a los profesionales habilitados.",
+    "No suple al especialista de la disciplina en la corrección de contenidos; pide su juicio sobre cobertura y claves antes de modificar o anular un ítem.",
+    "No entrega bases con datos identificables a terceros; solicita autorización al responsable de datos y, si hay modelos que exceden su dominio, consulta a un estadístico."
+  ],
+  "progresion": [
+    {
+      "nivel": "Inicial",
+      "foco": "Especificar y revisar instrumentos",
+      "hito": "Prueba propia con especificaciones y análisis"
+    },
+    {
+      "nivel": "Consolidado",
+      "foco": "Responder por un sistema evaluativo",
+      "hito": "Argumento de validez que cambió una decisión"
+    },
+    {
+      "nivel": "Referente",
+      "foco": "Auditar evaluaciones a escala",
+      "hito": "Estudio de equidad y comparabilidad revisado"
+    }
+  ]
+}

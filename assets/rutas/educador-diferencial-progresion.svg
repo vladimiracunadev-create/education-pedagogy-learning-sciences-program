@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Progresión: Educador/a diferencial</title>
+<desc>Inicial: Observar barreras y cumplir con sentido; hito: Cada plan se traduce en acciones de aula; Consolidado: Codocencia y retiro de apoyos; hito: Los docentes diseñan accesible junto a él o ella; Referente: Sistema de apoyos del establecimiento; hito: La inclusión se audita con participación real</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="299" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Progresión: Educador/a diferencial</text>
+<rect x="30" y="150" width="270" height="130" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="174" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Inicial</text>
+<text x="165" y="198" font-size="13" fill="#12233a" text-anchor="middle">Observar barreras y cumplir con</text>
+<text x="165" y="214" font-size="13" fill="#12233a" text-anchor="middle">sentido</text>
+<text x="165" y="244" font-size="12" fill="#55657a" text-anchor="middle">Cada plan se traduce en acciones de</text>
+<text x="165" y="259" font-size="12" fill="#55657a" text-anchor="middle">aula</text>
+<rect x="315" y="105" width="270" height="175" rx="10" fill="#f3eefc" stroke="#6f4bb8" stroke-width="1.5"/>
+<text x="450" y="129" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Consolidado</text>
+<text x="450" y="153" font-size="13" fill="#12233a" text-anchor="middle">Codocencia y retiro de apoyos</text>
+<text x="450" y="183" font-size="12" fill="#55657a" text-anchor="middle">Los docentes diseñan accesible junto</text>
+<text x="450" y="198" font-size="12" fill="#55657a" text-anchor="middle">a él o ella</text>
+<rect x="600" y="60" width="270" height="220" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="84" font-size="15" fill="#12233a" text-anchor="middle" font-weight="600">Referente</text>
+<text x="735" y="108" font-size="13" fill="#12233a" text-anchor="middle">Sistema de apoyos del</text>
+<text x="735" y="124" font-size="13" fill="#12233a" text-anchor="middle">establecimiento</text>
+<text x="735" y="154" font-size="12" fill="#55657a" text-anchor="middle">La inclusión se audita con</text>
+<text x="735" y="169" font-size="12" fill="#55657a" text-anchor="middle">participación real</text>
+</svg>

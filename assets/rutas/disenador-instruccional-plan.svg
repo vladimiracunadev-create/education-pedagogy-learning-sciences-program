@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Diseñador instruccional</title>
+<desc>Días 1–30: Auditar antes de producir, entregable Auditoría de un curso y brechas priorizadas; Días 31–60: Prototipar un módulo completo, entregable Prototipo probado y guion aprobado; Días 61–90: Publicar, medir y fijar estándar, entregable Módulo publicado con bitácora de revisión</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Diseñador instruccional</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Auditar antes de producir</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Elegir un curso en uso y</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">reconstruir su matriz de</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">resultados, actividades e</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">instrumentos con las brechas</text>
+<text x="52" y="216" font-size="12" fill="#12233a" text-anchor="start">marcadas.</text>
+<circle cx="40" cy="237" r="3" fill="#2f6fc4"/>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">Probar el curso con dos usuarios</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">del perfil real, observando dónde</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">se pierden sin ayudarlos.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Documentar plantillas, estándares</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">de accesibilidad, límites de la</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">plataforma y circuito de</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">aprobación existentes.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Auditoría de un curso y brechas</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">priorizadas</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Prototipar un módulo completo</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Entrevistar al experto con casos</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">reales y obtener su acuerdo</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">escrito sobre resultados,</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">evidencia y exclusiones.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Construir un prototipo de baja</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">producción con práctica,</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">retroalimentación por error y</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">evaluación alineada.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Someter el prototipo a prueba de</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">uso y accesibilidad antes de</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">grabar o programar nada</text>
+<text x="337" y="341" font-size="12" fill="#12233a" text-anchor="start">definitivo.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Prototipo probado y guion aprobado</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Publicar, medir y fijar estándar</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Exportar el módulo a la plataforma</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">y verificar registro de intentos,</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">navegación móvil y subtítulos</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">funcionando.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Revisar respuestas por ítem y</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">abandonos del primer grupo y</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">corregir los puntos con peor</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">desempeño.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Redactar la guía de decisiones</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">reutilizable para que otro</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">diseñador produzca el módulo</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">siguiente.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Módulo publicado con bitácora de</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">revisión</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Educador/a de párvulos</title>
+<desc>Días 1–30: Vincularse y observar el ambiente, entregable Ficha de cada niño y diagnóstico del ambiente; Días 31–60: Enriquecer interacción y juego, entregable Ambiente ajustado y experiencias documentadas; Días 61–90: Interpretar y compartir evidencia, entregable Informes con evidencia y plan del semestre</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Educador/a de párvulos</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Vincularse y observar el ambiente</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Entrevistar a las familias sobre</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">sueño, alimentación, lenguaje en</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">casa y señales de consuelo de cada</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">niño.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Observar qué conductas facilita o</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">impide cada zona de la sala en</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">distintos momentos de la jornada.</text>
+<circle cx="40" cy="277" r="3" fill="#2f6fc4"/>
+<text x="52" y="281" font-size="12" fill="#12233a" text-anchor="start">Acordar con el equipo cómo acoger</text>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">separaciones y quién será</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">referente de los niños con</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">adaptación más difícil.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Ficha de cada niño y diagnóstico</text>
+<text x="165" y="403" font-size="12" fill="#12233a" text-anchor="middle">del ambiente</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Enriquecer interacción y juego</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Elegir dos rutinas de cuidado y</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">planificar en ellas vocabulario,</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">turnos de conversación y espacios</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">de autonomía.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Diseñar dos escenarios de juego</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">guiado de lenguaje y matemática, y</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">rotar qué adulto participa y</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">observa.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Reorganizar una zona de la sala a</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">partir de lo observado y registrar</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">qué conductas aparecen.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Ambiente ajustado y experiencias</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">documentadas</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Interpretar y compartir evidencia</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Revisar en equipo los registros de</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">cada niño e identificar quién</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">tiene poca evidencia en algún</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">núcleo.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Entregar a cada familia ejemplos</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">concretos de avances y una</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">práctica cotidiana posible de</text>
+<text x="622" y="271" font-size="12" fill="#12233a" text-anchor="start">realizar en casa.</text>
+<circle cx="610" cy="292" r="3" fill="#2f6fc4"/>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">Presentar a la dirección los casos</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">que requieren apoyo especializado,</text>
+<text x="622" y="326" font-size="12" fill="#12233a" text-anchor="start">con registros fechados y acciones</text>
+<text x="622" y="341" font-size="12" fill="#12233a" text-anchor="start">ya intentadas.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informes con evidencia y plan del</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">semestre</text>
+</svg>

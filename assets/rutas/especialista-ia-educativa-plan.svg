@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="900" height="466" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primeros 90 días: Especialista en IA educativa</title>
+<desc>Días 1–30: Saber qué se usa y con qué datos, entregable Inventario con riesgos y urgencias; Días 31–60: Pilotear una sola solución con límites, entregable Protocolo de piloto y batería de pruebas; Días 61–90: Decidir y dejar gobernanza, entregable Informe de decisión y política de uso</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="465" rx="14" fill="#ffffff" stroke="#d7e0ea"/>
+<text x="30" y="38" font-size="18" fill="#12233a" text-anchor="start" font-weight="600">Primeros 90 días: Especialista en IA educativa</text>
+<path d="M36 62 L864 62" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#punta)"/>
+<rect x="30" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="165" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 1–30</text>
+<text x="165" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Saber qué se usa y con qué datos</text>
+<circle cx="40" cy="152" r="3" fill="#2f6fc4"/>
+<text x="52" y="156" font-size="12" fill="#12233a" text-anchor="start">Levantar un inventario de</text>
+<text x="52" y="171" font-size="12" fill="#12233a" text-anchor="start">herramientas en uso, incluidas las</text>
+<text x="52" y="186" font-size="12" fill="#12233a" text-anchor="start">gratuitas, con propósito, usuarios</text>
+<text x="52" y="201" font-size="12" fill="#12233a" text-anchor="start">y datos que reciben.</text>
+<circle cx="40" cy="222" r="3" fill="#2f6fc4"/>
+<text x="52" y="226" font-size="12" fill="#12233a" text-anchor="start">Priorizar las que tratan datos de</text>
+<text x="52" y="241" font-size="12" fill="#12233a" text-anchor="start">menores o influyen en</text>
+<text x="52" y="256" font-size="12" fill="#12233a" text-anchor="start">calificaciones y revisar sus</text>
+<text x="52" y="271" font-size="12" fill="#12233a" text-anchor="start">condiciones vigentes.</text>
+<circle cx="40" cy="292" r="3" fill="#2f6fc4"/>
+<text x="52" y="296" font-size="12" fill="#12233a" text-anchor="start">Observar tres clases con</text>
+<text x="52" y="311" font-size="12" fill="#12233a" text-anchor="start">tecnología para identificar</text>
+<text x="52" y="326" font-size="12" fill="#12233a" text-anchor="start">problemas pedagógicos antes de</text>
+<text x="52" y="341" font-size="12" fill="#12233a" text-anchor="start">proponer soluciones.</text>
+<rect x="30" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="165" y="388" font-size="12" fill="#12233a" text-anchor="middle">Inventario con riesgos y urgencias</text>
+<rect x="315" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="450" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 31–60</text>
+<text x="450" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Pilotear una sola solución con</text>
+<text x="450" y="126" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">límites</text>
+<circle cx="325" cy="152" r="3" fill="#2f6fc4"/>
+<text x="337" y="156" font-size="12" fill="#12233a" text-anchor="start">Elegir un problema concreto,</text>
+<text x="337" y="171" font-size="12" fill="#12233a" text-anchor="start">registrar línea de base y escribir</text>
+<text x="337" y="186" font-size="12" fill="#12233a" text-anchor="start">qué resultado haría abandonar el</text>
+<text x="337" y="201" font-size="12" fill="#12233a" text-anchor="start">piloto.</text>
+<circle cx="325" cy="222" r="3" fill="#2f6fc4"/>
+<text x="337" y="226" font-size="12" fill="#12233a" text-anchor="start">Preparar corpus, batería de</text>
+<text x="337" y="241" font-size="12" fill="#12233a" text-anchor="start">pruebas y vía alternativa para</text>
+<text x="337" y="256" font-size="12" fill="#12233a" text-anchor="start">quien no pueda o no quiera usar la</text>
+<text x="337" y="271" font-size="12" fill="#12233a" text-anchor="start">herramienta.</text>
+<circle cx="325" cy="292" r="3" fill="#2f6fc4"/>
+<text x="337" y="296" font-size="12" fill="#12233a" text-anchor="start">Acompañar a dos docentes en la</text>
+<text x="337" y="311" font-size="12" fill="#12233a" text-anchor="start">tarea rediseñada y registrar</text>
+<text x="337" y="326" font-size="12" fill="#12233a" text-anchor="start">fallas, tiempos y reclamos.</text>
+<rect x="315" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="450" y="388" font-size="12" fill="#12233a" text-anchor="middle">Protocolo de piloto y batería de</text>
+<text x="450" y="403" font-size="12" fill="#12233a" text-anchor="middle">pruebas</text>
+<rect x="600" y="74" width="270" height="60" rx="10" fill="#eaf2fd" stroke="#2f6fc4" stroke-width="1.5"/>
+<text x="735" y="94" font-size="12" fill="#55657a" text-anchor="middle">Días 61–90</text>
+<text x="735" y="112" font-size="13" fill="#12233a" text-anchor="middle" font-weight="600">Decidir y dejar gobernanza</text>
+<circle cx="610" cy="152" r="3" fill="#2f6fc4"/>
+<text x="622" y="156" font-size="12" fill="#12233a" text-anchor="start">Comparar resultados, carga docente</text>
+<text x="622" y="171" font-size="12" fill="#12233a" text-anchor="start">y exclusiones con la línea de base</text>
+<text x="622" y="186" font-size="12" fill="#12233a" text-anchor="start">y recomendar ampliar, ajustar o</text>
+<text x="622" y="201" font-size="12" fill="#12233a" text-anchor="start">retirar.</text>
+<circle cx="610" cy="222" r="3" fill="#2f6fc4"/>
+<text x="622" y="226" font-size="12" fill="#12233a" text-anchor="start">Redactar la política de uso con</text>
+<text x="622" y="241" font-size="12" fill="#12233a" text-anchor="start">responsables, canal de reporte de</text>
+<text x="622" y="256" font-size="12" fill="#12233a" text-anchor="start">incidentes y revisión semestral.</text>
+<circle cx="610" cy="277" r="3" fill="#2f6fc4"/>
+<text x="622" y="281" font-size="12" fill="#12233a" text-anchor="start">Explicar a estudiantes y familias</text>
+<text x="622" y="296" font-size="12" fill="#12233a" text-anchor="start">qué se usa, con qué datos y cómo</text>
+<text x="622" y="311" font-size="12" fill="#12233a" text-anchor="start">objetar una decisión.</text>
+<rect x="600" y="366" width="270" height="62" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/>
+<text x="735" y="388" font-size="12" fill="#12233a" text-anchor="middle">Informe de decisión y política de</text>
+<text x="735" y="403" font-size="12" fill="#12233a" text-anchor="middle">uso</text>
+</svg>
